@@ -1165,7 +1165,7 @@ def test_upstream_with_no_matching_group_fails_cleanly(repo, monkeypatch, capsys
 
 # --- Material reclassification (Icezaza2543/SpoolmanDB-Community#86) ---
 
-from scripts.duplicate_catalog import check_reclassification, refines_material  # noqa: E402
+from scripts.duplicate_catalog import _compact_hardness_tokens, check_reclassification, refines_material  # noqa: E402
 
 
 @pytest.mark.parametrize("old, new, expected", [
@@ -1189,14 +1189,81 @@ def test_refines_material(old, new, expected):
     ("Carbon Fiber {color_name}", "CF", "{color_name}", "PA-CF"),
     ("PC ABS {color_name}", "PC", "{color_name}", "PC+ABS"),
     ("Pro {color_name}", "TPU", "Pro {color_name}", "TPU-95A"),
+    # Polymer and hardness written as one word (Donkie/SpoolmanDB#518).
+    ("PolyFlex™ TPU90 {color_name}", "TPU", "PolyFlex™ {color_name}", "TPU-90A"),
+    ("PolyFlex™\u00a0TPU95-HF {color_name}", "TPU", "PolyFlex™ HF {color_name}", "TPU-95A"),
+    ("TPU95A {color_name}", "TPU", "{color_name}", "TPU-95A"),
+    ("TPU72D {color_name}", "TPU", "{color_name}", "TPU-72D"),
 ])
 def test_reclassification_keeps_identity(old, old_material, new, new_material):
     check_reclassification(key(old, "Black", material=old_material), key(new, "Black", material=new_material))
 
 
+@pytest.mark.parametrize("label, refined", [
+    ("Flexible88", "Flexible (TPE 88A)"),
+    ("Flexible88A", "Flexible (TPE 88A)"),
+    ("Flexible32D", "Flexible (TPE 32D)"),
+    ("TPE32", "Flexible (TPE 32D)"),  # a number alone does not identify Shore D
+    ("TPU88", "Flexible (TPE 88A)"),  # flexible does not imply TPU
+])
+def test_unconfirmed_product_name_must_stay_on_reclassification(label, refined):
+    original = label + " {color_name}"
+    old = key(original, "Black", material="TPE")
+    check_reclassification(old, key(original, "Black", material=refined))
+    with pytest.raises(ValueError, match="line"):
+        check_reclassification(old, key("{color_name}", "Black", material=refined))
+
+
+@pytest.mark.parametrize("label, refined", [
+    ("TPE88", "Flexible (TPE 88A)"),
+    ("TPE32D", "Flexible (TPE 32D)"),
+])
+def test_compact_name_can_use_the_confirmed_non_tpu_polymer(label, refined):
+    check_reclassification(key(label + " {color_name}", "Black", material="TPE"),
+                           key("{color_name}", "Black", material=refined))
+
+
+@pytest.mark.parametrize("original, shortened", [
+    ("TPU95.5A", "5A"),
+    ("TPU95/98A", "98A"),
+    ("TPU95 - 98A", "98A"),
+    ("85A / TPU95", "85A"),
+    ("TPU95 / TPU-98A", "TPU-98A"),
+    ("TPU95 to Shore 98A", "to Shore 98A"),
+])
+def test_cannot_shorten_part_of_a_decimal_or_compound_grade(original, shortened):
+    old = key(original + " {color_name}", "Black", material="TPU")
+    check_reclassification(old, key(original + " {color_name}", "Black", material="TPU-95A"))
+    with pytest.raises(ValueError, match="line"):
+        check_reclassification(old, key(shortened + " {color_name}", "Black", material="TPU-95A"))
+
+
+def test_flexible_description_is_not_a_polymer_even_when_separated():
+    old = key("Flexible-88A {color_name}", "Black", material="TPE")
+    refined = "Flexible (TPE 88A)"
+    check_reclassification(old, key("Flexible-88A {color_name}", "Black", material=refined))
+    with pytest.raises(ValueError, match="line"):
+        check_reclassification(old, key("{color_name}", "Black", material=refined))
+
+
+@pytest.mark.parametrize("original, shortened", [
+    ("TPU95 (Shore D) {color_name}", "(Shore D) {color_name}"),
+    ("D scale TPU95 {color_name}", "D scale {color_name}"),
+    ("TPU95 {color_name} Shore-D", "{color_name} Shore-D"),
+])
+def test_cannot_assume_shore_a_with_a_separate_scale_label(original, shortened):
+    old = key(original, "Black", material="TPU")
+    check_reclassification(old, key(original, "Black", material="TPU-95A"))
+    with pytest.raises(ValueError, match="line"):
+        check_reclassification(old, key(shortened, "Black", material="TPU-95A"))
+
+
 @pytest.mark.parametrize("old, old_material, new, new_material, color, weight", [
     ("HF {color_name}", "TPU", "{color_name}", "TPU-85A", "Black", 1000),        # drops a real qualifier
     ("85A {color_name}", "TPU", "{color_name}", "TPU-95A", "Black", 1000),       # contradicts the name
+    ("TPU90 {color_name}", "TPU", "{color_name}", "TPU-95A", "Black", 1000),     # compact form contradicts
+    ("TPU95-HF {color_name}", "TPU", "{color_name}", "TPU-95A", "Black", 1000),  # drops HF
+    ("TPU95 {color_name}", "TPU", "{color_name}", "TPU-95D", "Black", 1000),     # Shore A is not Shore D
     ("{color_name}", "PLA", "{color_name}", "PLA+", "Black", 1000),              # not a refinement
     ("{color_name}", "TPU", "{color_name}", "TPU-85A", "White", 1000),           # different colour
     ("{color_name}", "TPU", "{color_name}", "TPU-85A", "Black", 500),            # different package
@@ -1205,6 +1272,17 @@ def test_reclassification_mismatch_fails(old, old_material, new, new_material, c
     with pytest.raises(ValueError):
         check_reclassification(key(old, "Black", material=old_material),
                                key(new, color, material=new_material, weight=weight))
+
+
+@pytest.mark.parametrize("material, expected", [
+    ("TPU-90A", {"tpu90", "tpu90a"}),
+    ("TPU-72D", {"tpu72d"}),  # Shore D keeps its letter
+    ("TPU", set()),         # no hardness
+    ("PA6-CF20", set()),    # digits that are not a Shore hardness
+    ("PC+ABS", set()),
+])
+def test_compact_hardness_tokens(material, expected):
+    assert _compact_hardness_tokens(material) == expected
 
 
 TPU_KEY = key("85A {color_name}", "Black", material="TPU")
