@@ -295,6 +295,13 @@ def refines_material(old, new):
     return material_parts(old) < material_parts(new)
 
 
+def _polymer_code(material):
+    # "Flexible" describes the material, but can also be a distinct product-line word.
+    if material.startswith("Flexible (") and material.endswith(")"):
+        return material[len("Flexible ("):-1]
+    return material
+
+
 def _compact_hardness_tokens(material):
     """Name tokens that write a material's polymer and Shore hardness as one word.
 
@@ -305,11 +312,30 @@ def _compact_hardness_tokens(material):
     scale letter may be left out only for Shore A, the convention for filament
     names; a Shore D code needs the ``D`` (``TPU72D``, not ``TPU72``).
     """
-    parts = material_parts(material)
-    hardness = {part for part in parts if re.fullmatch(r"\d+[ad]", part)}
-    polymers = parts - hardness
-    return {polymer + form for polymer in polymers for part in hardness
-            for form in ((part, part[:-1]) if part.endswith("a") else (part,))}
+    # Match the polymer/grade pair in the catalog's supported shorthand forms.
+    # In "Flexible (TPE 88A)", Flexible is a description, not a polymer.
+    # Unknown forms are still valid names; they just cannot be shortened here.
+    match = re.fullmatch(r"(tpu|tpe)[ -]([0-9]+)([ad])", _polymer_code(material).casefold())
+    if not match:
+        return set()
+    polymer, number, scale = match.groups()
+    stem = polymer + number
+    return {stem, stem + scale} if scale == "a" else {stem + scale}
+
+
+def _strip_compact_grade(text, aliases):
+    # Match whole original words, before punctuation is tokenized.
+    if not aliases:
+        return text
+    words = []
+    for word in text.split():
+        grade, sep, suffix = word.partition("-")
+        if grade.casefold() in aliases and (not sep or suffix.casefold() == "hf"):
+            if sep:
+                words.append(suffix)
+        else:
+            words.append(word)
+    return " ".join(words)
 
 
 def reclassification_identity(key, material):
@@ -321,10 +347,18 @@ def reclassification_identity(key, material):
     """
     base = rename_identity(key)
     _filename, manufacturer, template, _name, own_material = key.split("::")[:5]
-    parts = material_parts(material) | _compact_hardness_tokens(material)
+    parts = material_parts(_polymer_code(material))
+    # Keep ambiguous labels intact, including scale annotations on either side
+    # of the color. A bare TPU95 must not imply Shore A in "TPU95 (Shore D)".
+    aliases = set()
+    if (len(re.findall(r"\d+", template)) == 1 and "/" not in template
+            and not re.search(r"\b(?:[ad]|shore[ad]?)\b", template, re.I)):
+        aliases = _compact_hardness_tokens(material)
     prefix, suffix = template.split("{color_name}")
-    line = tuple(tuple(token for token in _rename_line_tokens(text, owner, own_material) if token not in parts)
-                 for text, owner in ((prefix, manufacturer), (suffix, "")))
+    def line_tokens(text, owner):
+        text = _strip_compact_grade(text, aliases)
+        return tuple(t for t in _rename_line_tokens(text, owner, _polymer_code(own_material)) if t not in parts)
+    line = (line_tokens(prefix, manufacturer), line_tokens(suffix, ""))
     return {**{field: value for field, value in base.items() if field != "material"},
             "material": material, "line": line}
 
