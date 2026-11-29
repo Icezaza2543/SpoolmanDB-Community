@@ -14,6 +14,7 @@ Each source filament definition requires:
 
 - `name`: Product-name template, usually containing `{color_name}`.
 - `material`: Material code with a matching entry in `materials.json`.
+  For new carbon-fiber variants, use a verified base polymer. `PETG-CF` passes without a percentage; `CF`, `Carbon Fiber` and loading alone (e.g. `CF15`) do not. CI compares additions against the trusted base even when the proposed baseline already includes them. Existing IDs and exact registry reinstatements keep their historical treatment. Generic polymers such as `TPU` do not need a Shore rating.
 - `density`: Positive number in g/cm³, supported by evidence.
 - `weights`: Array of objects containing `weight` in grams and optional packaging metadata.
 - `diameters`: Array of positive numbers in mm.

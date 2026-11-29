@@ -3,6 +3,7 @@
 import argparse
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -18,6 +19,11 @@ from scripts.compile_filaments import expand_filament_data, load_json
 BASELINE_PATH = ROOT / "contracts" / "compiled_id_baseline.json"
 FILAMENTS_DIR = ROOT / "filaments"
 ALLOWED_TOP_LEVEL_KEYS = {"version", "count", "manifest"}
+# A fiber loading does not identify the polymer either (e.g. CF15 or 15% Carbon Fiber).
+FILLER_ONLY_CF = re.compile(
+    r"(?:\d+(?:\.\d+)?\s*%\s*)?(?:cf|carbon[ -]?fib(?:er|re))(?:[ -]?\d+(?:\.\d+)?\s*%?)?",
+    re.IGNORECASE,
+)
 
 
 class BaselineCheckResult:
@@ -410,6 +416,7 @@ def check_baseline_manifest_detailed(
     except (ValueError, OSError, subprocess.SubprocessError, TypeError) as exc:
         structural_errors.append(f"Failed to check retirement registry: {exc}")
         approved_retired = set()
+        reinstated = set()
 
     # --- CHECK A: Current Source vs Trusted BASE Baseline ---
     for ckey, current_id in sorted(current_manifest.items()):
@@ -437,6 +444,16 @@ def check_baseline_manifest_detailed(
                 warnings.append(msg)
             else:
                 stats["added"] += 1
+                # Only new products, not enrolled history or an exact reinstatement.
+                # Read the source material from the key, never the name or the opaque ID.
+                material = ckey.rsplit("::", 5)[1]
+                if current_id not in reinstated and FILLER_ONLY_CF.fullmatch(material.strip()):
+                    structural_errors.append(
+                        f"New variant '{current_id}' uses '{material}' without a base polymer. "
+                        "Use a verified material such as PETG-CF, or defer the entry. "
+                        "A carbon fiber percentage is not required."
+                    )
+                    continue
                 msg = (
                     f"New variant added (not in baseline): '{current_id}'\n"
                     f"  Current key: '{ckey}'\n"
@@ -608,41 +625,43 @@ def write_baseline_manifest(
             print(f"  {err}", file=sys.stderr)
         sys.exit(1)
 
-    if baseline_path.exists():
-        result = check_baseline_manifest_detailed(
-            baseline_path=baseline_path, filaments_dir=filaments_dir,
-            base_baseline_path=base_baseline_path, retired_path=retired_path,
-            base_retired=base_retired, audits=audits, enrollment=True,
+    # Creating a new output file is still enrollment, not a policy exemption.
+    enrolled = baseline_path if baseline_path.exists() else base_baseline_path
+    if enrolled is None:
+        enrolled = {"version": 1, "count": 0, "manifest": {}}
+    result = check_baseline_manifest_detailed(
+        baseline_path=enrolled, filaments_dir=filaments_dir,
+        base_baseline_path=base_baseline_path, retired_path=retired_path,
+        base_retired=base_retired, audits=audits, enrollment=True,
+    )
+
+    if not result.is_valid_structure:
+        print(
+            f"ERROR: Refusing to update baseline '{baseline_path.name}': baseline or proposed records failed validation.\n"
+            f"  Structural errors:\n" + "\n".join(f"    - {err}" for err in result.structural_errors),
+            file=sys.stderr,
         )
+        sys.exit(1)
 
-        if not result.is_valid_structure:
-            print(
-                f"ERROR: Refusing to update baseline '{baseline_path.name}': existing baseline file is malformed or invalid!\n"
-                f"  Existing baseline must be structurally valid before automated updates can proceed.\n"
-                f"  Structural errors:\n" + "\n".join(f"    - {err}" for err in result.structural_errors),
-                file=sys.stderr,
-            )
-            sys.exit(1)
+    if result.has_breaking_changes and not accept_breaking_changes:
+        print(
+            f"ERROR: Refusing to update baseline '{baseline_path.name}': breaking baseline changes detected!\n"
+            f"  Matched: {result.stats['matched']} | Added: {result.stats['added']} | Rekeyed: {result.stats['rekeyed']} | Changed: {result.stats['changed']} | Removed: {result.stats['removed']}\n"
+            f"  If these breaking changes are intentional, re-run with '--accept-breaking-baseline-changes'.",
+            file=sys.stderr,
+        )
+        sys.exit(1)
 
-        if result.has_breaking_changes and not accept_breaking_changes:
-            print(
-                f"ERROR: Refusing to update baseline '{baseline_path.name}': breaking baseline changes detected!\n"
-                f"  Matched: {result.stats['matched']} | Added: {result.stats['added']} | Rekeyed: {result.stats['rekeyed']} | Changed: {result.stats['changed']} | Removed: {result.stats['removed']}\n"
-                f"  If these breaking changes are intentional, re-run with '--accept-breaking-baseline-changes'.",
-                file=sys.stderr,
-            )
-            sys.exit(1)
-
-        if accept_breaking_changes:
-            print(
-                f"Updating baseline with breaking changes explicitly enabled:\n"
-                f"  Matched: {result.stats['matched']} | Added: {result.stats['added']} | Rekeyed: {result.stats['rekeyed']} | Changed: {result.stats['changed']} | Removed: {result.stats['removed']}"
-            )
-        else:
-            print(
-                f"Updating baseline (additions & rekeys safe update):\n"
-                f"  Matched: {result.stats['matched']} | Added: {result.stats['added']} | Rekeyed: {result.stats['rekeyed']} | Registered retirements: {result.stats['retired']} | Reinstated: {result.stats['reinstated']} | Unregistered removed: 0"
-            )
+    if accept_breaking_changes:
+        print(
+            f"Updating baseline with breaking changes explicitly enabled:\n"
+            f"  Matched: {result.stats['matched']} | Added: {result.stats['added']} | Rekeyed: {result.stats['rekeyed']} | Changed: {result.stats['changed']} | Removed: {result.stats['removed']}"
+        )
+    else:
+        print(
+            f"Updating baseline (additions & rekeys safe update):\n"
+            f"  Matched: {result.stats['matched']} | Added: {result.stats['added']} | Rekeyed: {result.stats['rekeyed']} | Registered retirements: {result.stats['retired']} | Reinstated: {result.stats['reinstated']} | Unregistered removed: 0"
+        )
 
     payload = {
         "version": 1,
