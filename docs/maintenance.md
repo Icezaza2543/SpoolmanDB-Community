@@ -87,6 +87,16 @@ CI runs the same check, with `--if-renames`, on every change that adds a `rename
 
 Report every old → new mapping in the change, and keep ordinary data additions in separate changes.
 
+Open one rename PR per manufacturer by default. Repeat `--rename OLD NEW MATERIAL`
+in the same invocation when several families are approved together. Split them into separate
+PRs only when the owner needs to approve the groups separately.
+
+Include the exact helper arguments and the reviewed mappings in the PR description.
+Merge serially. After each merge, regenerate the next migration from the latest `origin/main`
+and re-run `--verify --base-ref <starting-main-sha>` and CI. Compare its exact old/new
+pairs to the approved list again. Do not resolve registry or baseline conflicts by copying
+one side wholesale.
+
 Two things are never part of a rename migration:
 - **`display_name` overrides:** the helper never edits `display_name`, and it refuses to rename a group whose colors have one. Overrides stay as they are; changing such a group needs its own review.
 - **Baseline key changes:** a rename migration may not change the identity key of any record that keeps its public ID, and the scope check rejects it. Any baseline key change (rekey) still needs separate approval through its own change.

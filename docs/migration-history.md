@@ -14,6 +14,27 @@ The campaign **closed on 2026-10-05** with **2,022 registered retirements** and 
 
 CI rejects unresolved candidates under the documented duplicate-matching rules. The only current exemption is the exact OV083 membership in `not_duplicates.json`; detection does not prove that every physically equivalent product is identifiable. See [the campaign closure](audits/2026-10-04-duplicate-campaign-final.md#closure-2026-10-05) and [the remaining future-work backlog](audits/duplicate-backlog.md). The brand sections below retain their original migration checkpoints.
 
+### Upstream naming alignment: 13 rename PRs (2026-12-09)
+
+This batch replaced 337 public IDs one-to-one without changing the catalog count
+(52,177) or the underlying products. Each PR describes its exact mappings.
+
+| Manufacturer | Community PRs | Replacements |
+| --- | --- | ---: |
+| 3DXTECH | [#94 ABS](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/94) | 64 |
+| NTH Grillon | [#95 PLA](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/95) | 48 |
+| CR3D | [#96 FibCR20 (ABS+GF20)](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/96), [#97 ABS](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/97), [#98 PETG](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/98) | 59 |
+| FlashForge | [#99 PLA](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/99), [#100 Pro](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/100), [#101 Starter](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/101) | 91 |
+| eSUN | [#102 Basic](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/102), [#103 Matte](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/103), [#104 Silk Magic](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/104), [#105 Silk Mystic](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/105), [#106 lite](https://github.com/Icezaza2543/SpoolmanDB-Community/pull/106) | 75 |
+| **Total** | | **337** |
+
+Upstream references: Donkie/SpoolmanDB [#520](https://github.com/Donkie/SpoolmanDB/pull/520),
+[#522](https://github.com/Donkie/SpoolmanDB/pull/522), and
+[#527](https://github.com/Donkie/SpoolmanDB/pull/527).
+Existing imported spools retain their local data. Spoolman does not redirect old
+catalog IDs; integrations can look up the old ID's `replaced_by` in the
+[published retirement registry](https://icezaza2543.github.io/SpoolmanDB-Community/retired_ids.json).
+
 ### Polymaker rename migration (2026-11-25)
 
 This is an **intentional breaking catalog migration**. It applies the upstream Polymaker name cleanup ([Donkie/SpoolmanDB#518](https://github.com/Donkie/SpoolmanDB/pull/518)) to 13 groups. Exactly 1,046 IDs are retired, each replaced by one new ID for the same physical record, so the catalog stays at 52,158 records. Material, package, colour and metadata are unchanged. The nine material changes in #518 are not included. See the [migration record](audits/2026-11-25-polymaker-rename.md) for the full mapping.
