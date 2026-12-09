@@ -14065,14 +14065,14 @@
       "retired_key": "filamentworld.json::Filamentworld::PLA Basic {color_name}::PLA Basic Dark Green::PLA::1000::1.75::plastic::False"
     },
     "flashforge_pla_pla-grey_500_175_p": {
-      "replaced_by": "flashforge_pla_pla-gray_500_175_p",
+      "replaced_by": "flashforge_pla_gray_500_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-flashforge-owner-closure.json",
       "source": "9dc99984c5f5e63f79a3d4fc9c11ca650427a9dc",
       "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Grey::PLA::500.0::1.75::plastic::False"
     },
     "flashforge_pla_pla-grey_1000_175_p": {
-      "replaced_by": "flashforge_pla_pla-gray_1000_175_p",
+      "replaced_by": "flashforge_pla_gray_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-flashforge-owner-closure.json",
       "source": "9dc99984c5f5e63f79a3d4fc9c11ca650427a9dc",
@@ -28399,6 +28399,468 @@
       "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
       "source": "772db6730b2adfd046be91d64914665268f1362e",
       "retired_key": "cr3d.json::CR3D::PETG {color_name}::PETG Wasserblau Magic::PETG::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-black_1000_175_p": {
+      "replaced_by": "flashforge_pla_black_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Black::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-black_500_175_p": {
+      "replaced_by": "flashforge_pla_black_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Black::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-blue_1000_175_p": {
+      "replaced_by": "flashforge_pla_blue_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Blue::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-blue_500_175_p": {
+      "replaced_by": "flashforge_pla_blue_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Blue::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-bluetopinkgradient_1000_175_p": {
+      "replaced_by": "flashforge_pla_bluetopinkgradient_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Blue to Pink Gradient::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-bluetopinkgradient_500_175_p": {
+      "replaced_by": "flashforge_pla_bluetopinkgradient_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Blue to Pink Gradient::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-bluetoyellowgradient_1000_175_p": {
+      "replaced_by": "flashforge_pla_bluetoyellowgradient_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Blue to Yellow Gradient::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-bluetoyellowgradient_500_175_p": {
+      "replaced_by": "flashforge_pla_bluetoyellowgradient_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Blue to Yellow Gradient::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-brown_1000_175_p": {
+      "replaced_by": "flashforge_pla_brown_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Brown::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-brown_500_175_p": {
+      "replaced_by": "flashforge_pla_brown_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Brown::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-burnttitanium_1000_175_p": {
+      "replaced_by": "flashforge_pla_burnttitanium_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Burnt Titanium::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-burnttitanium_500_175_p": {
+      "replaced_by": "flashforge_pla_burnttitanium_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Burnt Titanium::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-flexiblegreen_1000_175_p": {
+      "replaced_by": "flashforge_pla_flexiblegreen_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Flexible Green::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-flexiblegreen_500_175_p": {
+      "replaced_by": "flashforge_pla_flexiblegreen_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Flexible Green::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-flexiblenatural_1000_175_p": {
+      "replaced_by": "flashforge_pla_flexiblenatural_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Flexible Natural::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-flexiblenatural_500_175_p": {
+      "replaced_by": "flashforge_pla_flexiblenatural_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Flexible Natural::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-flexibleorange_1000_175_p": {
+      "replaced_by": "flashforge_pla_flexibleorange_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Flexible Orange::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-flexibleorange_500_175_p": {
+      "replaced_by": "flashforge_pla_flexibleorange_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Flexible Orange::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-flexiblepurple_1000_175_p": {
+      "replaced_by": "flashforge_pla_flexiblepurple_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Flexible Purple::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-flexiblepurple_500_175_p": {
+      "replaced_by": "flashforge_pla_flexiblepurple_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Flexible Purple::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-flexiblered_1000_175_p": {
+      "replaced_by": "flashforge_pla_flexiblered_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Flexible Red::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-flexiblered_500_175_p": {
+      "replaced_by": "flashforge_pla_flexiblered_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Flexible Red::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-flexibleyellow_1000_175_p": {
+      "replaced_by": "flashforge_pla_flexibleyellow_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Flexible Yellow::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-flexibleyellow_500_175_p": {
+      "replaced_by": "flashforge_pla_flexibleyellow_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Flexible Yellow::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-galaxyblue_1000_175_p": {
+      "replaced_by": "flashforge_pla_galaxyblue_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Galaxy Blue::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-galaxyblue_500_175_p": {
+      "replaced_by": "flashforge_pla_galaxyblue_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Galaxy Blue::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-gold_1000_175_p": {
+      "replaced_by": "flashforge_pla_gold_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Gold::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-gold_500_175_p": {
+      "replaced_by": "flashforge_pla_gold_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Gold::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-gray_1000_175_p": {
+      "replaced_by": "flashforge_pla_gray_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Gray::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-gray_500_175_p": {
+      "replaced_by": "flashforge_pla_gray_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Gray::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-green_1000_175_p": {
+      "replaced_by": "flashforge_pla_green_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Green::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-green_500_175_p": {
+      "replaced_by": "flashforge_pla_green_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Green::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-lightgreen_1000_175_p": {
+      "replaced_by": "flashforge_pla_lightgreen_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Light Green::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-lightgreen_500_175_p": {
+      "replaced_by": "flashforge_pla_lightgreen_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Light Green::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-marsala_1000_175_p": {
+      "replaced_by": "flashforge_pla_marsala_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Marsala::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-marsala_500_175_p": {
+      "replaced_by": "flashforge_pla_marsala_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Marsala::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-natural_1000_175_p": {
+      "replaced_by": "flashforge_pla_natural_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Natural::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-natural_500_175_p": {
+      "replaced_by": "flashforge_pla_natural_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Natural::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-orange_1000_175_p": {
+      "replaced_by": "flashforge_pla_orange_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Orange::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-orange_500_175_p": {
+      "replaced_by": "flashforge_pla_orange_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Orange::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-orangetogreengradient_1000_175_p": {
+      "replaced_by": "flashforge_pla_orangetogreengradient_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Orange to Green Gradient::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-orangetogreengradient_500_175_p": {
+      "replaced_by": "flashforge_pla_orangetogreengradient_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Orange to Green Gradient::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-pink_1000_175_p": {
+      "replaced_by": "flashforge_pla_pink_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Pink::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-pink_500_175_p": {
+      "replaced_by": "flashforge_pla_pink_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Pink::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-purple_1000_175_p": {
+      "replaced_by": "flashforge_pla_purple_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Purple::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-purple_500_175_p": {
+      "replaced_by": "flashforge_pla_purple_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Purple::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-rainbow_1000_175_p": {
+      "replaced_by": "flashforge_pla_rainbow_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Rainbow::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-rainbow_500_175_p": {
+      "replaced_by": "flashforge_pla_rainbow_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Rainbow::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-red_1000_175_p": {
+      "replaced_by": "flashforge_pla_red_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Red::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-red_500_175_p": {
+      "replaced_by": "flashforge_pla_red_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Red::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-rose_1000_175_p": {
+      "replaced_by": "flashforge_pla_rose_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Rose::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-rose_500_175_p": {
+      "replaced_by": "flashforge_pla_rose_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Rose::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-silver_1000_175_p": {
+      "replaced_by": "flashforge_pla_silver_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Silver::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-silver_500_175_p": {
+      "replaced_by": "flashforge_pla_silver_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Silver::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-skin_1000_175_p": {
+      "replaced_by": "flashforge_pla_skin_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Skin::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-skin_500_175_p": {
+      "replaced_by": "flashforge_pla_skin_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Skin::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-skydiverblue_1000_175_p": {
+      "replaced_by": "flashforge_pla_skydiverblue_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Skydiver Blue::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-skydiverblue_500_175_p": {
+      "replaced_by": "flashforge_pla_skydiverblue_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Skydiver Blue::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-sparkleclear_1000_175_p": {
+      "replaced_by": "flashforge_pla_sparkleclear_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Sparkle Clear::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-sparkleclear_500_175_p": {
+      "replaced_by": "flashforge_pla_sparkleclear_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Sparkle Clear::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-tangerine_1000_175_p": {
+      "replaced_by": "flashforge_pla_tangerine_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Tangerine::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-tangerine_500_175_p": {
+      "replaced_by": "flashforge_pla_tangerine_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Tangerine::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-white_1000_175_p": {
+      "replaced_by": "flashforge_pla_white_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - White::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-white_500_175_p": {
+      "replaced_by": "flashforge_pla_white_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - White::PLA::500.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-yellow_1000_175_p": {
+      "replaced_by": "flashforge_pla_yellow_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Yellow::PLA::1000.0::1.75::plastic::False"
+    },
+    "flashforge_pla_pla-yellow_500_175_p": {
+      "replaced_by": "flashforge_pla_yellow_500_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/pull/527",
+      "source": "772db6730b2adfd046be91d64914665268f1362e",
+      "retired_key": "flashforge.json::FlashForge::PLA - {color_name}::PLA - Yellow::PLA::500.0::1.75::plastic::False"
     }
   }
 }
