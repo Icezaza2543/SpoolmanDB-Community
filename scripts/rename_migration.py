@@ -65,6 +65,7 @@ import copy
 import json
 import os
 from pathlib import Path
+import shlex
 import shutil
 import subprocess
 import sys
@@ -591,6 +592,24 @@ def verify_main(base_ref, if_renames=False):
     return 0
 
 
+# Arguments that select the base or the mode; a regen line sets them itself.
+REGEN_OMIT = {"--base-ref": 1, "--apply": 0, "--verify": 0, "--if-renames": 0}
+
+
+def regen_line(argv):
+    """The ``regen:`` line for a PR description, which ``restack_rename.py`` replays on a newer main."""
+    words, i = [], 0
+    while i < len(argv):
+        word = argv[i]
+        if word in REGEN_OMIT:
+            i += 1 + REGEN_OMIT[word]
+            continue
+        if not word.startswith("--base-ref="):
+            words.append(word)
+        i += 1
+    return "regen: " + shlex.join(["python", "scripts/rename_migration.py", *words, "--apply"])
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--file", help="destination manufacturer file name in filaments/, e.g. addnorth.json")
@@ -756,6 +775,8 @@ def main(argv=None):
     if audit_path:
         touched.append(audit_path.as_posix())
     print("Applied: " + ", ".join(touched))
+    print("\nPaste this line into the PR description so scripts/restack_rename.py can rebuild it:")
+    print(regen_line(sys.argv[1:] if argv is None else list(argv)))
     return 0
 
 if __name__ == "__main__":
