@@ -579,6 +579,7 @@ def write_baseline_manifest_atomic(
     tmp_file = tempfile.NamedTemporaryFile(
         mode="w",
         encoding="utf-8",
+        newline="\n",
         dir=baseline_dir,
         prefix=f".{baseline_path.name}.",
         suffix=".tmp",
