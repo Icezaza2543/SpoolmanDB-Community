@@ -95,11 +95,11 @@ Snapmaker Matte PLA and SnapSpeed PLA were also inspected; no independently safe
 
 ### Older generic PETG overlaps — HISTORICAL_ID_REVIEW
 
-[Issue #66](https://github.com/Icezaza2543/SpoolmanDB-Community/issues/66) remains open for the overlapping historical `Kingroon PETG {color_name}` and `PETG {color_name}` groups. Adding the evidenced PETG Basic line does not resolve those older overlaps. All older definitions, metadata, public IDs and baseline keys are preserved; no rename, deletion, rekey or namespace consolidation is authorized by this import. Reopen that part only for an explicitly approved, identity-safe resolution.
+[Issue #66](https://github.com/Icezaza2543/SpoolmanDB-Community/issues/66) is closed. The PETG Basic import was separate from the [reviewed Kingroon duplicate migration](https://github.com/Icezaza2543/SpoolmanDB-Community/commit/bbd2fec), which retired five approved duplicate IDs and did not merge PETG Basic.
 
-## Protopasta duplicate-review deferrals — 2026-10-03
+## Protopasta duplicate-review history — 2026-10-03
 
-The owner approved and authorized local application of 38 other Protopasta duplicate groups (41 retirements), including the three Simply line/color bindings, but deferred the following four groups. Exact identities, approved mappings, printing-metadata evidence and document-link decisions are retained in the [review audit](audits/2026-10-03-protopasta-duplicate-review.json). The migration does not authorize changes to these deferred groups.
+The initial [review](audits/2026-10-03-protopasta-duplicate-review.json) approved 38 groups (41 retirements) and deferred the four groups below. All four were later resolved in the [line/color backlog review](audits/2026-10-04-protopasta-line-color-review.md). The table preserves the original blockers for reference; these are not pending decisions.
 
 | Group | Preserved source pair | Blocker |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ The owner approved and authorized local application of 38 other Protopasta dupli
 | P009 | `protopasta_pla_texasteablackwithgoldglitter_1000_175_c` / `protopasta_pla_platexasteablackwithgoldglitter_1000_175_c` | Glitter qualifier is in the survivor family template versus the other source color; current Rule 5 decomposition rejects the mapping. |
 | P016 | `protopasta_pla_texasteablackwithgoldglitter_500_175_c` / `protopasta_pla_platexasteablackwithgoldglitter_500_175_c` | Same Glitter line/color decomposition blocker. |
 
-No tooling change or retirement of these four groups is authorized now. All eight IDs remain intact. Recycled PETG and Recycled Carbon Fiber PETG density also remain unresolved: current base-line SDS documents report 1.2 g/cc but do not explicitly identify the RPET variants; the owner approved retaining survivor density 1.24 unresolved. P034/P041 printing values use owner-approved family-level PETG/PETG-CF7 material-table evidence, not an inferred temperature range. Current official product-line printing guidance is valid evidence without lot binding; exact lot binding is required only for packaging/spool/tare, which remain untouched. Wrong PLA/HTPLA document links were removed from these two recycled survivors; exact RPET documents remain an evidence gap.
+The duplicate resolution did not settle the separate Recycled PETG and Recycled Carbon Fiber PETG density question. Base-line SDS documents report 1.2 g/cc but do not explicitly identify the RPET variants; the owner approved retaining survivor density 1.24 unresolved. P034/P041 printing values use owner-approved family-level PETG/PETG-CF7 evidence. Exact RPET documents remain an evidence gap; incorrect PLA/HTPLA links were removed.
 
 ## Bambu Lab duplicate-review metadata backlog — 2026-10-03
 
