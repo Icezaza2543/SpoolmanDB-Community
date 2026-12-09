@@ -112,6 +112,16 @@ def main():
     filaments_dir = ROOT / "filaments"
     
     success = True
+    registry_path = ROOT / "contracts" / "retired_ids.json"
+    if registry_path.is_file():
+        try:
+            retired = json.loads(registry_path.read_text(encoding="utf-8"))["retired"]
+            if not isinstance(retired, dict) or list(retired) != sorted(retired):
+                print("ERROR: retired_ids.json must list retired IDs in sorted key order.")
+                success = False
+        except (ValueError, TypeError, KeyError) as exc:
+            print(f"ERROR: cannot read retired_ids.json: {exc}")
+            success = False
     
     print("Validating materials.json...")
     if validate_json(materials_schema, materials_data):

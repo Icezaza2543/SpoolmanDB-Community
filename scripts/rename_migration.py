@@ -80,7 +80,7 @@ from scripts.compile_id_baseline import (  # noqa: E402
 from scripts.duplicate_catalog import (
     catalog_records, reclassification_identity, refines_material, corrected_rename_identity, corrected_rename_pair, manufacturer_spelling, rename_identity,
 )  # noqa: E402
-from scripts.retired_ids import MIGRATION_REASONS, load_contract, prior_hop_matches, reviewed_bindings, valid_source  # noqa: E402
+from scripts.retired_ids import MIGRATION_REASONS, load_contract, prior_hop_matches, reviewed_bindings, serialize_registry, valid_source  # noqa: E402
 
 REGISTRY_PATH = ROOT / "contracts" / "retired_ids.json"
 # The only compiled fields a rename may change; a reclassification may also change the material.
@@ -500,13 +500,13 @@ def stage_and_validate(root, filename, previous_file, new_text, registry, base_p
         staged_audit_path = stage / audit_path if audit_path else None
         if staged_audit_path and audit_text:
             staged_audit_path.parent.mkdir(parents=True, exist_ok=True)
-            staged_audit_path.write_text(audit_text, encoding="utf-8")
-        registry_path.write_text(json.dumps(registry, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            staged_audit_path.write_text(audit_text, encoding="utf-8", newline="\n")
+        registry_path.write_text(serialize_registry(registry), encoding="utf-8", newline="\n")
         manifest, errors = compile_current_id_manifest(stage / "filaments")
         if errors:
             return {}, errors
         baseline = {"version": 1, "count": len(manifest), "manifest": dict(sorted(manifest.items()))}
-        baseline_path.write_text(json.dumps(baseline, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        baseline_path.write_text(json.dumps(baseline, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
 
         result = check_baseline_manifest_detailed(
             baseline_path=baseline_path, filaments_dir=stage / "filaments", base_baseline_path=base_payload,

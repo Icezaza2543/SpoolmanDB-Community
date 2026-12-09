@@ -86,8 +86,8 @@ def main():
         summary["manufacturers"][manufacturer] = dict(Counter(
             r["category"] for r in rows if r["manufacturer"] == manufacturer))
     args.output.mkdir(parents=True, exist_ok=True)
-    (args.output / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
-    with (args.output / "records.jsonl").open("w", encoding="utf-8") as output:
+    (args.output / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8", newline="\n")
+    with (args.output / "records.jsonl").open("w", encoding="utf-8", newline="\n") as output:
         for row in rows:
             output.write(json.dumps(row, ensure_ascii=False) + "\n")
     print(json.dumps(summary["counts"], indent=2))
