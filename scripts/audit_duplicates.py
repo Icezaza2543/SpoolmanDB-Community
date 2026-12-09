@@ -163,7 +163,7 @@ def main():
                 path = output / f"{'all' if args.all else args.brand}.{suffix}"
                 if path.exists():
                     raise ValueError(f"report already exists: {path}")
-                path.write_text(content, encoding="utf-8")
+                path.write_text(content, encoding="utf-8", newline="\n")
         else:
             print(json.dumps(report, indent=2, ensure_ascii=False))
         if args.all and report["summary"]["unresolved"]:

@@ -17,7 +17,7 @@ from scripts.audit_duplicates import audit_brand, brand_filename
 from scripts.compile_filaments import expand_filament_data
 from scripts.compile_id_baseline import make_canonical_identity_key, parse_json_without_duplicates, validate_baseline_structure
 from scripts.duplicate_catalog import catalog_digest, catalog_records
-from scripts.retired_ids import check_registry, load_contract, reviewed_bindings, valid_source
+from scripts.retired_ids import check_registry, load_contract, reviewed_bindings, serialize_registry, valid_source
 
 COLOR_FIELDS = {"color_hex": "hex", "color_hexes": "hexes", **{field: field for field in ("codes", "eans", "eans_refill", "fill", "finish", "pattern", "multi_color_direction", "translucent", "glow")}}
 FAMILY_FIELDS = {"density", "extruder_temp", "extruder_temp_range", "bed_temp", "bed_temp_range", "country_of_origin", "sds_url", "tds_url"}
@@ -167,7 +167,9 @@ def apply_plan(root, plan):
             originals[target] = target.read_bytes()
             with tempfile.NamedTemporaryFile(dir=target.parent, prefix=".duplicate-", suffix=".tmp", delete=False) as handle:
                 staged[target] = Path(handle.name)
-                handle.write((json.dumps(payload, indent=2, ensure_ascii=False) + "\n").encode("utf-8"))
+                content = (serialize_registry(payload) if relative == "contracts/retired_ids.json"
+                           else json.dumps(payload, indent=2, ensure_ascii=False) + "\n")
+                handle.write(content.encode("utf-8"))
                 handle.flush()
                 os.fsync(handle.fileno())
         for target, temporary in staged.items():

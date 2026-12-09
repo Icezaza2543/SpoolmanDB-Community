@@ -58,6 +58,7 @@ def main() -> int:
     RESULT_FILE.write_text(
         json.dumps(result, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
+        newline="\n",
     )
     return 0
 

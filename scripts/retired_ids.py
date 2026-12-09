@@ -22,6 +22,12 @@ REASONS = {"duplicate", "rename", "reclassification"}
 MIGRATION_REASONS = {"rename", "reclassification"}
 
 
+def serialize_registry(registry):
+    """Keep insertions local in the registry diff, preserving entry values."""
+    ordered = {**registry, "retired": dict(sorted(registry["retired"].items()))}
+    return json.dumps(ordered, indent=2, ensure_ascii=False) + "\n"
+
+
 def prior_hop_matches(previous, intermediate, target, key):
     hop = previous.get(intermediate, {})
     return hop.get("reason") == "rename" and hop.get("retired_key") == key and hop.get("replaced_by") == target
