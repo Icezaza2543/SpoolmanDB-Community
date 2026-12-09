@@ -102,6 +102,19 @@ renames of different manufacturers usually merge without a registry conflict. Re
 manufacturer still touch neighbouring keys and conflict. Either way, CI must pass on the result
 against the current `main` before merging.
 
+`--apply` prints a `regen:` line. Paste it into the PR description, with one `old -> new` line per
+pair. `scripts/restack_rename.py` then rebuilds the PR on the latest `origin/main`:
+
+```bash
+python scripts/restack_rename.py 123          # dry run: replay, verify, compare pairs
+python scripts/restack_rename.py 123 --push   # update the PR branch (force-with-lease on its head)
+```
+
+It replays the line in a clean temporary worktree and runs `--verify` against the new base, the
+README snapshot and the formatter. It checks that only the migration's files changed and that the
+new pairs equal the pairs in the description. Any difference stops it before it commits or pushes.
+`--base` and `--regen` replay against another commit or command, but only for a dry run.
+
 Two things are never part of a rename migration:
 - **`display_name` overrides:** the helper never edits `display_name`, and it refuses to rename a group whose colors have one. Overrides stay as they are; changing such a group needs its own review.
 - **Baseline key changes:** a rename migration may not change the identity key of any record that keeps its public ID, and the scope check rejects it. Any baseline key change (rekey) still needs separate approval through its own change.

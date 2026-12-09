@@ -37,5 +37,11 @@ Please run the following validation checks locally before submitting. Check all 
 
 ---
 
+## 🔁 Rename migrations (only for `scripts/rename_migration.py` changes)
+
+Paste the `regen:` line that `--apply` printed and every `old -> new` ID pair, so the PR can be rebuilt with `scripts/restack_rename.py`.
+
+---
+
 ## 📌 Additional Notes
 Add any other context, compatibility concerns, or details here.
