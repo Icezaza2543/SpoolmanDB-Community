@@ -93,9 +93,14 @@ PRs only when the owner needs to approve the groups separately.
 
 Include the exact helper arguments and the reviewed mappings in the PR description.
 Merge serially. After each merge, regenerate the next migration from the latest `origin/main`
-and re-run `--verify --base-ref <starting-main-sha>` and CI. Compare its exact old/new
-pairs to the approved list again. Do not resolve registry or baseline conflicts by copying
-one side wholesale.
+and re-run `--verify --base-ref <SHA>` with the `origin/main` commit you regenerated on, then CI.
+Compare its exact old/new pairs to the approved list again. Do not resolve registry or baseline
+conflicts by copying one side wholesale.
+
+The helpers write `retired` in sorted key order, and validation rejects an unsorted registry, so
+renames of different manufacturers usually merge without a registry conflict. Renames within one
+manufacturer still touch neighbouring keys and conflict. Either way, CI must pass on the result
+against the current `main` before merging.
 
 Two things are never part of a rename migration:
 - **`display_name` overrides:** the helper never edits `display_name`, and it refuses to rename a group whose colors have one. Overrides stay as they are; changing such a group needs its own review.
