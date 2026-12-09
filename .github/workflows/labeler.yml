@@ -1,9 +1,15 @@
 name: "PR Labeler"
+# GitHub restricts `pull_request_target` on public repositories by default
+# (https://gh.io/securely-using-pull_request_target#default-policy-for-pull_request_target),
+# so label on `pull_request`. Its token is read-only for forks, which therefore
+# need their labels added by hand.
 on:
-  - pull_request_target
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
 
 jobs:
   label:
+    if: github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     permissions:
       contents: read
