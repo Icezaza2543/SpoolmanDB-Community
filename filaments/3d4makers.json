@@ -285,7 +285,42 @@
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "ASAXX-0000-175-750-3D4M"
+          ]
         },
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "ASAXX-9011-175-750-3D4M"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        240,
+        280
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ]
+    },
+    {
+      "name": "ASA Filament {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
         {
           "weight": 2300,
           "spool_type": "plastic"
@@ -300,7 +335,6 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "ASAXX-0000-175-750-3D4M",
             "ASAXX-0000-175-2300-3D4M"
           ]
         },
@@ -308,7 +342,6 @@
           "name": "Black",
           "hex": "1a1a1a",
           "codes": [
-            "ASAXX-9011-175-750-3D4M",
             "ASAXX-9011-175-2300-3D4M"
           ]
         }

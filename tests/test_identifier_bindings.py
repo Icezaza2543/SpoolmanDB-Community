@@ -32,6 +32,19 @@ def compiled_catalog():
     return {row["record"]["id"]: row["record"] for row in catalog_records(ROOT)}
 
 
+@pytest.mark.parametrize("target_id,sku", [
+    ("3d4makers_asa_asafilamentnatural_750_175_p", "ASAXX-0000-175-750-3D4M"),
+    ("3d4makers_asa_asafilamentnatural_2300_175_p", "ASAXX-0000-175-2300-3D4M"),
+    ("3d4makers_asa_asafilamentblack_750_175_p", "ASAXX-9011-175-750-3D4M"),
+    ("3d4makers_asa_asafilamentblack_2300_175_p", "ASAXX-9011-175-2300-3D4M"),
+])
+def test_3d4makers_asa_sku_only_matches_exact_variant(compiled_catalog, target_id, sku):
+    targets = {rid for rid, record in compiled_catalog.items()
+               if record["manufacturer"] == "3D4Makers" and sku in (record.get("codes") or [])}
+    assert targets == {target_id}
+    assert compiled_catalog[target_id]["codes"] == [sku]
+
+
 @pytest.mark.parametrize("target_id,sku,gtin,variant", ABS_BINDINGS, ids=[row[0] for row in ABS_BINDINGS])
 def test_3d4makers_abs_identifiers_only_match_exact_variant(compiled_catalog, target_id, sku, gtin, variant):
     """Catch cross-weight/diameter/package/color identifier inheritance in real output."""

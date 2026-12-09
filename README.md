@@ -51,10 +51,10 @@ For integrations that store public IDs, consult the [retired-ID registry](https:
 | --- | ---: |
 | Manufacturer source files | 492 |
 | Material definitions | 157 |
-| Source filament objects | 12,381 |
-| Color entries | 35,610 |
+| Source filament objects | 12,382 |
+| Color entries | 35,612 |
 | Compiled filament variants | 52,177 |
-| Source filaments with country of origin | 9,716 |
+| Source filaments with country of origin | 9,717 |
 | Source filaments with TDS/product links | 5,696 |
 | Source filaments with SDS links | 1,851 |
 | Manufacturer product code/ID entries | 12,715 |
