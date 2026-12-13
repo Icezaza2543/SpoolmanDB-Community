@@ -2953,7 +2953,69 @@
         {
           "weight": 800,
           "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Jet Black",
+          "hex": "292824"
         },
+        {
+          "name": "Lipstick Red",
+          "hex": "D02F37"
+        },
+        {
+          "name": "Natural",
+          "hex": "D6D6CD"
+        },
+        {
+          "name": "Olive Green",
+          "hex": "72794F"
+        },
+        {
+          "name": "Prusa Galaxy Black",
+          "hex": "2F2F2F"
+        },
+        {
+          "name": "Prusa Green",
+          "hex": "00FA9A"
+        },
+        {
+          "name": "Prusa Orange",
+          "hex": "F55928"
+        },
+        {
+          "name": "Prusa Pro Green",
+          "hex": "7BDDBD"
+        },
+        {
+          "name": "Sapphire Blue",
+          "hex": "3B4468"
+        },
+        {
+          "name": "Signal White",
+          "hex": "E3DFD9"
+        }
+      ],
+      "extruder_temp_range": [
+        250,
+        270
+      ],
+      "bed_temp_range": [
+        100,
+        120
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-asa/"
+    },
+    {
+      "name": "{color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
         {
           "weight": 850,
           "spool_type": "plastic"
@@ -2966,7 +3028,33 @@
         {
           "name": "Jet Black",
           "hex": "292824"
-        },
+        }
+      ],
+      "extruder_temp_range": [
+        250,
+        270
+      ],
+      "bed_temp_range": [
+        100,
+        120
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://prusament.com/materials/prusament-asa/"
+    },
+    {
+      "name": "ASA {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 850,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "Lipstick Red",
           "hex": "D02F37"
