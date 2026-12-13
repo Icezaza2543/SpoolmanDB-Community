@@ -889,7 +889,7 @@
       "finish": "matte"
     },
     {
-      "name": "PLA {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -924,16 +924,8 @@
           "hex": "BBDB4B"
         },
         {
-          "name": "Rapid Black",
-          "hex": "000000"
-        },
-        {
           "name": "Rapid Cold white",
           "hex": "EAECF5"
-        },
-        {
-          "name": "Rapid Grey",
-          "hex": "949A9E"
         },
         {
           "name": "Rapid Magenta",
@@ -970,6 +962,40 @@
         {
           "name": "Rapid Yellow",
           "hex": "F2DE00"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "country_of_origin": "CN"
+    },
+    {
+      "name": "PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 184
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Rapid Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Rapid Grey",
+          "hex": "949A9E"
         }
       ],
       "extruder_temp_range": [
