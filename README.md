@@ -27,7 +27,7 @@ The Explorer's copy button only copies the URL. It cannot configure or access yo
 
 - Browse responsive product cards or switch to a comparison table; open details with the keyboard.
 - Share a filtered search or link to an individual variant.
-- Search by manufacturer, material, color, product code or EAN.
+- Search by manufacturer, material, color, product code, EAN or public ID.
 - Compare diameter, net weight and packaging; missing values remain visible.
 - Follow available TDS/SDS references and inspect the source schemas.
 - Use Analytics for catalog coverage and Contributor Tools to find the right source file.
@@ -41,6 +41,17 @@ We prefer manufacturer product pages, technical documents and recorded measureme
 Historical public IDs are protected by a baseline gate. Community extensions include document links, product identifiers and refill metadata. Some fields are supported by upstream SpoolmanDB but are not consumed by the Spoolman application. [Read the field compatibility matrix](docs/UPSTREAM_COMPATIBILITY.md).
 
 For integrations that store public IDs, consult the [retired-ID registry](https://icezaza2543.github.io/SpoolmanDB-Community/retired_ids.json). The [Polymaker migration](docs/audits/2026-11-25-polymaker-rename.md) renamed 1,046 IDs without changing materials or packaging. The [AzureFilm pilot](docs/audits/2026-11-23-azurefilm-reclassification.md) was a separate material correction. Spoolman keeps existing local spool data but does not follow these mappings automatically.
+
+## Find a replacement ID
+
+Paste a full retired ID into [Explorer](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer).
+For example, [look up the old eSUN PLA-lite Black ID](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?q=esun_pla_pla-liteblack_1000_175_c).
+Select **Copy current ID** to update your integration, or follow the displayed ID to share the current variant.
+The Explorer lookup does not change your Spoolman server or imported spools.
+
+For bulk updates, download [retired_ids.json](https://icezaza2543.github.io/SpoolmanDB-Community/retired_ids.json)
+and read `retired[old_id].replaced_by`. Check the target against the current [catalog](https://icezaza2543.github.io/SpoolmanDB-Community/filaments.json).
+The [migration history](docs/migration-history.md) includes the 337 replacements in #94–#106.
 
 ## Current snapshot
 

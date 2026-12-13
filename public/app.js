@@ -44,6 +44,9 @@
 
     const state = {
         filaments: [],
+        ids: new Set(),
+        retired: null,
+        registryStatus: "idle",
         materials: [],
         matches: [],
         manufacturerCounts: new Map(),
@@ -178,6 +181,8 @@
             }, 100);
         });
 
+        document.querySelector("#registry-link").href = SERVED_FROM_PUBLIC_DIR
+            ? "../contracts/retired_ids.json" : "retired_ids.json";
         bindCopyButtons();
         bindQualityDashboard();
         bindSchemaViewer();
@@ -208,6 +213,7 @@
             ]);
 
             state.filaments = Array.isArray(filaments) ? filaments : [];
+            state.ids = new Set(state.filaments.map(item => item.id));
             state.materials = Array.isArray(materials) ? materials : [];
 
             populateFilters();
@@ -957,8 +963,56 @@
         throw new Error(errors.join("; "));
     }
 
-    function populateFilters() {
-        const query = elements.search.value.trim().toLowerCase();
+    function catalogQuery(value) {
+        const text = value.trim().toLowerCase();
+        const current = state.ids.has(text);
+        const entry = !current && state.retired && Object.hasOwn(state.retired, text)
+            ? state.retired[text] : null;
+        const replacement = state.ids.has(entry?.replaced_by) ? entry.replaced_by : null;
+        return { text, replacement, exact: current ? text : replacement };
+    }
+
+    function matchesCatalog(item, query) {
+        if (query.exact) return item.id === query.exact;
+        return !query.text || searchText(item).includes(query.text);
+    }
+
+    async function loadRetirements() {
+        state.registryStatus = "loading";
+        try {
+            const registry = await fetchJson([document.querySelector("#registry-link").href]);
+            if (!registry?.retired || typeof registry.retired !== "object") throw new Error("Invalid registry");
+            state.retired = registry.retired;
+            state.registryStatus = "ready";
+        } catch {
+            state.registryStatus = "unavailable";
+        }
+        // The search or route can change while the request is in flight.
+        if (window.location.hash.startsWith("#explorer")) renderFilteredResults(false);
+    }
+
+    function showIdLookup(query) {
+        const panel = document.querySelector("#id-lookup");
+        const message = document.querySelector("#id-message");
+        const link = document.querySelector("#replacement-id");
+        const copy = document.querySelector("#copy-replacement");
+        const lookup = !state.ids.has(query.text) && /_\d+_\d+_[pcmrun]$/.test(query.text);
+        if (lookup && state.registryStatus === "idle") loadRetirements();
+        panel.hidden = !lookup || (state.registryStatus === "ready" && !query.replacement);
+        link.hidden = copy.hidden = !query.replacement;
+        if (panel.hidden) return;
+        if (query.replacement) {
+            message.textContent = "This ID was retired. Use the current catalog ID below.";
+            link.textContent = query.replacement;
+            link.href = catalogLink({ id: query.replacement });
+        } else {
+            message.textContent = state.registryStatus === "loading"
+                ? "Checking retired IDs…"
+                : "Retired IDs are unavailable. Reload to retry or open the registry.";
+        }
+    }
+
+    function populateFilters(query = catalogQuery(elements.search.value)) {
         const material = elements.material.value;
         const manufacturer = elements.manufacturer.value;
         const diameter = elements.diameter.value;
@@ -969,7 +1023,7 @@
             if (manufacturer && item.manufacturer !== manufacturer) return false;
             if (diameter && String(item.diameter) !== diameter) return false;
             if (spool && spoolValue(item) !== spool) return false;
-            if (query && !searchText(item).includes(query)) return false;
+            if (!matchesCatalog(item, query)) return false;
             return true;
         });
 
@@ -978,7 +1032,7 @@
             if (material && item.material !== material) return false;
             if (diameter && String(item.diameter) !== diameter) return false;
             if (spool && spoolValue(item) !== spool) return false;
-            if (query && !searchText(item).includes(query)) return false;
+            if (!matchesCatalog(item, query)) return false;
             return true;
         });
 
@@ -987,7 +1041,7 @@
             if (material && item.material !== material) return false;
             if (manufacturer && item.manufacturer !== manufacturer) return false;
             if (spool && spoolValue(item) !== spool) return false;
-            if (query && !searchText(item).includes(query)) return false;
+            if (!matchesCatalog(item, query)) return false;
             return true;
         });
 
@@ -996,7 +1050,7 @@
             if (material && item.material !== material) return false;
             if (manufacturer && item.manufacturer !== manufacturer) return false;
             if (diameter && String(item.diameter) !== diameter) return false;
-            if (query && !searchText(item).includes(query)) return false;
+            if (!matchesCatalog(item, query)) return false;
             return true;
         });
 
@@ -1075,9 +1129,10 @@
     }
 
     function renderFilteredResults(syncUrl = true) {
-        populateFilters();
+        const query = catalogQuery(elements.search.value);
+        showIdLookup(query);
+        populateFilters(query);
 
-        const query = elements.search.value.trim().toLowerCase();
         const material = elements.material.value;
         const manufacturer = elements.manufacturer.value;
         const diameter = elements.diameter.value;
@@ -1096,7 +1151,7 @@
             if (spool && spoolValue(item) !== spool) {
                 return false;
             }
-            if (query && !searchText(item).includes(query)) {
+            if (!matchesCatalog(item, query)) {
                 return false;
             }
             return true;
@@ -1127,7 +1182,7 @@
         }
         elements.resultsSummary.textContent =
             (visible.length ? formatNumber(start + 1) + "–" + formatNumber(start + visible.length) + " of " : "") + formatNumber(state.matches.length) + " matches";
-        elements.activeFilters.textContent = describeFilters(query, material, manufacturer, diameter, spool);
+        elements.activeFilters.textContent = describeFilters(query.text, material, manufacturer, diameter, spool);
         document.querySelector("#page-status").textContent = "Page " + (state.catalogPage + 1) + " of " + pages;
         document.querySelector("#previous-page").disabled = state.catalogPage === 0;
         document.querySelector("#next-page").disabled = state.catalogPage + 1 >= pages;

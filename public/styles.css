@@ -1635,6 +1635,28 @@ main { padding-top: 36px; }
 .explorer-page .split-heading { display: block; }
 .explorer-page .filter-rail { margin-top: 24px; grid-template-columns: 2fr 1.2fr 1fr .8fr 1fr auto; }
 .catalog-toolbar, .catalog-actions, .catalog-pagination { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.active-filter-line { overflow-wrap: anywhere; }
+.id-lookup {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 20px;
+    padding: 18px 20px;
+    border: 1px solid var(--line-strong);
+    border-left: 3px solid var(--primary);
+    border-radius: var(--radius);
+    background: var(--surface-warm);
+    color: var(--text-secondary);
+}
+#id-message { flex-basis: 100%; }
+#replacement-id {
+    flex: 1 1 22rem;
+    min-width: 0;
+    font: 0.9rem/1.6 "JetBrains Mono", monospace;
+    color: var(--primary-soft);
+    overflow-wrap: anywhere;
+}
+#registry-link { color: var(--cyan); font-size: 0.875rem; }
 .catalog-toolbar { justify-content: space-between; margin: 20px 0; }
 .catalog-toolbar p { margin: 0; color: var(--text-secondary); }
 .catalog-actions .button { min-height: 42px; padding: 8px 14px; }

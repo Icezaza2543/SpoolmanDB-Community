@@ -216,13 +216,13 @@
                 <div>
                     <span class="eyebrow">THE COMMUNITY CATALOG</span>
                     <h1 id="explorer-title">Find your next filament.</h1>
-                    <p>Search a brand, material or color. Check the details before adding it to your shelf.</p>
+                    <p>Search by brand, material, color or code. Paste a retired ID to find its replacement.</p>
                 </div>
 
                 <form class="filter-rail" id="filters">
                     <label class="search-field">
                         <span>Search</span>
-                        <input id="search" type="search" placeholder="Try Sunlu, PETG, blue or a product code…" autocomplete="off">
+                        <input id="search" type="search" placeholder="Brand, color, product code or ID…" autocomplete="off">
                     </label>
                     <label>
                         <span>Manufacturer</span>
@@ -255,6 +255,12 @@
             </div>
 
             <p class="active-filter-line" id="active-filters">No filters applied.</p>
+            <aside class="id-lookup" id="id-lookup" aria-live="polite" hidden>
+                <span id="id-message"></span>
+                <a id="replacement-id" hidden></a>
+                <button type="button" class="button button-primary" id="copy-replacement" data-copy="#replacement-id" hidden>Copy current ID</button>
+                <a id="registry-link" href="retired_ids.json">ID registry (JSON)</a>
+            </aside>
             <div class="catalog-toolbar">
                 <p id="results-summary" role="status" aria-live="polite">Waiting for data...</p>
                 <div class="catalog-actions" aria-label="Catalog view">
