@@ -51,6 +51,13 @@ For an approved duplicate migration, report the exact registered retirements sep
 
 A `rename` entry retires an ID whose group template was renamed to follow the upstream SpoolmanDB naming convention: `name` does not repeat the `material` or `manufacturer` (for PETG, `"PETG - {color_name}"` becomes `"{color_name}"`). The replacement is the **new** ID of the same physical record. It must not be an existing historical ID; merging into an existing record is a `duplicate`. `scripts/retired_ids.py` requires the same source file, manufacturer, material, weight, diameter, spool type, refill status and color. The product line may differ only by text repeating the manufacturer or the material: material tokens, `Carbon Fiber`/`Glass Fiber` for a CF/GF material, and symbols such as `™`. Text before and after the color is compared separately. Dropping any other word (`HF`, `2.0`, `Basic`), reordering words or changing material fails closed. Material reclassification (`TPU` → `TPU-95A`) is not a rename; see [Material reclassifications](#material-reclassifications).
 
+When a source color already contains an entire product line, a separate review can bind
+each old key to the exact new key and ID under `repeated_line` in a local audit. This only
+allows a bare `{color_name}` template with the identical literal source color. The removed
+line must occur as a complete phrase within that color, with a color qualifier remaining.
+An earlier duplicate may follow this rename only if its identity matches the reviewed
+intermediate record. Preserve the audit, original evidence and one-hop registry targets.
+
 Run one manufacturer per change from a clean starting commit. `scripts/rename_migration.py` performs the rename, the retirements and the baseline enrollment together:
 
 ```bash

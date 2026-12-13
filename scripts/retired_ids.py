@@ -13,7 +13,7 @@ from scripts.duplicate_catalog import (
 ENTRY_FIELDS = {"replaced_by", "reason", "ref", "source", "retired_key"}
 # duplicate: merged into an existing historical record with the same physical identity.
 # rename: same physical record under a new name; the replacement is a new ID that must
-#         differ only by name text repeating the manufacturer or material.
+#         differ only by redundant manufacturer/material text or an audited repeated line.
 # reclassification: same physical record under a more specific material code
 #         (TPU -> TPU-85A, CF -> PA-CF); the replacement is a new ID whose name may
 #         also drop the text the new code now carries.
@@ -162,6 +162,26 @@ def registry_structure(payload):
     return errors
 
 
+def reviewed_repetition(old_key, new_key, target, binding):
+    """Allow only a reviewed repeated line with the literal source color left intact."""
+    if not isinstance(binding, dict) or binding.get("key") != old_key:
+        return False
+    if binding.get("repeated_line") != {"new_key": new_key, "replaced_by": target}:
+        return False
+    old, new = rename_identity(old_key), rename_identity(new_key)
+    before, after = old_key.split("::"), new_key.split("::")
+    if (after[2] != "{color_name}" or before[2].replace("{color_name}", after[3]) != before[3]
+            or before[:2] != after[:2] or before[4:] != after[4:]):
+        return False
+    prefix, suffix = old["line"]
+    color = new["color"]
+    # One entire repeated phrase, in order, on just one side of the color.
+    phrase = prefix or suffix
+    if not phrase or (prefix and suffix) or len(phrase) >= len(color):
+        return False
+    return any(color[i:i + len(phrase)] == phrase for i in range(len(color) - len(phrase) + 1))
+
+
 def check_registry(head, base, base_manifest, current_manifest, head_manifest, audits=None):
     errors = registry_structure(head) + registry_structure(base)
     if errors:
@@ -171,6 +191,19 @@ def check_registry(head, base, base_manifest, current_manifest, head_manifest, a
     historical_ids = set(base_manifest.values())
     restored = set()
     audits = audits or {}
+    repeated_targets = {}
+    for identity, binding in audits.items():
+        hop = retired.get(identity, {})
+        if (hop.get("reason") == "rename" and isinstance(binding, dict)
+                and "repeated_line" in binding and hop["replaced_by"] in current_ids):
+            target = hop["replaced_by"]
+            try:
+                if reviewed_repetition(hop["retired_key"], current_ids[target], target, binding):
+                    repeated_targets[target] = identity
+                else:
+                    errors.append(f"registry {identity}: invalid repeated-line proof")
+            except (ValueError, TypeError) as exc:
+                errors.append(f"registry {identity}: invalid repeated-line proof: {exc}")
     trusted_keys = set(base_manifest) | set(current_manifest) | {
         entry["retired_key"] for entry in retired.values()
     }
@@ -221,6 +254,8 @@ def check_registry(head, base, base_manifest, current_manifest, head_manifest, a
                 if entry["reason"] == "reclassification":
                     check_reclassification(stored_key, current_ids[target])
                     old = new = None
+                elif rename and repeated_targets.get(target) == old_id:
+                    old = new = None  # Both exact keys and the repeated phrase were verified above.
                 elif rename:
                     binding = audits.get(old_id)
                     reviewed = binding.get("rename") if isinstance(binding, dict) else None
@@ -263,7 +298,13 @@ def check_registry(head, base, base_manifest, current_manifest, head_manifest, a
                                 target, retired, current_ids, previous_target, previous):
                             verified_correction = True
                             break
-                    if verified_correction:
+                    intermediate = repeated_targets.get(target)
+                    if (intermediate and old_id in previous
+                            and previous[old_id]["replaced_by"] in (intermediate, target)
+                            and old == identity_from_key(retired[intermediate]["retired_key"])):
+                        # A historical duplicate already matched the renamed record's exact identity.
+                        old, new = None, None
+                    elif verified_correction:
                         old, new = None, None
                     else:
                         new = identity_from_key(current_ids[target], audits.get(target))
