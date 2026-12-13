@@ -166,7 +166,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA+ {color_name}",
+      "name": "{color_name}",
       "material": "PLA+",
       "density": 1.23,
       "weights": [
@@ -174,7 +174,337 @@
           "weight": 1000,
           "spool_weight": 170,
           "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 60,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "PLA+REFILL175B1A",
+            "PLA+175B1A",
+            "PLA+175B1P1"
+          ],
+          "eans": [
+            "6922572219021"
+          ]
         },
+        {
+          "name": "Purple",
+          "hex": "793eb6",
+          "codes": [
+            "PLA+175Z1A",
+            "PLA+175Z1P1"
+          ],
+          "eans": [
+            "6922572219144"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "dc4638",
+          "codes": [
+            "PLA+REFILL175R1A",
+            "PLA+175R1A",
+            "PLA+175R3B1"
+          ]
+        },
+        {
+          "name": "Silver",
+          "hex": "9b9aa2",
+          "codes": [
+            "PLA+REFILL175S1A",
+            "PLA+175S1A",
+            "PLA+175S1P1"
+          ],
+          "eans": [
+            "6922572219113"
+          ]
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "7cd1f6"
+        },
+        {
+          "name": "Space Blue",
+          "hex": "33aaee",
+          "codes": [
+            "PLA+175SU1A"
+          ]
+        },
+        {
+          "name": "Very peri",
+          "hex": "8683ea",
+          "codes": [
+            "PLA+175F1A"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
+            "PLA+175W1A",
+            "PLA+175W1P1"
+          ],
+          "eans": [
+            "6922572219038"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "d9aa26",
+          "codes": [
+            "PLA+175Y1A",
+            "PLA+175Y1KG"
+          ]
+        },
+        {
+          "name": "Beige",
+          "hex": "eabca2",
+          "codes": [
+            "PLA+175BG1A",
+            "PLA+175SK1A"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "1932b3",
+          "codes": [
+            "PLA+REFILL175U1A",
+            "PLA+175U1A",
+            "PLA+175U3B1"
+          ]
+        },
+        {
+          "name": "Bone White",
+          "hex": "e0d7b6",
+          "codes": [
+            "PLA+175BW1A"
+          ]
+        },
+        {
+          "name": "Brown",
+          "hex": "935931",
+          "codes": [
+            "PLA+175C1A"
+          ]
+        },
+        {
+          "name": "Cold White",
+          "hex": "e2f6f7",
+          "codes": [
+            "PLA+REFILL175CW1A",
+            "PLA+175CW1A"
+          ]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "232845",
+          "codes": [
+            "PLA+175DU1A",
+            "PLA+175D-U1RS1"
+          ]
+        },
+        {
+          "name": "Fire Engine Red",
+          "hex": "952426",
+          "codes": [
+            "PLA+REFILL175FR1A",
+            "PLA+175FR1A",
+            "PLA+175O-FR1P1"
+          ],
+          "eans": [
+            "6922572219236"
+          ]
+        },
+        {
+          "name": "Gold",
+          "hex": "f2b01c",
+          "codes": [
+            "PLA+175J1A"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "00101a",
+          "codes": [
+            "PLA+175G1A"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "606783",
+          "codes": [
+            "PLA+REFILL175H1A",
+            "PLA+175H1A",
+            "PLA+175H1P1"
+          ],
+          "eans": [
+            "6922572219120"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "169bea",
+          "codes": [
+            "PLA+175D1A"
+          ]
+        },
+        {
+          "name": "Light Brown",
+          "hex": "9e744a",
+          "codes": [
+            "PLA+175LC1A",
+            "PLA+175Q-C1P1"
+          ],
+          "eans": [
+            "6922572219243"
+          ]
+        },
+        {
+          "name": "Magenta",
+          "hex": "e02552",
+          "codes": [
+            "PLA+175M1A"
+          ]
+        },
+        {
+          "name": "Olive Green",
+          "hex": "455c40",
+          "codes": [
+            "PLA+175OG1A",
+            "PLA+175O-OG1P1"
+          ],
+          "eans": [
+            "6922572219250"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "e47b20",
+          "codes": [
+            "PLA+175O1A",
+            "PLA+175O1P1"
+          ],
+          "eans": [
+            "6922572219083"
+          ]
+        },
+        {
+          "name": "Peak Green",
+          "hex": "46ca43",
+          "codes": [
+            "PLA+175V1A"
+          ]
+        },
+        {
+          "name": "Pine Green",
+          "hex": "063c22",
+          "codes": [
+            "PLA+175PG1A",
+            "PLA+175O-PG1P1"
+          ],
+          "eans": [
+            "6922572219175"
+          ]
+        },
+        {
+          "name": "Pink",
+          "hex": "ef7aa4",
+          "codes": [
+            "PLA+175P1A"
+          ]
+        },
+        {
+          "name": "Grass Green",
+          "hex": "049840"
+        },
+        {
+          "name": "Mustard Green",
+          "hex": "dedf93"
+        },
+        {
+          "name": "Jade Green",
+          "hex": "02c5a7"
+        },
+        {
+          "name": "Holly Green",
+          "hex": "014d41"
+        },
+        {
+          "name": "Haze Blue",
+          "hex": "468db9"
+        },
+        {
+          "name": "RGB RED",
+          "hex": "e62409"
+        },
+        {
+          "name": "ALMOND YELLOW",
+          "hex": "dfd590"
+        },
+        {
+          "name": "APRICOT",
+          "hex": "e68a1d"
+        },
+        {
+          "name": "BABY BLUE",
+          "hex": "75c2ca"
+        },
+        {
+          "name": "BABY PINK",
+          "hex": "cd8e89"
+        },
+        {
+          "name": "CORAL ORANGE",
+          "hex": "ff7e23"
+        },
+        {
+          "name": "LIGHT KHAKI",
+          "hex": "bdb7a1"
+        },
+        {
+          "name": "LILAC",
+          "hex": "c78dbf"
+        },
+        {
+          "name": "MATCHA GREEN",
+          "hex": "91994c"
+        },
+        {
+          "name": "MILKY WHITE",
+          "hex": "d6d5d0"
+        },
+        {
+          "name": "MINT GREEN",
+          "hex": "69c296"
+        },
+        {
+          "name": "PEACH PINK",
+          "hex": "dab4b1"
+        },
+        {
+          "name": "RGB BLUE",
+          "hex": "303ed2"
+        },
+        {
+          "name": "RGB GREEN",
+          "hex": "0cb234"
+        }
+      ],
+      "country_of_origin": "CN"
+    },
+    {
+      "name": "PLA+ {color_name}",
+      "material": "PLA+",
+      "density": 1.23,
+      "weights": [
         {
           "weight": 3000,
           "spool_weight": 630,
@@ -510,6 +840,33 @@
       "country_of_origin": "CN"
     },
     {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.1,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 170,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 60,
+      "colors": [
+        {
+          "name": "Wood",
+          "hex": "ebcfa7",
+          "codes": [
+            "WOOD175N1KG"
+          ]
+        }
+      ],
+      "country_of_origin": "CN"
+    },
+    {
       "name": "PLA {color_name}",
       "material": "PLA",
       "density": 1.1,
@@ -518,7 +875,34 @@
           "weight": 1000,
           "spool_weight": 170,
           "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 60,
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
         },
+        {
+          "name": "Red",
+          "hex": "c00d1e"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff"
+        }
+      ],
+      "country_of_origin": "CN"
+    },
+    {
+      "name": "PLA {color_name}",
+      "material": "PLA",
+      "density": 1.1,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "refill"
@@ -1352,7 +1736,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PLA-Luminous {color_name}",
+      "name": "{color_name}",
       "material": "PLA",
       "density": 1.2,
       "weights": [
@@ -1402,7 +1786,7 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "PETG-Basic {color_name}",
+      "name": "Basic {color_name}",
       "material": "PETG",
       "density": 1.27,
       "extruder_temp_range": [

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "upstream": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/esun.json",
+  "bindings": {
+    "esun_pla_pla-luminouscoredluminousorange_1000_175_c": {
+      "key": "esun.json::eSun::PLA-Luminous {color_name}::PLA-Luminous Cored Luminous Orange::PLA::1000::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "esun.json::eSun::{color_name}::Cored Luminous Orange::PLA::1000::1.75::cardboard::False",
+        "replaced_by": "esun_pla_coredluminousorange_1000_175_c"
+      }
+    },
+    "esun_pla_pla-luminouscoredluminouspurple_1000_175_c": {
+      "key": "esun.json::eSun::PLA-Luminous {color_name}::PLA-Luminous Cored Luminous Purple::PLA::1000::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "esun.json::eSun::{color_name}::Cored Luminous Purple::PLA::1000::1.75::cardboard::False",
+        "replaced_by": "esun_pla_coredluminouspurple_1000_175_c"
+      }
+    },
+    "esun_pla_pla-luminouscoredluminousblue_1000_175_c": {
+      "key": "esun.json::eSun::PLA-Luminous {color_name}::PLA-Luminous Cored Luminous Blue::PLA::1000::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "esun.json::eSun::{color_name}::Cored Luminous Blue::PLA::1000::1.75::cardboard::False",
+        "replaced_by": "esun_pla_coredluminousblue_1000_175_c"
+      }
+    },
+    "esun_pla_pla-luminouscoredluminousgreen_1000_175_c": {
+      "key": "esun.json::eSun::PLA-Luminous {color_name}::PLA-Luminous Cored Luminous Green::PLA::1000::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "esun.json::eSun::{color_name}::Cored Luminous Green::PLA::1000::1.75::cardboard::False",
+        "replaced_by": "esun_pla_coredluminousgreen_1000_175_c"
+      }
+    },
+    "esun_pla_pla-luminousluminousgreen_1000_175_c": {
+      "key": "esun.json::eSun::PLA-Luminous {color_name}::PLA-Luminous Luminous Green::PLA::1000::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "esun.json::eSun::{color_name}::Luminous Green::PLA::1000::1.75::cardboard::False",
+        "replaced_by": "esun_pla_luminousgreen_1000_175_c"
+      }
+    },
+    "esun_pla_pla-luminousluminousblue_1000_175_c": {
+      "key": "esun.json::eSun::PLA-Luminous {color_name}::PLA-Luminous Luminous Blue::PLA::1000::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "esun.json::eSun::{color_name}::Luminous Blue::PLA::1000::1.75::cardboard::False",
+        "replaced_by": "esun_pla_luminousblue_1000_175_c"
+      }
+    }
+  }
+}
