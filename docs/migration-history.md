@@ -1,4 +1,4 @@
-# Historical duplicate migration notes
+# Catalog ID migration history
 
 Archived from the README on 2026-10-30. These record prior approved campaigns, not authorization for new migrations.
 
@@ -13,6 +13,40 @@ Owner-approved duplicate and rename migrations are recorded in the [retired-ID r
 The campaign **closed on 2026-10-05** with **2,022 registered retirements** and **51,412 catalog records**. The owner resolved all 180 final decision-sheet groups: 179 merged, and OV083 (Overture TPU Gray/Grey) retained as a confirmed non-duplicate. The owner-pending list is empty; the full-catalog audit reports **0 unresolved groups**.
 
 CI rejects unresolved candidates under the documented duplicate-matching rules. The only current exemption is the exact OV083 membership in `not_duplicates.json`; detection does not prove that every physically equivalent product is identifiable. See [the campaign closure](audits/2026-10-04-duplicate-campaign-final.md#closure-2026-10-05) and [the remaining future-work backlog](audits/duplicate-backlog.md). The brand sections below retain their original migration checkpoints.
+
+### Verified Donkie variant names (2026-12-13)
+
+[All 224 replacements](audits/donkie-2026-12-13.csv) · [492-brand comparison](audits/brands-2026-12-13.csv) · [133 held candidates](audits/held-2026-12-13.csv)
+
+Compared [Community 67582ec4](https://github.com/Icezaza2543/SpoolmanDB-Community/commit/67582ec46e3baba68d479659d8d44b548094b7fa) with [Donkie 8e391c16](https://github.com/Donkie/SpoolmanDB/tree/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments).
+The starting catalogs contained 52,177 and 10,058 variants respectively. They shared 5,543 exact IDs before the review and 5,767 after it. Each replacement uses the **exact Donkie name and ID**. Existing Spoolman spools keep their imported data. Update stored catalog IDs manually or use the [registry](https://icezaza2543.github.io/SpoolmanDB-Community/retired_ids.json).
+
+| Manufacturer | New IDs | Examples |
+| --- | ---: | --- |
+| eSUN | 100 | PLA+, PLA Wood, PETG Basic and Luminous |
+| VOXELPLA | 28 | PLA and PETG |
+| Siddament | 27 | ABS |
+| R3D | 16 | PETG and PLA Basic |
+| Tinmorry | 15 | PLA |
+| Protopasta | 12 | Matte Fiber and Translucent |
+| Sunlu | 11 | ASA, ABS FR, High Speed and Matte |
+| Snapmaker | 8 | Translucent PETG |
+| Extrudr | 3 | PLA HS |
+| Overture | 3 | Rock White, Rock Rainbow and Matte Light Grey |
+| Prusament | 1 | ASA |
+| **Total** | **224** | **52,177 variants after migration** |
+
+**How to read the files.** The brand comparison counts a manufacturer match only when the labels agree ignoring case. This covers 84 Community brands. The other 408 brands (24,751 variants) retain their IDs. The `unchanged_other` column counts variants outside both the original exact-ID overlap and this migration. It does not assert that a product is absent upstream.
+
+**Evidence.** Each match preserves manufacturer, material, net weight, diameter, spool type, refill status and the exact color value or ordered color list, ignoring hex case. Candidates had to match a single available target with the same product line and color. The 203 ordinary line changes include eight Snapmaker PETG colors where Donkie includes Translucent in the color label. One Overture spelling changed from Light gray to Light Grey with the same hex, finish, density, temperatures and package.
+
+Twenty more pairs were traced to the [pre-cleanup catalog](https://github.com/Donkie/SpoolmanDB/tree/2b1f1186/filaments) and the merged changes for [eSUN](https://github.com/Donkie/SpoolmanDB/pull/522), [Overture](https://github.com/Donkie/SpoolmanDB/pull/526) and [Protopasta](https://github.com/Donkie/SpoolmanDB/pull/523). Their source colors already carried the full product line. Exact keys are in the [eSUN](audits/2026-12-13-esun-repeated-line.json), [Overture](audits/2026-12-13-overture-repeated-line.json) and [Protopasta](audits/2026-12-13-protopasta-repeated-line.json) audits.
+
+**Boundaries.** Split mixed groups by package, diameter and color so only the matching variants move. All 51,953 unaffected records are identical to the base. The 224 moved records differ only in name and ID. Four older Overture retirements point directly to the final IDs. The 4,447 retired IDs have live targets.
+
+The eSUN package split repeats ten EANs in source definitions. [The EAN audit](audits/2026-12-13-esun-gtin-split.json) tracks all 60 original assignments and their exact destinations across regular and refill fields. No additional compiled variant acquired any of these EANs.
+
+The held list covers template candidates with a different color value (119) or an occupied or ambiguous target (14). Other unmatched cases include Professional LAB with unspecified upstream packaging versus Community plastic, SMARTFIL Basic without a matching Community Basic line, and Overture Silk Purple with an existing target. No material reclassifications, duplicate merges, unmerged upstream submissions or case-only rekeys are included.
 
 ### Upstream naming alignment: 13 rename PRs (2026-12-09)
 

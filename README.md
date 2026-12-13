@@ -51,7 +51,9 @@ The Explorer lookup does not change your Spoolman server or imported spools.
 
 For bulk updates, download [retired_ids.json](https://icezaza2543.github.io/SpoolmanDB-Community/retired_ids.json)
 and read `retired[old_id].replaced_by`. Check the target against the current [catalog](https://icezaza2543.github.io/SpoolmanDB-Community/filaments.json).
-The [migration history](docs/migration-history.md) includes the 337 replacements in #94–#106.
+The December 13 review compared all 492 Community brands with the merged Donkie catalog.
+It changed 224 IDs across 11 brands. Use the [old-to-new CSV](docs/audits/donkie-2026-12-13.csv)
+or see the [migration history](docs/migration-history.md) for the matching criteria and the earlier 337 replacements.
 
 ## Current snapshot
 
@@ -62,14 +64,14 @@ The [migration history](docs/migration-history.md) includes the 337 replacements
 | --- | ---: |
 | Manufacturer source files | 492 |
 | Material definitions | 157 |
-| Source filament objects | 12,382 |
-| Color entries | 35,612 |
+| Source filament objects | 12,399 |
+| Color entries | 35,758 |
 | Compiled filament variants | 52,177 |
-| Source filaments with country of origin | 9,717 |
-| Source filaments with TDS/product links | 5,696 |
+| Source filaments with country of origin | 9,725 |
+| Source filaments with TDS/product links | 5,706 |
 | Source filaments with SDS links | 1,851 |
-| Manufacturer product code/ID entries | 12,715 |
-| EAN/GTIN entries | 2,749 |
+| Manufacturer product code/ID entries | 12,860 |
+| EAN/GTIN entries | 2,759 |
 | ASEAN manufacturer coverage | 24 brands / 147 source filaments |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.
@@ -78,8 +80,8 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 9,777 |
-| `spool_type: cardboard` | 3,154 |
+| `spool_type: plastic` | 9,786 |
+| `spool_type: cardboard` | 3,157 |
 | `spool_type: metal` | 0 |
 | `spool_type: refill` (legacy) | 256 |
 | `spool_type: unknow` (legacy) | 26 |
@@ -87,6 +89,8 @@ Counts in this block are generated from the current repository state. Run `pytho
 | `spool_type` omitted | 312 |
 | Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 278 |
 <!-- readme-snapshot:end -->
+
+Source counts include repeated entries when a group is split by package. These splits keep Community-only variants on their existing IDs. They add no new variants, product codes or EANs to the compiled records.
 
 Counts describe repository source data. The live site reflects the latest deployed main commit; a draft branch is not deployed. ASEAN counts use the [curated brand registry](scripts/asean_manufacturers.json), not manufacturing origin.
 
