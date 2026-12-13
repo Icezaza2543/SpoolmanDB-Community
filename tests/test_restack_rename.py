@@ -1,5 +1,9 @@
+import json
+from types import SimpleNamespace
+
 import pytest
 
+from scripts import restack_rename as cli
 from scripts.rename_migration import regen_line
 from scripts.restack_rename import (
     RestackError, expected_paths, listed_pairs, new_pairs, parse_regen_command, parse_regen_line,
@@ -68,3 +72,69 @@ def test_expected_paths_cover_correction_mode():
             "--ref", "r", "--source", "s"]
     assert expected_paths(args) == {"contracts/retired_ids.json", "contracts/compiled_id_baseline.json",
                                     "filaments/new.json", "filaments/old.json", "docs/audits/x.json"}
+
+
+def test_listed_pairs_accepts_helper_indentation_and_crlf():
+    assert listed_pairs("  old -> new  \r\n  next -> final\r\n") == {"old": "new", "next": "final"}
+
+
+@pytest.mark.parametrize("body", ["old -> one\nold -> two", "old -> one\nold -> one"])
+def test_listed_pairs_rejects_duplicate_old_ids(body):
+    with pytest.raises(RestackError, match="duplicate"):
+        listed_pairs(body)
+
+
+@pytest.mark.parametrize("url", [
+    "https://github.com/owner/community.git",
+    "git@github.com:owner/community.git",
+    "ssh://git@github.com/owner/community",
+])
+def test_pr_lookup_uses_origin_even_when_gh_defaults_to_upstream(monkeypatch, url):
+    def command(cmd, cwd):
+        if cmd[:3] == ["git", "remote", "get-url"]:
+            return SimpleNamespace(stdout=url + "\n")
+        if cmd[:3] == ["gh", "pr", "view"]:
+            community = "-R" in cmd and cmd[cmd.index("-R") + 1] == "owner/community"
+            return SimpleNamespace(stdout='{"title":"rename"}' if community else '{"title":"unrelated"}')
+        pytest.fail(str(cmd))
+
+    monkeypatch.setattr(cli, "run", command)
+    assert cli.pr_info(106, None)["title"] == "rename"
+
+
+@pytest.mark.parametrize("options, pairs, error", [
+    (["--base", "HEAD~1"], "old -> new", "--base"),
+    (["--regen", "other"], "old -> new", "--regen"),
+    ([], "", "mapping"),
+    ([], "| old | new |", "mapping"),
+    (["--repo", "owner/upstream"], "old -> new", "origin"),
+    (["--base", "origin/main"], "old -> new", "--base"),
+])
+def test_push_stops_before_replay_on_unverified_inputs(monkeypatch, capsys, options, pairs, error):
+    def command(cmd, cwd):
+        if cmd[:3] == ["git", "remote", "get-url"]:
+            return SimpleNamespace(stdout="https://github.com/owner/community.git\n")
+        if cmd[:2] == ["git", "fetch"]:
+            return SimpleNamespace(stdout="")
+        if cmd[:3] == ["gh", "pr", "view"]:
+            return SimpleNamespace(stdout=json.dumps({
+                "body": regen_line(ARGS) + "\n" + pairs, "state": "OPEN", "isCrossRepository": False,
+                "headRefName": "rename", "baseRefName": "main",
+            }))
+        pytest.fail(f"unexpected command: {cmd}")
+
+    monkeypatch.setattr(cli, "run", command)
+    assert cli.main(["106", "--push", *options]) == 1
+    assert error in capsys.readouterr().err
+
+
+@pytest.mark.parametrize("extra", [
+    ["--file", "other.json"],
+    ["--manufacturer-rename", "Old", "New", "--audit", "docs/audits/rename.json"],
+])
+def test_push_only_replays_single_file_renames(monkeypatch, extra):
+    pr = {"body": "old -> new", "state": "OPEN", "isCrossRepository": False,
+          "headRefName": "rename", "baseRefName": "main"}
+    monkeypatch.setattr(cli, "run", lambda *args: pytest.fail("unexpected worktree creation"))
+    with pytest.raises(RestackError, match="single"):
+        cli.restack(pr, "origin/main", [*ARGS, *extra], push=True)

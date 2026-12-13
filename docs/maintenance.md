@@ -89,7 +89,8 @@ Report every old → new mapping in the change, and keep ordinary data additions
 
 Open one rename PR per manufacturer by default. Repeat `--rename OLD NEW MATERIAL`
 in the same invocation when several families are approved together. Split them into separate
-PRs only when the owner needs to approve the groups separately.
+PRs only when the owner needs to approve the groups separately. Use the same product
+family name in the PR title and the migration summary, e.g. `FibCR20 (ABS+GF20)`.
 
 Include the exact helper arguments and the reviewed mappings in the PR description.
 Merge serially. After each merge, regenerate the next migration from the latest `origin/main`
@@ -109,6 +110,14 @@ pair. `scripts/restack_rename.py` then rebuilds the PR on the latest `origin/mai
 python scripts/restack_rename.py 123          # dry run: replay, verify, compare pairs
 python scripts/restack_rename.py 123 --push   # update the PR branch (force-with-lease on its head)
 ```
+
+The PR number is resolved against `origin` so a fork's upstream PR with the same number
+cannot be selected by default. For `--push`, the repository used by `gh` and the fetch and
+push URLs of `origin` must identify the same GitHub repository. The PR must be open, target
+`main` from a branch in that repository, and list each old ID exactly once. A dry run can
+preview a migration without a mapping list, but cannot confirm the pairs in that case.
+A push requires exactly one filament file, the registry and the baseline. Use dry runs
+for manufacturer corrections that also change filenames or write an audit.
 
 It replays the line in a clean temporary worktree and runs `--verify` against the new base, the
 README snapshot and the formatter. It checks that only the migration's files changed and that the

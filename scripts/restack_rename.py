@@ -12,7 +12,7 @@ tool regenerates the migration instead:
 3. check the result with ``rename_migration.py --verify``, the README snapshot
    and the formatter, and that only the expected files changed;
 4. compare the new old -> new ID pairs with the pairs listed in the PR
-   description, when it lists any;
+   description (required for a push);
 5. commit with the PR title and, only with ``--push``, force-push the PR branch
    with a lease on the head it read.
 
@@ -43,7 +43,7 @@ VALUE_FLAGS = {
     "--reclassify": 4, "--upstream": 2, "--keep": 2, "--ref": 1, "--source": 1,
 }
 REGEN_RE = re.compile(r"^[ \t]*`?regen:[ \t]*(\S.*?)`?[ \t]*$", re.M)
-PAIR_RE = re.compile(r"^(\S+) -> (\S+)$", re.M)
+PAIR_RE = re.compile(r"^[ \t]*(\S+)[ \t]+->[ \t]+(\S+)[ \t]*\r?$", re.M)
 
 
 class RestackError(Exception):
@@ -88,7 +88,12 @@ def parse_regen_command(command):
 
 
 def listed_pairs(body):
-    return dict(PAIR_RE.findall(body or ""))
+    pairs = {}
+    for old, new in PAIR_RE.findall(body or ""):
+        if old in pairs:
+            raise RestackError(f"duplicate mapping for {old}")
+        pairs[old] = new
+    return pairs
 
 
 def expected_paths(args):
@@ -112,14 +117,36 @@ def run(cmd, cwd, check=True):
     return result
 
 
+def origin_repo(*, push=False):
+    """gh may otherwise select the parent repository of this fork."""
+    cmd = ["git", "remote", "get-url"]
+    if push:
+        cmd += ["--push", "--all"]
+    url = run([*cmd, "origin"], ROOT).stdout.strip()
+    match = re.fullmatch(r"(?:https://github\.com/|ssh://git@github\.com/|git@github\.com:)"
+                         r"([\w.-]+/[\w.-]+?)(?:\.git)?/?", url, re.I)
+    if not match:
+        raise RestackError("expected a single GitHub repository for origin")
+    return match[1]
+
+
 def pr_info(number, repo):
-    cmd = ["gh", "pr", "view", str(number), "--json", "body,title,state,headRefName,headRefOid,isCrossRepository"]
-    if repo:
-        cmd += ["-R", repo]
+    cmd = ["gh", "pr", "view", str(number), "-R", repo or origin_repo(), "--json",
+           "body,title,state,baseRefName,headRefName,headRefOid,isCrossRepository"]
     return json.loads(run(cmd, ROOT).stdout)
 
 
 def restack(pr, base, args, push, keep_worktree=False, log=print):
+    expected = expected_paths(args)
+    approved = listed_pairs(pr["body"])
+    if push:
+        if args.count("--file") != 1 or len(expected) != 3:
+            raise RestackError("--push requires a single filament file plus the registry and baseline")
+        if not approved:
+            raise RestackError("--push requires the old -> new ID mappings in the PR description")
+        if (pr["state"] != "OPEN" or pr["isCrossRepository"] or
+                pr["baseRefName"] != "main" or pr["headRefName"] == "main"):
+            raise RestackError("--push needs an open same-repository PR targeting main")
     worktree = Path(tempfile.mkdtemp(prefix="restack-"))
     worktree.rmdir()
     run(["git", "worktree", "add", "--quiet", "--detach", str(worktree), base], ROOT)
@@ -132,12 +159,11 @@ def restack(pr, base, args, push, keep_worktree=False, log=print):
         run([sys.executable, "scripts/readme_snapshot.py", "--check"], worktree)
         run([sys.executable, "scripts/format_filaments.py", "--check"], worktree)
         run(["git", "add", "--all"], worktree)
-        changed = set(run(["git", "diff", "--cached", "--name-only"], worktree).stdout.split())
-        unexpected = changed - expected_paths(args)
-        if unexpected or REGISTRY not in changed or BASELINE not in changed:
+        changed = set(run(["git", "diff", "--cached", "--name-only", "-z", "--no-renames"],
+                          worktree).stdout.rstrip("\0").split("\0"))
+        if changed != expected:
             raise RestackError(f"unexpected changed files: {sorted(changed)}")
         pairs = new_pairs(base_registry, json.loads((worktree / REGISTRY).read_text(encoding="utf-8")))
-        approved = listed_pairs(pr["body"])
         if approved and pairs != approved:
             missing, extra = sorted(set(approved) - set(pairs)), sorted(set(pairs) - set(approved))
             changed_targets = sorted(old for old in set(pairs) & set(approved) if pairs[old] != approved[old])
@@ -151,8 +177,6 @@ def restack(pr, base, args, push, keep_worktree=False, log=print):
             log(f"dry run: built {head[:12]} in {worktree if keep_worktree else 'a temporary worktree'}; "
                 "nothing pushed")
             return head
-        if pr["state"] != "OPEN" or pr["isCrossRepository"]:
-            raise RestackError("--push needs an open PR whose branch is in this repository")
         branch = pr["headRefName"]
         run(["git", "push", "--quiet", f"--force-with-lease=refs/heads/{branch}:{pr['headRefOid']}",
              "origin", f"HEAD:refs/heads/{branch}"], worktree)
@@ -167,21 +191,26 @@ def restack(pr, base, args, push, keep_worktree=False, log=print):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("pr", type=int, help="pull request number")
-    parser.add_argument("--repo", help="OWNER/NAME for gh (default: the current repository)")
-    parser.add_argument("--base", default="origin/main",
+    parser.add_argument("--repo", help="OWNER/NAME for gh (default: origin)")
+    parser.add_argument("--base",
                         help="commit to rebuild on (default origin/main, fetched first)")
     parser.add_argument("--regen", help="use this regen command instead of the one in the PR description")
     parser.add_argument("--push", action="store_true", help="force-push the rebuilt commit to the PR branch")
     parser.add_argument("--keep-worktree", action="store_true", help="keep the temporary worktree for inspection")
     opts = parser.parse_args(argv)
     try:
-        if opts.base == "origin/main":
-            run(["git", "fetch", "--quiet", "origin", "main"], ROOT)
+        if opts.push:
+            if opts.base is not None or opts.regen is not None:
+                raise RestackError("--base and --regen are for dry runs only")
+            origin = origin_repo().lower()
+            if origin_repo(push=True).lower() != origin or (opts.repo or origin).lower() != origin:
+                raise RestackError("--push requires the same repository for PR lookup and origin fetch/push")
+        base = opts.base or "origin/main"
+        if base == "origin/main":
+            run(["git", "fetch", "--quiet", "origin", "main:refs/remotes/origin/main"], ROOT)
         pr = pr_info(opts.pr, opts.repo)
-        if opts.push and opts.regen:
-            raise RestackError("--push takes the regen line from the PR description, not --regen")
         args = parse_regen_command(opts.regen) if opts.regen else parse_regen_line(pr["body"])
-        restack(pr, opts.base, args, opts.push, opts.keep_worktree)
+        restack(pr, base, args, opts.push, opts.keep_worktree)
     except RestackError as exc:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
