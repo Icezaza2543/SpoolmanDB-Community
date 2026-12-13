@@ -55,23 +55,28 @@ The December 13 review compared all 492 Community brands with the merged Donkie 
 It changed 224 IDs across 11 brands. Use the [old-to-new CSV](docs/audits/donkie-2026-12-13.csv)
 or see the [migration history](docs/migration-history.md) for the matching criteria and the earlier 337 replacements.
 
+The [December product review](docs/audits/catalog-evidence-2026-12-13.md) covers 33 additions,
+[package and identifier coverage by brand](docs/audits/brand-coverage-2026-12-13.csv) and the
+[133 names kept unchanged](docs/audits/held-decisions-2026-12-13.csv).
+In Explorer, search for **Grilon3** or **translucent**. Product details show swatch alpha and transmission distance separately.
+
 ## Current snapshot
 
-* **Published records**: 52,177
+* **Published records**: 52,210
 
 <!-- readme-snapshot:start -->
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 492 |
 | Material definitions | 157 |
-| Source filament objects | 12,399 |
-| Color entries | 35,758 |
-| Compiled filament variants | 52,177 |
-| Source filaments with country of origin | 9,725 |
-| Source filaments with TDS/product links | 5,706 |
+| Source filament objects | 12,414 |
+| Color entries | 35,794 |
+| Compiled filament variants | 52,210 |
+| Source filaments with country of origin | 9,738 |
+| Source filaments with TDS/product links | 5,719 |
 | Source filaments with SDS links | 1,851 |
-| Manufacturer product code/ID entries | 12,860 |
-| EAN/GTIN entries | 2,759 |
+| Manufacturer product code/ID entries | 12,924 |
+| EAN/GTIN entries | 2,784 |
 | ASEAN manufacturer coverage | 24 brands / 147 source filaments |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.
@@ -81,7 +86,7 @@ Counts in this block are generated from the current repository state. Run `pytho
 | Source weight metadata | Entries |
 | --- | ---: |
 | `spool_type: plastic` | 9,786 |
-| `spool_type: cardboard` | 3,157 |
+| `spool_type: cardboard` | 3,169 |
 | `spool_type: metal` | 0 |
 | `spool_type: refill` (legacy) | 256 |
 | `spool_type: unknow` (legacy) | 26 |
