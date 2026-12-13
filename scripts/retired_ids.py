@@ -320,7 +320,7 @@ def reviewed_bindings(payload, root):
     bindings = {}
     for entry in payload.get("retired", {}).values():
         ref = entry.get("ref", "") if isinstance(entry, dict) else ""
-        if not isinstance(ref, str) or not ref.endswith(".json"):
+        if not isinstance(ref, str) or not ref.endswith(".json") or ref.startswith(("https://", "http://")):
             continue
         path = (Path(root) / ref).resolve()
         if not path.is_relative_to(Path(root).resolve()):

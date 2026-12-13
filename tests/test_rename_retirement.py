@@ -76,6 +76,16 @@ def test_earlier_duplicate_may_follow_only_its_verified_repeated_line():
     assert check_registry(head, head, current, current, current, audits)[0]
 
 
+def test_upstream_json_link_is_evidence_but_local_review_must_exist(tmp_path):
+    from scripts.retired_ids import reviewed_bindings
+    upstream = "https://github.com/Donkie/SpoolmanDB/blob/" + "a" * 40 + "/filaments/acme.json"
+    head = {"retired": {OLD: {**entry(), "ref": upstream}}}
+    assert reviewed_bindings(head, tmp_path) == {}
+    head["retired"][OLD]["ref"] = "docs/audits/missing.json"
+    with pytest.raises(ValueError, match="must exist"):
+        reviewed_bindings(head, tmp_path)
+
+
 def test_registered_rename_passes():
     errors, retired, _ = check({"version": 1, "retired": {OLD: entry()}})
     assert errors == []
