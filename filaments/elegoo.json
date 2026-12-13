@@ -7574,6 +7574,94 @@
         60
       ],
       "country_of_origin": "CN"
+    },
+    {
+      "name": "Translucent {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "bed_temp_range": [
+        35,
+        65
+      ],
+      "translucent": true,
+      "colors": [
+        {
+          "name": "Crystal White",
+          "hex": "FDFCF1",
+          "codes": [
+            "GWUK-EL-3DF-PL1132"
+          ]
+        },
+        {
+          "name": "Light Grey",
+          "hex": "898D8D",
+          "codes": [
+            "GWUK-EL-3DF-PL1133"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "C5003E",
+          "codes": [
+            "GWUK-EL-3DF-PL1134"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFD100",
+          "codes": [
+            "GWUK-EL-3DF-PL1135"
+          ]
+        },
+        {
+          "name": "Light Blue",
+          "hex": "5BC2E7",
+          "codes": [
+            "GWUK-EL-3DF-PL1136"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "008755",
+          "codes": [
+            "GWUK-EL-3DF-PL1137"
+          ]
+        },
+        {
+          "name": "Pink",
+          "hex": "F67599",
+          "codes": [
+            "GWUK-EL-3DF-PL1138"
+          ]
+        },
+        {
+          "name": "Light Purple",
+          "hex": "8B84D7",
+          "codes": [
+            "GWUK-EL-3DF-PL1139"
+          ]
+        },
+        {
+          "name": "Rose Red",
+          "hex": "DA1984",
+          "codes": [
+            "GWUK-EL-3DF-PL1140"
+          ]
+        }
+      ]
     }
   ]
 }
