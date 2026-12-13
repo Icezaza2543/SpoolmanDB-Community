@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "upstream": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/protopasta.json",
+  "bindings": {
+    "protopasta_pla_mattefibermattefiberblack_500_175_c": {
+      "key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Black::PLA::500::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "protopasta.json::Protopasta::{color_name}::Matte Fiber Black::PLA::500::1.75::cardboard::False",
+        "replaced_by": "protopasta_pla_mattefiberblack_500_175_c"
+      }
+    },
+    "protopasta_pla_mattefibermattefiberwhite_500_175_c": {
+      "key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber White::PLA::500::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "protopasta.json::Protopasta::{color_name}::Matte Fiber White::PLA::500::1.75::cardboard::False",
+        "replaced_by": "protopasta_pla_mattefiberwhite_500_175_c"
+      }
+    },
+    "protopasta_pla_mattefibermattefiberblack_3000_175_c": {
+      "key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Black::PLA::3000::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "protopasta.json::Protopasta::{color_name}::Matte Fiber Black::PLA::3000::1.75::cardboard::False",
+        "replaced_by": "protopasta_pla_mattefiberblack_3000_175_c"
+      }
+    },
+    "protopasta_pla_mattefibermattefiberwhite_3000_175_c": {
+      "key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber White::PLA::3000::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "protopasta.json::Protopasta::{color_name}::Matte Fiber White::PLA::3000::1.75::cardboard::False",
+        "replaced_by": "protopasta_pla_mattefiberwhite_3000_175_c"
+      }
+    },
+    "protopasta_pla_mattefibermattefiberdaffodil_500_175_c": {
+      "key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Daffodil::PLA::500::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "protopasta.json::Protopasta::{color_name}::Matte Fiber Daffodil::PLA::500::1.75::cardboard::False",
+        "replaced_by": "protopasta_pla_mattefiberdaffodil_500_175_c"
+      }
+    },
+    "protopasta_pla_mattefibermattefibergray_500_175_c": {
+      "key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Gray::PLA::500::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "protopasta.json::Protopasta::{color_name}::Matte Fiber Gray::PLA::500::1.75::cardboard::False",
+        "replaced_by": "protopasta_pla_mattefibergray_500_175_c"
+      }
+    },
+    "protopasta_pla_mattefibermattefibermahogany_500_175_c": {
+      "key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Mahogany::PLA::500::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "protopasta.json::Protopasta::{color_name}::Matte Fiber Mahogany::PLA::500::1.75::cardboard::False",
+        "replaced_by": "protopasta_pla_mattefibermahogany_500_175_c"
+      }
+    },
+    "protopasta_pla_mattefibermattefiberwalnut_500_175_c": {
+      "key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Walnut::PLA::500::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "protopasta.json::Protopasta::{color_name}::Matte Fiber Walnut::PLA::500::1.75::cardboard::False",
+        "replaced_by": "protopasta_pla_mattefiberwalnut_500_175_c"
+      }
+    },
+    "protopasta_pla_mattefibermattefiberwhite_500_285_c": {
+      "key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber White::PLA::500::2.85::cardboard::False",
+      "repeated_line": {
+        "new_key": "protopasta.json::Protopasta::{color_name}::Matte Fiber White::PLA::500::2.85::cardboard::False",
+        "replaced_by": "protopasta_pla_mattefiberwhite_500_285_c"
+      }
+    },
+    "protopasta_pla_mattefibermattefiberblack_500_285_c": {
+      "key": "protopasta.json::Protopasta::Matte Fiber {color_name}::Matte Fiber Matte Fiber Black::PLA::500::2.85::cardboard::False",
+      "repeated_line": {
+        "new_key": "protopasta.json::Protopasta::{color_name}::Matte Fiber Black::PLA::500::2.85::cardboard::False",
+        "replaced_by": "protopasta_pla_mattefiberblack_500_285_c"
+      }
+    },
+    "protopasta_pla_iridescenticetranslucenttranslucent_500_285_c": {
+      "key": "protopasta.json::Protopasta::{color_name} Translucent::Iridescent Ice Translucent Translucent::PLA::500::2.85::cardboard::False",
+      "repeated_line": {
+        "new_key": "protopasta.json::Protopasta::{color_name}::Iridescent Ice Translucent::PLA::500::2.85::cardboard::False",
+        "replaced_by": "protopasta_pla_iridescenticetranslucent_500_285_c"
+      }
+    },
+    "protopasta_pla_silversmoketranslucenttranslucent_500_285_c": {
+      "key": "protopasta.json::Protopasta::{color_name} Translucent::Silver Smoke Translucent Translucent::PLA::500::2.85::cardboard::False",
+      "repeated_line": {
+        "new_key": "protopasta.json::Protopasta::{color_name}::Silver Smoke Translucent::PLA::500::2.85::cardboard::False",
+        "replaced_by": "protopasta_pla_silversmoketranslucent_500_285_c"
+      }
+    }
+  }
+}
