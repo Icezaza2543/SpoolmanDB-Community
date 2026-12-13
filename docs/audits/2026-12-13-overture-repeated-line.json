@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "upstream": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/overture.json",
+  "bindings": {
+    "overture_pla_rockplarockwhite_1000_175_c": {
+      "key": "overture.json::Overture::Rock PLA {color_name}::Rock PLA Rock White::PLA::1000.0::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "overture.json::Overture::{color_name}::Rock White::PLA::1000.0::1.75::cardboard::False",
+        "replaced_by": "overture_pla_rockwhite_1000_175_c"
+      }
+    },
+    "overture_pla_rockplarockrainbow_1000_175_c": {
+      "key": "overture.json::Overture::Rock PLA {color_name}::Rock PLA Rock Rainbow::PLA::1000.0::1.75::cardboard::False",
+      "repeated_line": {
+        "new_key": "overture.json::Overture::{color_name}::Rock Rainbow::PLA::1000.0::1.75::cardboard::False",
+        "replaced_by": "overture_pla_rockrainbow_1000_175_c"
+      }
+    }
+  }
+}

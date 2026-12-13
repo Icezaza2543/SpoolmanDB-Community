@@ -31,6 +31,61 @@ def check(head, *, historical=None, current=None, audits=None):
                           current, current, audits=audits)
 
 
+def test_repeated_line_requires_reviewed_keys_and_unchanged_color():
+    original = key("Rock PETG {color_name}", "Rock White")
+    final = key("{color_name}", "Rock White")
+    head = {"version": 1, "retired": {OLD: {**entry(), "retired_key": original}}}
+    approved = {OLD: {"key": original, "repeated_line": {"new_key": final, "replaced_by": NEW}}}
+
+    def errors(audits, target=final):
+        return check(head, historical={original: OLD}, current={target: NEW}, audits=audits)[0]
+
+    assert errors(None)
+    assert not errors(approved)
+    assert errors(approved, key("{color_name}", "Rock Blue"))
+    assert errors(approved, key("{color_name}", "Rock White", weight=500))
+    assert errors({OLD: {"key": original, "repeated_line": {"new_key": final, "replaced_by": "other"}}})
+
+
+@pytest.mark.parametrize("template, color", [
+    ("HF {color_name}", "White"),
+    ("Rock {color_name}", "Rocket White"),
+    ("Matte Fiber {color_name}", "Matte Black"),
+    ("{color_name} Extra", "Extravagant"),
+])
+def test_review_cannot_drop_a_distinct_qualifier(template, color):
+    original, final = key(template, color), key("{color_name}", color)
+    head = {"version": 1, "retired": {OLD: {**entry(), "retired_key": original}}}
+    audits = {OLD: {"key": original, "repeated_line": {"new_key": final, "replaced_by": NEW}}}
+    assert check(head, historical={original: OLD}, current={final: NEW}, audits=audits)[0]
+
+
+def test_earlier_duplicate_may_follow_only_its_verified_repeated_line():
+    original = key("Rock PETG {color_name}", "Rock White")
+    final = key("{color_name}", "Rock White")
+    alias = {**entry(OLD, "duplicate"), "retired_key": key("PETG Rock {color_name}", "Rock White")}
+    base = {"version": 1, "retired": {"alias": alias}}
+    head = {"version": 1, "retired": {"alias": {**alias, "replaced_by": NEW},
+                                      OLD: {**entry(), "retired_key": original}}}
+    audits = {OLD: {"key": original, "repeated_line": {"new_key": final, "replaced_by": NEW}}}
+    from scripts.retired_ids import check_registry
+    current = {final: NEW}
+    assert not check_registry(head, base, {original: OLD}, current, current, audits)[0]
+    assert not check_registry(head, head, current, current, current, audits)[0]
+    head["retired"]["alias"]["retired_key"] = key("PETG Rock {color_name}", "Rock Blue")
+    assert check_registry(head, head, current, current, current, audits)[0]
+
+
+def test_upstream_json_link_is_evidence_but_local_review_must_exist(tmp_path):
+    from scripts.retired_ids import reviewed_bindings
+    upstream = "https://github.com/Donkie/SpoolmanDB/blob/" + "a" * 40 + "/filaments/acme.json"
+    head = {"retired": {OLD: {**entry(), "ref": upstream}}}
+    assert reviewed_bindings(head, tmp_path) == {}
+    head["retired"][OLD]["ref"] = "docs/audits/missing.json"
+    with pytest.raises(ValueError, match="must exist"):
+        reviewed_bindings(head, tmp_path)
+
+
 def test_registered_rename_passes():
     errors, retired, _ = check({"version": 1, "retired": {OLD: entry()}})
     assert errors == []

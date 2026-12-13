@@ -301,6 +301,21 @@ def assert_reviewed_gtin_warnings(root, warnings):
             for field in global_bindings:
                 assert sorted(global_bindings[field].get(value, [])) == contract[field].get(value, [])
         approved_values.update(reviewed_values)
+    # A package-specific rename can split one source color across several
+    # definitions. Require the exact compiled memberships in both fields.
+    split = root / "docs/audits/2026-12-13-esun-gtin-split.json"
+    if split.exists():
+        review = json.loads(split.read_text(encoding="utf-8"))
+        retired = json.loads((root / "contracts/retired_ids.json").read_text(encoding="utf-8"))["retired"]
+        assert review["version"] == 1 and review["source_file"] == "esun.json"
+        values = set(review["before"]["eans"])
+        assert len(values) == 10 and not values.intersection(approved_values)
+        for field, actual in global_bindings.items():
+            assert set(review["before"][field]) == set(review["after"][field]) == values
+            for value, original in review["before"][field].items():
+                expected = sorted(retired.get(pid, {}).get("replaced_by", pid) for pid in original)
+                assert sorted(actual.get(value, [])) == review["after"][field][value] == expected
+        approved_values.update(values)
     for warning in warnings:
         match = re.match(r"Duplicate GTIN '([0-9]+)'", warning)
         assert match and match.group(1) in approved_values, warning
