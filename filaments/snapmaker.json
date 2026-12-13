@@ -1656,6 +1656,51 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Full Spectrum White Edition {color_name}",
+      "material": "PLA",
+      "density": 1.238,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        25,
+        70
+      ],
+      "translucent": true,
+      "colors": [
+        {
+          "name": "Semi-Translucent Cyan",
+          "hex": "00C3FF",
+          "transmission_distance": 5.5
+        },
+        {
+          "name": "Semi-Translucent Magenta",
+          "hex": "F54399",
+          "transmission_distance": 5.5
+        },
+        {
+          "name": "Semi-Translucent Yellow",
+          "hex": "FAE727",
+          "transmission_distance": 9.5
+        },
+        {
+          "name": "Semi-Translucent White",
+          "hex": "F5F4F2",
+          "transmission_distance": 9
+        }
+      ]
     }
   ]
 }

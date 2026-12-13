@@ -46,6 +46,15 @@
         return spoolType;
     }
 
+    function swatchAlpha(item) {
+        const colors = item.color_hex ? [item.color_hex] : (item.color_hexes || []);
+        if (!colors.length) return "No swatch";
+        return colors.map((hex) => {
+            if (!/^[0-9a-f]{8}$/i.test(hex)) return "Not supplied";
+            return Math.round(parseInt(hex.slice(6), 16) * 100 / 255) + "%";
+        }).join(" / ");
+    }
+
     function buildFilamentSearchText(item) {
         if (!item) {
             return "";
@@ -55,6 +64,9 @@
         return [
             item.id,
             item.manufacturer,
+            item.manufacturer === "NTH Grillon" ? "NTH " + String(item.name || "").replace(/^grillon3\b/i, "Grilon3") : null,
+            item.translucent === true ? "translucent" : null,
+            item.fill,
             item.name,
             getDisplayName(item),
             item.material,
@@ -74,6 +86,7 @@
         materialAppearsInName,
         getDisplayName,
         getSpoolValue,
+        swatchAlpha,
         buildFilamentSearchText,
     };
 
