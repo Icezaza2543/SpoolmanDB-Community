@@ -29618,6 +29618,13 @@
       "source": "b0fccc68c5394a1d8da755a4d6bd2c04f9035921",
       "retired_key": "splice3d.json::Splice3D::PLA {color_name}::PLA Industrial Grey::PLA::1000::1.75::plastic::False"
     },
+    "sunlu_abs_abs-frblack_1000_175_p": {
+      "replaced_by": "sunlu_abs_frblack_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/sunlu.json",
+      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550",
+      "retired_key": "sunlu.json::Sunlu::ABS-FR {color_name}::ABS-FR Black::ABS::1000::1.75::plastic::False"
+    },
     "sunlu_abs_absblack_1000_175_p": {
       "replaced_by": "sunlu_abs_black_1000_175_p",
       "reason": "duplicate",
@@ -29659,6 +29666,48 @@
       "ref": "docs/audits/2026-10-03-sunlu-duplicate-review.json",
       "source": "652df584af05cedd20ed717f1962ba3f2ccaae55",
       "retired_key": "sunlu.json::Sunlu::ABS {color_name}::ABS White::ABS::1000::1.75::plastic::False"
+    },
+    "sunlu_asa_asablack_1000_175_p": {
+      "replaced_by": "sunlu_asa_black_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/sunlu.json",
+      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550",
+      "retired_key": "sunlu.json::Sunlu::ASA {color_name}::ASA Black::ASA::1000::1.75::plastic::False"
+    },
+    "sunlu_asa_asagreen_1000_175_p": {
+      "replaced_by": "sunlu_asa_green_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/sunlu.json",
+      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550",
+      "retired_key": "sunlu.json::Sunlu::ASA {color_name}::ASA Green::ASA::1000::1.75::plastic::False"
+    },
+    "sunlu_asa_asagrey_1000_175_p": {
+      "replaced_by": "sunlu_asa_grey_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/sunlu.json",
+      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550",
+      "retired_key": "sunlu.json::Sunlu::ASA {color_name}::ASA Grey::ASA::1000::1.75::plastic::False"
+    },
+    "sunlu_asa_asanatural_1000_175_p": {
+      "replaced_by": "sunlu_asa_natural_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/sunlu.json",
+      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550",
+      "retired_key": "sunlu.json::Sunlu::ASA {color_name}::ASA Natural::ASA::1000::1.75::plastic::False"
+    },
+    "sunlu_asa_asared_1000_175_p": {
+      "replaced_by": "sunlu_asa_red_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/sunlu.json",
+      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550",
+      "retired_key": "sunlu.json::Sunlu::ASA {color_name}::ASA Red::ASA::1000::1.75::plastic::False"
+    },
+    "sunlu_asa_asawhite_1000_175_p": {
+      "replaced_by": "sunlu_asa_white_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/sunlu.json",
+      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550",
+      "retired_key": "sunlu.json::Sunlu::ASA {color_name}::ASA White::ASA::1000::1.75::plastic::False"
     },
     "sunlu_petg_highspeedmattepetg-black_1000_175_p": {
       "replaced_by": "sunlu_petg_highspeedmatte-black_1000_175_p",
@@ -29856,6 +29905,20 @@
       "source": "652df584af05cedd20ed717f1962ba3f2ccaae55",
       "retired_key": "sunlu.json::Sunlu::PETG {color_name}::PETG Yellow::PETG::1000::1.75::plastic::False"
     },
+    "sunlu_pla_highspeedplablack_1000_175_p": {
+      "replaced_by": "sunlu_pla_highspeedblack_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/sunlu.json",
+      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550",
+      "retired_key": "sunlu.json::Sunlu::High Speed PLA {color_name}::High Speed PLA Black::PLA::1000::1.75::plastic::False"
+    },
+    "sunlu_pla_highspeedplawhite_1000_175_p": {
+      "replaced_by": "sunlu_pla_highspeedwhite_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/sunlu.json",
+      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550",
+      "retired_key": "sunlu.json::Sunlu::High Speed PLA {color_name}::High Speed PLA White::PLA::1000::1.75::plastic::False"
+    },
     "sunlu_pla_pla-metaapplegreen_1000_175_p": {
       "replaced_by": "sunlu_pla_metaapplegreen_1000_175_p",
       "reason": "duplicate",
@@ -29975,12 +30038,26 @@
       "source": "652df584af05cedd20ed717f1962ba3f2ccaae55",
       "retired_key": "sunlu.json::Sunlu::PLA {color_name}::PLA Grey::PLA::1000::1.75::plastic::False"
     },
+    "sunlu_pla_plamatteblack_1000_175_p": {
+      "replaced_by": "sunlu_pla_matteblack_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/sunlu.json",
+      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550",
+      "retired_key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte Black::PLA::1000::1.75::plastic::False"
+    },
     "sunlu_pla_plamattegrey_1000_175_p": {
       "replaced_by": "sunlu_pla_plamattegray_1000_175_p",
       "reason": "duplicate",
       "ref": "docs/audits/2026-10-04-sunlu-owner-closure.json",
       "source": "7c7f9993db399a0d45e07b57108cfac254372383",
       "retired_key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte Grey::PLA::1000::1.75::plastic::False"
+    },
+    "sunlu_pla_plamattewhite_1000_175_p": {
+      "replaced_by": "sunlu_pla_mattewhite_1000_175_p",
+      "reason": "rename",
+      "ref": "https://github.com/Donkie/SpoolmanDB/blob/8e391c16be4bfde29dfc184e2f0b9a8d154ab550/filaments/sunlu.json",
+      "source": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550",
+      "retired_key": "sunlu.json::Sunlu::PLA Matte {color_name}::PLA Matte White::PLA::1000::1.75::plastic::False"
     },
     "sunlu_pla_plared_1000_175_p": {
       "replaced_by": "sunlu_pla_red_1000_175_p",

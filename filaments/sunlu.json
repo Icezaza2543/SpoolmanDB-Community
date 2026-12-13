@@ -11906,11 +11906,6 @@
           "spool_weight": 130
         },
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 215
-        },
-        {
           "weight": 2000,
           "spool_type": "plastic",
           "spool_weight": 340
@@ -11928,6 +11923,91 @@
       ],
       "diameters": [
         1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "DLZ-AU-SL-ABSFR-BK-1KG",
+            "DLZ-CA-SL-ABSFR-BK-1KG",
+            "DLZ-EU-SL-ABSFR-BK-1KG",
+            "DLZ-US-SL-ABSFR-BK-1KG"
+          ]
+        },
+        {
+          "name": "Natural",
+          "hex": "F2EBDD"
+        }
+      ],
+      "extruder_temp": 240,
+      "bed_temp": 100
+    },
+    {
+      "name": "FR {color_name}",
+      "material": "ABS",
+      "density": 1.1,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "DLZ-AU-SL-ABSFR-BK-1KG",
+            "DLZ-CA-SL-ABSFR-BK-1KG",
+            "DLZ-EU-SL-ABSFR-BK-1KG",
+            "DLZ-US-SL-ABSFR-BK-1KG"
+          ]
+        }
+      ],
+      "extruder_temp": 240,
+      "bed_temp": 100
+    },
+    {
+      "name": "ABS-FR {color_name}",
+      "material": "ABS",
+      "density": 1.1,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "F2EBDD"
+        }
+      ],
+      "extruder_temp": 240,
+      "bed_temp": 100
+    },
+    {
+      "name": "ABS-FR {color_name}",
+      "material": "ABS",
+      "density": 1.1,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
         2.85
       ],
       "colors": [
@@ -12117,11 +12197,6 @@
           "spool_weight": 130
         },
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 215
-        },
-        {
           "weight": 2000,
           "spool_type": "plastic",
           "spool_weight": 340
@@ -12139,6 +12214,188 @@
       ],
       "diameters": [
         1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "DLZ-US-SL-ASA-BK-1KG",
+            "DLZ-EU-SL-ASA-BK-1KG"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "1729AB"
+        },
+        {
+          "name": "Green",
+          "hex": "1DAA27"
+        },
+        {
+          "name": "Grey",
+          "hex": "75787B"
+        },
+        {
+          "name": "Natural",
+          "hex": "F4F2EB",
+          "codes": [
+            "DLZ-US-SL-ASA-BS-1KG",
+            "DLZ-EU-SL-ASA-BS-1KG"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "F67405"
+        },
+        {
+          "name": "Purple",
+          "hex": "685BC7"
+        },
+        {
+          "name": "Red",
+          "hex": "BC2726",
+          "codes": [
+            "DLZ-US-SL-ASA-RD-1KG",
+            "DLZ-EU-SL-ASA-RD-1KG"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "codes": [
+            "DLZ-US-SL-ASA-WT-1KG",
+            "DLZ-EU-SL-ASA-WT-1KG"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        250,
+        280
+      ],
+      "bed_temp_range": [
+        80,
+        100
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0152/6507/1190/files/TDS_ASA_A1.pdf"
+    },
+    {
+      "name": "{color_name}",
+      "material": "ASA",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "DLZ-US-SL-ASA-BK-1KG",
+            "DLZ-EU-SL-ASA-BK-1KG"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "1DAA27"
+        },
+        {
+          "name": "Grey",
+          "hex": "75787B"
+        },
+        {
+          "name": "Natural",
+          "hex": "F4F2EB",
+          "codes": [
+            "DLZ-US-SL-ASA-BS-1KG",
+            "DLZ-EU-SL-ASA-BS-1KG"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "BC2726",
+          "codes": [
+            "DLZ-US-SL-ASA-RD-1KG",
+            "DLZ-EU-SL-ASA-RD-1KG"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "codes": [
+            "DLZ-US-SL-ASA-WT-1KG",
+            "DLZ-EU-SL-ASA-WT-1KG"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        250,
+        280
+      ],
+      "bed_temp_range": [
+        80,
+        100
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0152/6507/1190/files/TDS_ASA_A1.pdf"
+    },
+    {
+      "name": "ASA {color_name}",
+      "material": "ASA",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "1729AB"
+        },
+        {
+          "name": "Orange",
+          "hex": "F67405"
+        },
+        {
+          "name": "Purple",
+          "hex": "685BC7"
+        }
+      ],
+      "extruder_temp_range": [
+        250,
+        280
+      ],
+      "bed_temp_range": [
+        80,
+        100
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0152/6507/1190/files/TDS_ASA_A1.pdf"
+    },
+    {
+      "name": "ASA {color_name}",
+      "material": "ASA",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
         2.85
       ],
       "colors": [
@@ -28161,11 +28418,6 @@
           "spool_weight": 130
         },
         {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 215
-        },
-        {
           "weight": 2000,
           "spool_type": "plastic",
           "spool_weight": 340
@@ -28183,6 +28435,452 @@
       ],
       "diameters": [
         1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "DLZ-US-SL-HSPLA-BK-1KG",
+            "DLZ-EU-SL-HSPLA-BK-1KG",
+            "DLZ-AU-SL-HSPLA-BK-1KG",
+            "DLZ-CA-SL-HSPLA-BK-1KG"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "005BD3"
+        },
+        {
+          "name": "Blue(Klein Blue)",
+          "hex": "005BD3",
+          "codes": [
+            "DLZ-US-SL-HSPLA-BL-1KG",
+            "DLZ-EU-SL-HSPLA-BL-1KG",
+            "DLZ-AU-SL-HSPLA-BL-1KG",
+            "DLZ-CA-SL-HSPLA-BL-1KG"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "05AA3D",
+          "codes": [
+            "DLZ-US-SL-HSPLA-GN-1KG",
+            "DLZ-EU-SL-HSPLA-GN-1KG",
+            "DLZ-AU-SL-HSPLA-GN-1KG",
+            "DLZ-CA-SL-HSPLA-GN-1KG"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "DLZ-US-SL-HSPLA-GY-1KG",
+            "DLZ-EU-SL-HSPLA-GY-1KG",
+            "DLZ-AU-SL-HSPLA-GY-1KG",
+            "DLZ-CA-SL-HSPLA-GY-1KG"
+          ]
+        },
+        {
+          "name": "Marble Bone Beige",
+          "hex": "EFEFEF"
+        },
+        {
+          "name": "Marble Cement Grey",
+          "hex": "ACB1BA"
+        },
+        {
+          "name": "Marble Cool White",
+          "hex": "EFEFEF"
+        },
+        {
+          "name": "Marble Light Cyan",
+          "hex": "D7EDE6"
+        },
+        {
+          "name": "Marble Light Grey",
+          "hex": "E0E0DC"
+        },
+        {
+          "name": "Meta Apple Green",
+          "hex": "84D18B"
+        },
+        {
+          "name": "Meta Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Meta Cherry Red",
+          "hex": "FB6066"
+        },
+        {
+          "name": "Meta Chocolate",
+          "hex": "6E4325"
+        },
+        {
+          "name": "Meta Coffee",
+          "hex": "8E7451"
+        },
+        {
+          "name": "Meta Cream White",
+          "hex": "EFE8D8"
+        },
+        {
+          "name": "Meta Grey",
+          "hex": "6A6C6E"
+        },
+        {
+          "name": "Meta Ice Blue",
+          "hex": "82E3EC"
+        },
+        {
+          "name": "Meta Lemon Yellow",
+          "hex": "FCE575"
+        },
+        {
+          "name": "Meta Mint Green",
+          "hex": "00A594"
+        },
+        {
+          "name": "Meta Olive Green",
+          "hex": "6C8C59"
+        },
+        {
+          "name": "Meta Sakura Pink",
+          "hex": "F4A0B1"
+        },
+        {
+          "name": "Meta Sky Blue",
+          "hex": "39B9DB"
+        },
+        {
+          "name": "Meta Sunny Orange",
+          "hex": "F47D59"
+        },
+        {
+          "name": "Meta Taro Purple",
+          "hex": "AE96D4"
+        },
+        {
+          "name": "Meta White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Olive Green",
+          "hex": "BAB86C",
+          "codes": [
+            "DLZ-US-SL-HSPLA-OG-1KG",
+            "DLZ-EU-SL-HSPLA-OG-1KG"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "FF8A00",
+          "codes": [
+            "DLZ-US-SL-HSPLA-OR-1KG",
+            "DLZ-EU-SL-HSPLA-OR-1KG",
+            "DLZ-AU-SL-HSPLA-OR-1KG",
+            "DLZ-CA-SL-HSPLA-OR-1KG"
+          ]
+        },
+        {
+          "name": "Pink",
+          "hex": "FFC0CB",
+          "codes": [
+            "DLZ-US-SL-HSPLA-PK-1KG",
+            "DLZ-EU-SL-HSPLA-PK-1KG"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "F61F1F",
+          "codes": [
+            "DLZ-US-SL-HSPLA-RD-1KG",
+            "DLZ-EU-SL-HSPLA-RD-1KG",
+            "DLZ-AU-SL-HSPLA-RD-1KG",
+            "DLZ-CA-SL-HSPLA-RD-1KG"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "codes": [
+            "DLZ-US-SL-HSPLA-WT-1KG",
+            "DLZ-EU-SL-HSPLA-WT-1KG",
+            "DLZ-AU-SL-HSPLA-WT-1KG",
+            "DLZ-CA-SL-HSPLA-WT-1KG"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F7EA48",
+          "codes": [
+            "DLZ-US-SL-HSPLA-YL-1KG",
+            "DLZ-EU-SL-HSPLA-YL-1KG",
+            "DLZ-AU-SL-HSPLA-YL-1KG",
+            "DLZ-CA-SL-HSPLA-YL-1KG"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/High_Speed_PLA-TDS.pdf"
+    },
+    {
+      "name": "High Speed {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "DLZ-US-SL-HSPLA-BK-1KG",
+            "DLZ-EU-SL-HSPLA-BK-1KG",
+            "DLZ-AU-SL-HSPLA-BK-1KG",
+            "DLZ-CA-SL-HSPLA-BK-1KG"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF",
+          "codes": [
+            "DLZ-US-SL-HSPLA-WT-1KG",
+            "DLZ-EU-SL-HSPLA-WT-1KG",
+            "DLZ-AU-SL-HSPLA-WT-1KG",
+            "DLZ-CA-SL-HSPLA-WT-1KG"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/High_Speed_PLA-TDS.pdf"
+    },
+    {
+      "name": "High Speed PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "005BD3"
+        },
+        {
+          "name": "Blue(Klein Blue)",
+          "hex": "005BD3",
+          "codes": [
+            "DLZ-US-SL-HSPLA-BL-1KG",
+            "DLZ-EU-SL-HSPLA-BL-1KG",
+            "DLZ-AU-SL-HSPLA-BL-1KG",
+            "DLZ-CA-SL-HSPLA-BL-1KG"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "05AA3D",
+          "codes": [
+            "DLZ-US-SL-HSPLA-GN-1KG",
+            "DLZ-EU-SL-HSPLA-GN-1KG",
+            "DLZ-AU-SL-HSPLA-GN-1KG",
+            "DLZ-CA-SL-HSPLA-GN-1KG"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "DLZ-US-SL-HSPLA-GY-1KG",
+            "DLZ-EU-SL-HSPLA-GY-1KG",
+            "DLZ-AU-SL-HSPLA-GY-1KG",
+            "DLZ-CA-SL-HSPLA-GY-1KG"
+          ]
+        },
+        {
+          "name": "Marble Bone Beige",
+          "hex": "EFEFEF"
+        },
+        {
+          "name": "Marble Cement Grey",
+          "hex": "ACB1BA"
+        },
+        {
+          "name": "Marble Cool White",
+          "hex": "EFEFEF"
+        },
+        {
+          "name": "Marble Light Cyan",
+          "hex": "D7EDE6"
+        },
+        {
+          "name": "Marble Light Grey",
+          "hex": "E0E0DC"
+        },
+        {
+          "name": "Meta Apple Green",
+          "hex": "84D18B"
+        },
+        {
+          "name": "Meta Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Meta Cherry Red",
+          "hex": "FB6066"
+        },
+        {
+          "name": "Meta Chocolate",
+          "hex": "6E4325"
+        },
+        {
+          "name": "Meta Coffee",
+          "hex": "8E7451"
+        },
+        {
+          "name": "Meta Cream White",
+          "hex": "EFE8D8"
+        },
+        {
+          "name": "Meta Grey",
+          "hex": "6A6C6E"
+        },
+        {
+          "name": "Meta Ice Blue",
+          "hex": "82E3EC"
+        },
+        {
+          "name": "Meta Lemon Yellow",
+          "hex": "FCE575"
+        },
+        {
+          "name": "Meta Mint Green",
+          "hex": "00A594"
+        },
+        {
+          "name": "Meta Olive Green",
+          "hex": "6C8C59"
+        },
+        {
+          "name": "Meta Sakura Pink",
+          "hex": "F4A0B1"
+        },
+        {
+          "name": "Meta Sky Blue",
+          "hex": "39B9DB"
+        },
+        {
+          "name": "Meta Sunny Orange",
+          "hex": "F47D59"
+        },
+        {
+          "name": "Meta Taro Purple",
+          "hex": "AE96D4"
+        },
+        {
+          "name": "Meta White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Olive Green",
+          "hex": "BAB86C",
+          "codes": [
+            "DLZ-US-SL-HSPLA-OG-1KG",
+            "DLZ-EU-SL-HSPLA-OG-1KG"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "FF8A00",
+          "codes": [
+            "DLZ-US-SL-HSPLA-OR-1KG",
+            "DLZ-EU-SL-HSPLA-OR-1KG",
+            "DLZ-AU-SL-HSPLA-OR-1KG",
+            "DLZ-CA-SL-HSPLA-OR-1KG"
+          ]
+        },
+        {
+          "name": "Pink",
+          "hex": "FFC0CB",
+          "codes": [
+            "DLZ-US-SL-HSPLA-PK-1KG",
+            "DLZ-EU-SL-HSPLA-PK-1KG"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "F61F1F",
+          "codes": [
+            "DLZ-US-SL-HSPLA-RD-1KG",
+            "DLZ-EU-SL-HSPLA-RD-1KG",
+            "DLZ-AU-SL-HSPLA-RD-1KG",
+            "DLZ-CA-SL-HSPLA-RD-1KG"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "F7EA48",
+          "codes": [
+            "DLZ-US-SL-HSPLA-YL-1KG",
+            "DLZ-EU-SL-HSPLA-YL-1KG",
+            "DLZ-AU-SL-HSPLA-YL-1KG",
+            "DLZ-CA-SL-HSPLA-YL-1KG"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/High_Speed_PLA-TDS.pdf"
+    },
+    {
+      "name": "High Speed PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
         2.85
       ],
       "colors": [
@@ -55514,7 +56212,7 @@
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Glow_In_The_Dark-TDS.pdf"
     },
     {
-      "name": "PLA Matte {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -56047,7 +56745,7 @@
       "tds_url": "https://cdn.shopify.com/s/files/1/0909/3450/9859/files/PLA_Matte-TDS.pdf"
     },
     {
-      "name": "PLA Matte {color_name}",
+      "name": "Matte {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
