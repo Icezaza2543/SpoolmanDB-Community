@@ -3,6 +3,7 @@ const {
     materialAppearsInName,
     getDisplayName,
     getSpoolValue,
+    swatchAlpha,
     buildFilamentSearchText,
 } = require("../public/display-name.js");
 
@@ -105,6 +106,25 @@ test("buildFilamentSearchText does not treat ePLA as standalone PLA", function (
 
     assert.ok(searchText.includes("epla matte black"));
     assert.ok(searchText.includes("pla epla matte black"));
+});
+
+test("Grilon3 search preserves the published NTH spelling and ID", function () {
+    const item = { manufacturer: "NTH Grillon", material: "PLA", name: "grillon3 Azul", id: "old" };
+    const search = buildFilamentSearchText(item);
+    assert.ok(search.includes("nth grilon3 azul"));
+    assert.ok(search.includes("nth grillon"));
+    assert.ok(search.includes("old"));
+    assert.ok(!buildFilamentSearchText({ manufacturer: "Other", name: "Azul" }).includes("grilon3"));
+});
+
+test("alpha is reported per swatch independently of finish and transmission distance", function () {
+    const rgb = { translucent: true, color_hex: "00C3FF", transmission_distance: 5.5 };
+    assert.ok(buildFilamentSearchText(rgb).includes("translucent"));
+    assert.strictEqual(swatchAlpha(rgb), "Not supplied");
+    assert.strictEqual(swatchAlpha({ color_hex: "00C3FF00" }), "0%");
+    assert.strictEqual(swatchAlpha({ color_hexes: ["11223380", "FFEEDD", "AABBCCFF"] }), "50% / Not supplied / 100%");
+    assert.strictEqual(swatchAlpha({}), "No swatch");
+    assert.ok(!buildFilamentSearchText({ color_hex: "00C3FF80" }).includes("translucent"));
 });
 
 console.log("display-name tests passed");
