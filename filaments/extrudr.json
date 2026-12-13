@@ -4330,13 +4330,6 @@
           ]
         },
         {
-          "name": "Neon Green",
-          "hex": "98FA42",
-          "codes": [
-            "9010241400270"
-          ]
-        },
-        {
           "name": "Neon Orange",
           "hex": "FF871A",
           "codes": [
@@ -4453,6 +4446,36 @@
           "hex": "85654D",
           "codes": [
             "9010241400225"
+          ]
+        }
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ],
+      "country_of_origin": "AT",
+      "tds_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-hs-TDS-en.pdf"
+    },
+    {
+      "name": "HS - {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 260
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Neon Green",
+          "hex": "98FA42",
+          "codes": [
+            "9010241400270"
           ]
         },
         {
