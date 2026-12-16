@@ -62,16 +62,16 @@ In Explorer, search for **Grilon3** or **translucent**. Product details show swa
 
 ## Current snapshot
 
-* **Published records**: 52,210
+* **Published records**: 52,226
 
 <!-- readme-snapshot:start -->
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 492 |
 | Material definitions | 157 |
-| Source filament objects | 12,414 |
-| Color entries | 35,794 |
-| Compiled filament variants | 52,210 |
+| Source filament objects | 12,415 |
+| Color entries | 35,810 |
+| Compiled filament variants | 52,226 |
 | Source filaments with country of origin | 9,738 |
 | Source filaments with TDS/product links | 5,719 |
 | Source filaments with SDS links | 1,851 |
@@ -91,7 +91,7 @@ Counts in this block are generated from the current repository state. Run `pytho
 | `spool_type: refill` (legacy) | 256 |
 | `spool_type: unknow` (legacy) | 26 |
 | `spool_type: null` | 0 |
-| `spool_type` omitted | 312 |
+| `spool_type` omitted | 313 |
 | Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 278 |
 <!-- readme-snapshot:end -->
 
