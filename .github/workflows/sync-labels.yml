@@ -7,20 +7,24 @@ on:
     paths:
       - '.github/labels.yml'
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Preview label changes without applying them
+        type: boolean
+        default: true
 
 permissions:
+  contents: read
   issues: write
 
 jobs:
   labeler:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-
       - name: Run Labeler
-        uses: crazy-max/ghaction-github-labeler@v6
+        uses: crazy-max/ghaction-github-labeler@v7
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
-          yaml-file: .github/labels.yml
+          files: .github/labels.yml
           skip-delete: true
+          dry-run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
