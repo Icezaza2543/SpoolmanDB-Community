@@ -36,6 +36,8 @@ Data completeness describes which fields are present. It does **not** certify a 
 
 ## Data you can review
 
+[Daily sync](docs/donkie-sync.md) compares merged Donkie data with Community. Each import goes through a pull request and CI. The [latest import report](docs/audits/upstream-2026-12-26.md) lists changes and items held for review. <!-- donkie-audit -->
+
 We prefer manufacturer product pages, technical documents and recorded measurements. Unknown density, colors, identifiers and spool tare must not be invented. A catalog entry is reference data; check the exact package and manufacturer's current guidance.
 
 Historical public IDs are protected by a baseline gate. Community extensions include document links, product identifiers and refill metadata. Some fields are supported by upstream SpoolmanDB but are not consumed by the Spoolman application. [Read the field compatibility matrix](docs/UPSTREAM_COMPATIBILITY.md).

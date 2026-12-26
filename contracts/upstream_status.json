@@ -14,11 +14,12 @@
       "name": "SpoolmanDB (Original Static Data Repository)",
       "repository": "Donkie/SpoolmanDB",
       "status": "active_upstream",
-      "latest_known_commit": "8e391c16be4bfde29dfc184e2f0b9a8d154ab550",
-      "latest_known_commit_date": "2026-11-18",
+      "latest_known_commit": "cda62b99cfb0879a21124ab6219365f3e8677879",
+      "latest_known_commit_date": "2026-12-21",
       "historical_community_base_commit": "5b61e755926568ec3b3235701684595872b70b49",
       "historical_community_base_commit_date": "2025-11-28",
-      "description": "Inspected current source JSON; selective field-level reconciliation with explicit evidence and identity deferrals. See docs/audits/2026-10-30-reconciliation.md and docs/audits/2026-11-16-upstream-imports.md."
+      "description": "Automatic three-way sync starts after the reviewed 26 December import. See docs/donkie-sync.md and docs/audits/upstream-2026-12-26.md.",
+      "synced_through": "cda62b99cfb0879a21124ab6219365f3e8677879"
     }
   },
   "capabilities": {
