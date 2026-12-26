@@ -8,6 +8,8 @@ on:
 
 jobs:
   welcome:
+    # Fork PRs have read-only tokens. Keep data validation independent.
+    if: github.event_name == 'issues' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     permissions:
       issues: write
