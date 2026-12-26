@@ -9,7 +9,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "cardboard"
+          "spool_type": "cardboard",
+          "spool_weight": 154
         }
       ],
       "diameters": [
@@ -39,6 +40,22 @@
         {
           "name": "Emerald Green",
           "hex": "55B687"
+        },
+        {
+          "name": "Ink Black",
+          "hex": "363538"
+        },
+        {
+          "name": "Bright Orange",
+          "hex": "EB6232"
+        },
+        {
+          "name": "Olive Green",
+          "hex": "7F865B"
+        },
+        {
+          "name": "Champagne",
+          "hex": "F3CFB2"
         }
       ],
       "tds_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+Silk+PLA+Technical+Data+Sheet+V1.0.0.pdf"
@@ -635,7 +652,8 @@
       "tds_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+Translucent+Technical+Data+Sheet+V1.0.0.pdf",
       "weights": [
         {
-          "weight": 1000
+          "weight": 1000,
+          "spool_weight": 154
         }
       ],
       "diameters": [
@@ -681,6 +699,10 @@
         {
           "name": "Purple",
           "hex": "D480EF"
+        },
+        {
+          "name": "White",
+          "hex": "EBEBEB"
         }
       ]
     },
@@ -739,7 +761,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "cardboard"
+          "spool_type": "cardboard",
+          "spool_weight": 154
         }
       ],
       "diameters": [
@@ -833,6 +856,46 @@
         {
           "name": "Red",
           "hex": "E72F1D"
+        },
+        {
+          "name": "Turquoise Blue",
+          "hex": "53D6D0"
+        },
+        {
+          "name": "Azure Blue",
+          "hex": "0066D9"
+        },
+        {
+          "name": "Charcoal Gray",
+          "hex": "485259"
+        },
+        {
+          "name": "Burgundy Red",
+          "hex": "911821"
+        },
+        {
+          "name": "Peach Beige",
+          "hex": "EEDDD2"
+        },
+        {
+          "name": "Caramel Brown",
+          "hex": "CB8748"
+        },
+        {
+          "name": "Army Green",
+          "hex": "31532E"
+        },
+        {
+          "name": "Mint Green",
+          "hex": "AFD6C1"
+        },
+        {
+          "name": "Light Purple",
+          "hex": "D3D0EB"
+        },
+        {
+          "name": "Plum Purple",
+          "hex": "660066"
         }
       ]
     },
@@ -1275,7 +1338,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "cardboard"
+          "spool_type": "cardboard",
+          "spool_weight": 154
         }
       ],
       "diameters": [
@@ -1375,6 +1439,46 @@
         {
           "name": "Light Pink",
           "hex": "F5BEE9"
+        },
+        {
+          "name": "Maroon",
+          "hex": "7E2D40"
+        },
+        {
+          "name": "Saga Green",
+          "hex": "A3B2A4"
+        },
+        {
+          "name": "Ice Blue",
+          "hex": "B1E4E3"
+        },
+        {
+          "name": "Ocean Blue",
+          "hex": "4EC3E0"
+        },
+        {
+          "name": "Iris Purple",
+          "hex": "685BC7"
+        },
+        {
+          "name": "Apple Green",
+          "hex": "9DF48F"
+        },
+        {
+          "name": "Avocado Green",
+          "hex": "436E42"
+        },
+        {
+          "name": "Aquamarine",
+          "hex": "53EECA"
+        },
+        {
+          "name": "Cornflower Blue",
+          "hex": "4895F9"
+        },
+        {
+          "name": "Ink Blue",
+          "hex": "1A4E8A"
         }
       ],
       "country_of_origin": "CN"
@@ -1664,7 +1768,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "cardboard"
+          "spool_type": "cardboard",
+          "spool_weight": 154
         }
       ],
       "diameters": [
@@ -1699,6 +1804,251 @@
           "name": "Semi-Translucent White",
           "hex": "F5F4F2",
           "transmission_distance": 9
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "TPU-95A",
+      "density": 1.22,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 154
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 40,
+      "colors": [
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Glow-in-the-dark {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 154
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 60,
+      "glow": true,
+      "colors": [
+        {
+          "name": "Green",
+          "hex": "A1FFAC"
+        },
+        {
+          "name": "Blue",
+          "hex": "7AC0E9"
+        },
+        {
+          "name": "Yellow",
+          "hex": "F8FF80"
+        },
+        {
+          "name": "Orange",
+          "hex": "FF9D5B"
+        },
+        {
+          "name": "Pink",
+          "hex": "F17B8F"
+        }
+      ]
+    },
+    {
+      "name": "Breakaway Support {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_weight": 133
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 225,
+      "bed_temp": 55,
+      "colors": [
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ]
+    },
+    {
+      "name": "Support {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_weight": 133
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 225,
+      "bed_temp": 55,
+      "colors": [
+        {
+          "name": "Natural White",
+          "hex": "EBF7FF"
+        }
+      ]
+    },
+    {
+      "name": "{color_name}",
+      "material": "PLA",
+      "density": 1.238,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 154
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 60,
+      "translucent": true,
+      "colors": [
+        {
+          "name": "Translucent Amber",
+          "hex": "C08559"
+        },
+        {
+          "name": "Translucent Yellow",
+          "hex": "FFF200"
+        },
+        {
+          "name": "Translucent Green",
+          "hex": "008729"
+        },
+        {
+          "name": "Translucent Cyan",
+          "hex": "7FEBE2"
+        },
+        {
+          "name": "Translucent Light Gray",
+          "hex": "B1ACA6"
+        },
+        {
+          "name": "Translucent Light Purple",
+          "hex": "A7A8D9"
+        },
+        {
+          "name": "Translucent Blue",
+          "hex": "46BAE0"
+        },
+        {
+          "name": "Translucent Pink",
+          "hex": "EEBCC8"
+        },
+        {
+          "name": "Translucent Magenta",
+          "hex": "DC0080"
+        },
+        {
+          "name": "Translucent Dark Red",
+          "hex": "990002"
+        }
+      ]
+    },
+    {
+      "name": "{color_name} Rainbow",
+      "material": "PLA",
+      "density": 1.31,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 154
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 220,
+      "bed_temp": 60,
+      "multi_color_direction": "longitudinal",
+      "colors": [
+        {
+          "name": "Pastel",
+          "hexes": [
+            "71D9F2",
+            "77CEF0",
+            "9AC5FB",
+            "B5ACFF",
+            "E29CE6",
+            "FF9ED1",
+            "FFC89B",
+            "FBF4A3",
+            "C6F5B5",
+            "A1E7E3"
+          ],
+          "multi_color_direction": "longitudinal"
+        }
+      ]
+    },
+    {
+      "name": "Full Spectrum Gray Edition {color_name}",
+      "material": "PLA",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 154
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        25,
+        65
+      ],
+      "translucent": true,
+      "colors": [
+        {
+          "name": "Semi-Translucent Cyan",
+          "hex": "08ABFB",
+          "transmission_distance": 5.5
+        },
+        {
+          "name": "Semi-Translucent Magenta",
+          "hex": "D93B90",
+          "transmission_distance": 5.5
+        },
+        {
+          "name": "Semi-Translucent Yellow",
+          "hex": "F9ED3D",
+          "transmission_distance": 9.5
+        },
+        {
+          "name": "Semi-Translucent Gray",
+          "hex": "9199A4",
+          "transmission_distance": 6.5
         }
       ]
     }

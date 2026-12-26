@@ -4571,15 +4571,21 @@
       "colors": [
         {
           "name": "Cyan",
-          "hex": "08abfb"
+          "hex": "08abfb",
+          "transmission_distance": 8,
+          "translucent": true
         },
         {
           "name": "Magenta",
-          "hex": "d93b90"
+          "hex": "d93b90",
+          "transmission_distance": 7.8,
+          "translucent": true
         },
         {
           "name": "Yellow",
-          "hex": "f9ed3d"
+          "hex": "f9ed3d",
+          "transmission_distance": 14,
+          "translucent": true
         },
         {
           "name": "Grey",
@@ -8414,7 +8420,8 @@
         {
           "name": "Cyan",
           "hex": "08ABFB",
-          "translucent": true
+          "translucent": true,
+          "transmission_distance": 8
         },
         {
           "name": "Grey",
@@ -9436,6 +9443,68 @@
       "country_of_origin": "CN",
       "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
       "fill": "glass fiber"
+    },
+    {
+      "name": "Panchroma™ Extra-Translucent {color_name}",
+      "material": "PLA",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 145.0,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        25,
+        60
+      ],
+      "translucent": true,
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "E1E7E5"
+        },
+        {
+          "name": "Red",
+          "hex": "990002"
+        },
+        {
+          "name": "Green",
+          "hex": "008729"
+        },
+        {
+          "name": "Light Green",
+          "hex": "7FEBE2"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "46BAE0"
+        },
+        {
+          "name": "Light Purple",
+          "hex": "A7A8D9"
+        },
+        {
+          "name": "Light Pink",
+          "hex": "EEBCC8"
+        },
+        {
+          "name": "Brown",
+          "hex": "C08559"
+        },
+        {
+          "name": "Jade",
+          "hex": "AAF2D6"
+        }
+      ]
     }
   ]
 }

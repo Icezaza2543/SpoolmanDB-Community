@@ -403,6 +403,22 @@ main {
 .home-page .stat-card span { text-transform: none; letter-spacing: normal; font-weight: 500; }
 .home-page .stat-card strong { font-variant-numeric: tabular-nums; font-weight: 600; }
 
+.home-page .stats-grid { margin-bottom: 20px; }
+.tare-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    padding: 20px;
+    margin-bottom: 56px;
+    border: 1px solid var(--border-color, #45454a);
+    border-radius: 12px;
+}
+.tare-summary h2 { font-size: 1.05rem; margin: 0; }
+.tare-summary p { margin: 4px 0 0; color: var(--text-secondary); }
+.tare-summary a { color: inherit; text-underline-offset: 4px; }
+
 .copy-source {
     position: absolute;
     left: -9999px;
