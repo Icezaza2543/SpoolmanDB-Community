@@ -60,22 +60,26 @@ The [December product review](docs/audits/catalog-evidence-2026-12-13.md) covers
 [133 names kept unchanged](docs/audits/held-decisions-2026-12-13.csv).
 In Explorer, search for **Grilon3** or **translucent**. Product details show swatch alpha and transmission distance separately.
 
+The [26 December upstream review](docs/audits/upstream-2026-12-26.md) covers all 16 changed manufacturers,
+194 additions and [80 updates to existing spool weights](docs/audits/tare-2026-12-26.csv).
+The Explorer home page shows live tare coverage excluding refills. Catalog weights can be shared across packaging generations.
+
 ## Current snapshot
 
-* **Published records**: 52,226
+* **Published records**: 52,420
 
 <!-- readme-snapshot:start -->
 | Source | Count |
 | --- | ---: |
-| Manufacturer source files | 492 |
+| Manufacturer source files | 494 |
 | Material definitions | 157 |
-| Source filament objects | 12,415 |
-| Color entries | 35,810 |
-| Compiled filament variants | 52,226 |
+| Source filament objects | 12,439 |
+| Color entries | 36,004 |
+| Compiled filament variants | 52,420 |
 | Source filaments with country of origin | 9,738 |
-| Source filaments with TDS/product links | 5,719 |
+| Source filaments with TDS/product links | 5,720 |
 | Source filaments with SDS links | 1,851 |
-| Manufacturer product code/ID entries | 12,924 |
+| Manufacturer product code/ID entries | 12,961 |
 | EAN/GTIN entries | 2,784 |
 | ASEAN manufacturer coverage | 24 brands / 147 source filaments |
 
@@ -85,14 +89,14 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 9,786 |
-| `spool_type: cardboard` | 3,169 |
+| `spool_type: plastic` | 9,799 |
+| `spool_type: cardboard` | 3,171 |
 | `spool_type: metal` | 0 |
 | `spool_type: refill` (legacy) | 256 |
 | `spool_type: unknow` (legacy) | 26 |
 | `spool_type: null` | 0 |
-| `spool_type` omitted | 313 |
-| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 278 |
+| `spool_type` omitted | 322 |
+| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 279 |
 <!-- readme-snapshot:end -->
 
 Source counts include repeated entries when a group is split by package. These splits keep Community-only variants on their existing IDs. They add no new variants, product codes or EANs to the compiled records.
