@@ -1114,6 +1114,14 @@
         elements.statMulticolor.textContent = formatNumber(multicolor.length);
         elements.statProductIds.textContent = formatNumber(productIds.length);
         elements.statDocuments.textContent = formatNumber(documents.length);
+        const coverage = document.querySelector("#tare-coverage");
+        if (coverage) {
+            const regular = state.filaments.filter(item => spoolValue(item) !== "refill");
+            const recorded = regular.filter(item => item.spool_weight > 0).length;
+            coverage.textContent = formatNumber(recorded) + " of " + formatNumber(regular.length)
+                + " non-refill variants have a recorded tare. "
+                + formatNumber(regular.length - recorded) + " still need one.";
+        }
         const samples = state.filaments.filter(item => item.manufacturer === "Bambu Lab"
             && item.material === "TPU-75A" && item.diameter === 2.85 && isHex(item.color_hex));
         const sampleList = document.querySelector("#sample-colors");
@@ -1266,13 +1274,13 @@
         specs.textContent = formatNumber(item.weight) + " g · " + formatNumber(item.diameter) + " mm · " + labelSpool(spoolValue(item));
         const quality = document.createElement("p");
         quality.className = "card-quality";
-        quality.textContent = (item.spool_weight == null ? "Spool weight missing" : "Spool weight recorded") + " · " + (hasDocuments(item) ? "Document linked" : "No document linked");
+        quality.textContent = (spoolValue(item) === "refill" ? "Refill" : item.spool_weight == null ? "Spool weight missing" : "Spool weight recorded") + " · " + (hasDocuments(item) ? "Document linked" : "No document linked");
         const details = document.createElement("details");
         const summary = document.createElement("summary");
         summary.textContent = "Product details";
         const list = document.createElement("dl");
         for (const [label, value] of [
-            ["Material", item.material], ["Spool tare", item.spool_weight == null ? "Not recorded" : item.spool_weight + " g"],
+            ["Material", item.material], ["Spool tare", spoolValue(item) === "refill" ? "Not applicable" : item.spool_weight == null ? "Not recorded" : item.spool_weight + " g"],
             ["Density", item.density == null ? "Not recorded" : item.density + " g/cm³"],
             ["Nozzle / bed", formatTemps(item)], ["Manufacturing origin", item.country_of_origin || "Not recorded"],
             ...(item.manufacturer === "NTH Grillon" ? [["Brand spelling", "Grilon3"]] : []),
