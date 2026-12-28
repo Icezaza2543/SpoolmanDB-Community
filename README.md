@@ -75,10 +75,10 @@ The Explorer home page shows live tare coverage excluding refills. Catalog weigh
 | --- | ---: |
 | Manufacturer source files | 494 |
 | Material definitions | 157 |
-| Source filament objects | 12,439 |
+| Source filament objects | 12,440 |
 | Color entries | 36,004 |
 | Compiled filament variants | 52,420 |
-| Source filaments with country of origin | 9,738 |
+| Source filaments with country of origin | 9,739 |
 | Source filaments with TDS/product links | 5,720 |
 | Source filaments with SDS links | 1,851 |
 | Manufacturer product code/ID entries | 12,961 |
@@ -91,7 +91,7 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 9,799 |
+| `spool_type: plastic` | 9,800 |
 | `spool_type: cardboard` | 3,171 |
 | `spool_type: metal` | 0 |
 | `spool_type: refill` (legacy) | 256 |
