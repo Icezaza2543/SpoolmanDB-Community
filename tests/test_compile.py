@@ -360,6 +360,27 @@ def test_corrected_refill_can_retain_its_historical_physical_spool_id():
         assert "legacy_id_spool_type" not in row
 
 
+def test_compiled_schema_refill_exceptions_are_limited_to_audited_ids():
+    import csv
+    import json
+    from pathlib import Path
+    import jsonschema
+
+    root = Path(__file__).resolve().parents[1]
+    schema = json.loads((root / "filaments.compiled.schema.json").read_bytes())
+    with (root / "docs/audits/refill-2026-12-28.csv").open(encoding="utf-8") as source:
+        approved = {r["public_id"] for r in csv.DictReader(source) if r["decision"] == "confirmed refill"}
+    rule = schema["items"]["allOf"][0]
+    assert len(approved) == 83
+    assert set(rule["then"]["properties"]["id"]["anyOf"][1]["enum"]) == approved
+    validate = jsonschema.Draft7Validator(rule).is_valid
+    row = dict(is_refill=True, spool_type=None)
+    assert all(validate(dict(row, id=k)) for k in approved)
+    assert validate(dict(row, id="new_r"))
+    assert not validate(dict(row, id="unaudited_p"))
+    assert not validate(dict(row, id=next(iter(approved)), spool_type="plastic"))
+
+
 def test_color_display_name_preserves_public_id_input():
     data = {
         "name": "PLA Pure {color_name}",
