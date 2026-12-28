@@ -6,7 +6,7 @@
 
 An independent, community-maintained filament catalog that complements [Donkie/SpoolmanDB](https://github.com/Donkie/SpoolmanDB). Browse colors and materials, inspect technical documents, and use the published database with [Spoolman](https://github.com/Donkie/Spoolman).
 
-[**Open the Explorer →**](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer) · [Contribute data](CONTRIBUTING.md) · [Compatibility](docs/UPSTREAM_COMPATIBILITY.md) · [Data policy](POLICY.md)
+[**Open the Explorer →**](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer) · [Missing spool weights](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?tare=missing) · [Contribute data](CONTRIBUTING.md) · [Compatibility](docs/UPSTREAM_COMPATIBILITY.md) · [Data policy](POLICY.md)
 
 ## Use with Spoolman
 
@@ -64,6 +64,7 @@ In Explorer, search for **Grilon3** or **translucent**. Product details show swa
 
 The [26 December upstream review](docs/audits/upstream-2026-12-26.md) covers all 16 changed manufacturers,
 194 additions and [80 updates to existing spool weights](docs/audits/tare-2026-12-26.csv).
+The [Clas Ohlson follow-up](docs/audits/2026-12-28-clasohlson-tare.md) adds two 107 g weights while retaining both public IDs.
 The Explorer home page shows live tare coverage excluding refills. Catalog weights can be shared across packaging generations.
 
 ## Current snapshot
@@ -71,6 +72,22 @@ The Explorer home page shows live tare coverage excluding refills. Catalog weigh
 * **Published records**: 52,420
 
 <!-- readme-snapshot:start -->
+Last Donkie import on 2026-12-26 ([`cda62b99`](https://github.com/Donkie/SpoolmanDB/commit/cda62b99cfb0879a21124ab6219365f3e8677879)) · [Pending reviews (3)](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=reviews)
+
+### Empty spool weights
+
+32,383 of 51,451 non-refill variants have a recorded weight above zero. [Browse all brands](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=brands) or [view 19,068 missing weights](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?tare=missing) across 433 brands.
+
+| Brands with the most missing weights | Recorded | Missing |
+| --- | ---: | ---: |
+| [Formfutura](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Formfutura&tare=missing) | 1,710 | 790 |
+| [Print With Smile](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Print%20With%20Smile&tare=missing) | 247 | 444 |
+| [FiloAlfa](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=FiloAlfa&tare=missing) | 483 | 323 |
+| [Arianeplast](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Arianeplast&tare=missing) | 0 | 314 |
+| [Amolen](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Amolen&tare=missing) | 0 | 305 |
+
+### Catalog totals
+
 | Source | Count |
 | --- | ---: |
 | Manufacturer source files | 494 |
@@ -107,7 +124,9 @@ Counts describe repository source data. The live site reflects the latest deploy
 
 ## Contribute
 
-[Report missing or incorrect data](https://github.com/Icezaza2543/SpoolmanDB-Community/issues/new/choose), or send a focused manufacturer PR with source evidence. Start with [CONTRIBUTING.md](CONTRIBUTING.md); maintainers should also read the [maintenance guide](docs/maintenance.md).
+To [report a missing spool weight](https://github.com/Icezaza2543/SpoolmanDB-Community/issues/new/choose), copy the variant ID from Explorer. Include the filament's net weight, spool material and empty spool weight in grams. Link the manufacturer's specification or describe how you weighed the empty spool.
+
+For other corrections or a focused manufacturer PR, start with [CONTRIBUTING.md](CONTRIBUTING.md). Maintainers can follow the [maintenance guide](docs/maintenance.md).
 
 For local development, use Python 3.11+ and Node.js 22:
 
