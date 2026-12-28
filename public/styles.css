@@ -405,6 +405,7 @@ main {
 
 .home-page .stats-grid { margin-bottom: 20px; }
 .tare-summary {
+    scroll-margin-top: 112px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -418,6 +419,46 @@ main {
 .tare-summary h2 { font-size: 1.05rem; margin: 0; }
 .tare-summary p { margin: 4px 0 0; color: var(--text-secondary); }
 .tare-summary a { color: inherit; text-underline-offset: 4px; }
+.tare-summary summary {
+    padding: 10px 0;
+    min-height: 44px;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--primary-soft);
+}
+.coverage-breakdown, .donkie-summary { flex: 1 0 100%; min-width: 0; border-top: 1px solid var(--line-strong); }
+.coverage-search, .donkie-summary {
+    display: flex;
+    align-items: center;
+    gap: 8px 20px;
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+.coverage-search { margin: 4px 0 14px; }
+.coverage-search input { max-width: 24rem; font-size: 1rem; }
+.coverage-scroll { overflow: auto; max-height: min(55vh, 28rem); border-radius: var(--radius); }
+.coverage-scroll table { min-width: 0; font-variant-numeric: tabular-nums; }
+.coverage-scroll th, .coverage-scroll td { padding: 10px 16px; }
+.coverage-scroll thead th { position: sticky; top: 0; }
+.coverage-scroll tbody th { background: transparent; font: inherit; letter-spacing: normal; text-transform: none; overflow-wrap: anywhere; }
+.coverage-scroll a { display: block; color: var(--cyan); scroll-margin-top: 48px; }
+.coverage-scroll tr > :not(:first-child) { text-align: right; }
+.coverage-scroll td:last-child { font-weight: 700; }
+.donkie-summary { padding-top: 12px; }
+.donkie-summary > a { color: var(--cyan); }
+#donkie-status, #donkie-review:not([open]) { margin-left: auto; }
+#donkie-review[open] { width: 100%; }
+#donkie-items { list-style-position: inside; padding: 0; margin: 0 0 12px; max-height: 20rem; overflow: auto; }
+#donkie-items li { padding: 12px; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+#donkie-items code { display: block; margin-top: 4px; color: var(--ink); }
+@media (max-width: 720px) {
+    .tare-summary { padding: 16px; }
+    .coverage-scroll th, .coverage-scroll td { padding: 10px 5px; font-size: .8rem; }
+    .coverage-scroll thead th { text-transform: none; letter-spacing: normal; overflow-wrap: anywhere; }
+    .coverage-scroll tbody th { font-size: .875rem; }
+    #donkie-status, #donkie-review:not([open]) { margin-left: 0; }
+}
 
 .copy-source {
     position: absolute;
@@ -1650,6 +1691,17 @@ main { padding-top: 36px; }
 .explorer-page h1 { font-family: inherit; font-size: clamp(28px, 3.5vw, 48px); letter-spacing: -.04em; margin: 10px 0 12px; }
 .explorer-page .split-heading { display: block; }
 .explorer-page .filter-rail { margin-top: 24px; grid-template-columns: 2fr 1.2fr 1fr .8fr 1fr auto; }
+.filter-rail .tare-filter {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    width: fit-content;
+    cursor: pointer;
+    color: var(--text-secondary);
+}
+.filter-rail .tare-filter input { margin: 0; width: 18px; height: 18px; min-height: 0; accent-color: var(--primary); }
 .catalog-toolbar, .catalog-actions, .catalog-pagination { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .active-filter-line { overflow-wrap: anywhere; }
 .id-lookup {

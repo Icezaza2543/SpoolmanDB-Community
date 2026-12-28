@@ -166,6 +166,7 @@ jobs:
           cp filaments.compiled.schema.json public/
           cp materials.schema.json public/
           cp contracts/retired_ids.json public/
+          cp contracts/upstream_status.json contracts/donkie_pending.json public/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:

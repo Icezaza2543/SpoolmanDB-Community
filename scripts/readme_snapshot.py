@@ -1,11 +1,15 @@
 import argparse
 import difflib
+import html
 import json
+import re
 import sys
 from collections import Counter
 from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
 from typing import Iterable
+from urllib.parse import quote
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -18,6 +22,7 @@ from scripts.compile_filaments import get_filaments_from_data
 SNAPSHOT_START = "<!-- readme-snapshot:start -->"
 SNAPSHOT_END = "<!-- readme-snapshot:end -->"
 PUBLISHED_RECORDS_PREFIX = "* **Published records**: "
+EXPLORER = "https://icezaza2543.github.io/SpoolmanDB-Community/"
 
 # Curated brand-location registry. Never infer it from country_of_origin, which
 # records manufacturing origin and can differ from the manufacturer's location.
@@ -53,6 +58,11 @@ class Snapshot:
     asean_filaments: int
     effective_refills: int
     spool_counts: dict[str, int]
+    tare_recorded: dict[str, int]
+    tare_missing: dict[str, int]
+    import_date: str | None
+    import_sha: str | None
+    pending_count: int | None
 
 
 def load_json(path: Path):
@@ -84,13 +94,19 @@ def collect_snapshot(
     ean_gtins = 0
     effective_refills = 0
     spool_counts: Counter[str] = Counter()
+    tare_recorded: Counter[str] = Counter()
+    tare_missing: Counter[str] = Counter()
 
     for path in filament_files:
         data = load_json(path)
         filaments = data["filaments"]
         source_by_filename[path.name] = filaments
         source_filaments += len(filaments)
-        compiled_variants += sum(1 for _ in get_filaments_from_data(data))
+        for variant in get_filaments_from_data(data):
+            compiled_variants += 1
+            if not variant["is_refill"]:
+                counts = tare_recorded if (variant["spool_weight"] or 0) > 0 else tare_missing
+                counts[variant["manufacturer"]] += 1
 
         for filament in filaments:
             colors = filament["colors"]
@@ -128,6 +144,16 @@ def collect_snapshot(
         names = ", ".join(unexpected_spool_types)
         raise SnapshotError(f"README has no spool rows for: {names}")
 
+    status_path = root / "contracts" / "upstream_status.json"
+    pending_path = root / "contracts" / "donkie_pending.json"
+    tracker = load_json(status_path)["upstreams"]["spoolmandb_upstream"] if status_path.exists() else {}
+    import_date = tracker.get("last_import_date")
+    import_sha = tracker.get("synced_through")
+    if import_date is not None:
+        import_date = date.fromisoformat(import_date).isoformat()
+        if not re.fullmatch("[0-9a-f]{40}", import_sha or ""):
+            raise SnapshotError("The last Donkie import must identify its source commit.")
+
     return Snapshot(
         manufacturer_files=len(filament_files),
         material_definitions=len(materials),
@@ -145,6 +171,11 @@ def collect_snapshot(
         ),
         effective_refills=effective_refills,
         spool_counts={name: spool_counts[name] for name in SPOOL_TYPES},
+        tare_recorded=dict(tare_recorded),
+        tare_missing=dict(tare_missing),
+        import_date=import_date,
+        import_sha=import_sha,
+        pending_count=len(load_json(pending_path)["items"]) if pending_path.exists() else None,
     )
 
 
@@ -152,8 +183,49 @@ def format_count(value: int) -> str:
     return f"{value:,}"
 
 
+def render_coverage(snapshot: Snapshot) -> list[str]:
+    status = []
+    if snapshot.import_date and snapshot.import_sha:
+        commit = snapshot.import_sha
+        status.append(
+            f"Last Donkie import on {snapshot.import_date} "
+            f"([`{commit[:8]}`](https://github.com/Donkie/SpoolmanDB/commit/{commit}))"
+        )
+    if snapshot.pending_count is not None:
+        status.append(f"[Pending reviews ({format_count(snapshot.pending_count)})]({EXPLORER}#home?view=reviews)")
+    lines = [" · ".join(status), ""] if status else []
+    recorded = sum(snapshot.tare_recorded.values())
+    missing = sum(snapshot.tare_missing.values())
+    lines.extend([
+        "### Empty spool weights",
+        "",
+        f"{format_count(recorded)} of {format_count(recorded + missing)} non-refill variants "
+        f"have a recorded weight above zero. [Browse all brands]({EXPLORER}#home?view=brands) or "
+        f"[view {format_count(missing)} missing weights]({EXPLORER}#explorer?tare=missing) "
+        f"across {format_count(len(snapshot.tare_missing))} brands.",
+        "",
+    ])
+    if missing:
+        lines.extend(["| Brands with the most missing weights | Recorded | Missing |", "| --- | ---: | ---: |"])
+        brands = sorted(snapshot.tare_missing, key=lambda name: (-snapshot.tare_missing[name], name.casefold()))
+        for brand in brands[:5]:
+            # Treat each label as plain text inside a Markdown table link.
+            label = html.escape(" ".join(brand.split()), quote=False)
+            label = re.sub(r"([\\`*_|~\[\]])", r"\\\1", label)
+            link = f"{EXPLORER}#explorer?manufacturer={quote(brand, safe='')}&tare=missing"
+            lines.append(
+                f"| [{label}]({link}) | {format_count(snapshot.tare_recorded.get(brand, 0))} "
+                f"| {format_count(snapshot.tare_missing[brand])} |"
+            )
+        lines.append("")
+    return lines
+
+
 def render_snapshot(snapshot: Snapshot) -> str:
     lines = [
+        *render_coverage(snapshot),
+        "### Catalog totals",
+        "",
         "| Source | Count |",
         "| --- | ---: |",
         f"| Manufacturer source files | {format_count(snapshot.manufacturer_files)} |",
