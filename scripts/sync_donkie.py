@@ -1,6 +1,7 @@
 """Three-way catalog import. Only the Community compiler interprets source data."""
 from collections import defaultdict
 from copy import deepcopy
+from datetime import datetime, timezone
 import json
 from pathlib import Path
 import re
@@ -11,6 +12,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scripts.compile_filaments import expand_filament_data
 from scripts.reconcile_upstream import candidate_key
+from scripts.donkie_products import product_collisions, product_matches
+
+PENDING = "contracts/donkie_pending.json"
 
 IDENTITY = ("manufacturer", "name", "material", "weight", "diameter", "spool_type", "is_refill")
 GROUP_FIELDS = {"density", "extruder_temp", "extruder_temp_range", "bed_temp",
@@ -25,6 +29,28 @@ def git(*args):
     return subprocess.check_output(["git", *args], cwd=ROOT, encoding="utf-8").strip()
 
 
+def expand_shared_colors(data):
+    """Flatten explicit manufacturer defaults before using the Community compiler."""
+    shared = data.pop("colors", {})
+    if not isinstance(shared, dict):
+        raise ValueError("Unsupported manufacturer color table")
+    for group in data["filaments"]:
+        for color in group["colors"]:
+            defaults = shared.get(color["name"], {})
+            if not isinstance(defaults, dict) or defaults.keys() - {"hex", "translucent"}:
+                raise ValueError("Unsupported shared color definition for " + color["name"])
+            if color.get("hex") is None and not color.get("hexes") and "hex" in defaults:
+                value = defaults["hex"]
+                if not isinstance(value, str) or not re.fullmatch(r"[a-fA-F0-9]{6}(?:[a-fA-F0-9]{2})?", value):
+                    raise ValueError("Invalid shared color hex")
+                color["hex"] = value
+            if color.get("translucent") is None and "translucent" in defaults:
+                if not isinstance(defaults["translucent"], bool):
+                    raise ValueError("Invalid shared color translucency")
+                color["translucent"] = defaults["translucent"]
+    return data
+
+
 def read_upstream(sha):
     # Read regular JSON blobs, never check out or execute the upstream tree.
     if not re.fullmatch(r"[0-9a-f]{40}", sha):
@@ -36,7 +62,7 @@ def read_upstream(sha):
             continue
         if not meta.startswith("100644 blob ") or not re.fullmatch(r"[A-Za-z0-9_-]+\.json", name):
             raise ValueError("Unexpected upstream file: " + name)
-        result[name] = json.loads(git("show", sha + ":filaments/" + name))
+        result[name] = expand_shared_colors(json.loads(git("show", sha + ":filaments/" + name)))
     if not result:
         raise ValueError("Empty upstream catalog")
     return result
@@ -82,11 +108,41 @@ def identifiers(row):
     return set((row["codes"] or []) + (row["eans"] or []) + (row["eans_refill"] or []))
 
 
-def reconcile(previous, upstream, files, retired, materials):
+def apply_product_tares(files, bindings, after, proposals, expected, held):
+    """Isolate a subset of colors only when it maps to one physical package."""
+    groups = defaultdict(list)
+    applied = {}
+    for src, dest in proposals.items():
+        _, group, _, _, _ = bindings[dest]
+        if len(group["weights"]) != 1 or len(group["diameters"]) != 1:
+            held[src] = "product code shared across package definitions"
+            continue
+        groups[id(group), after[src]["spool_weight"]].append((src, dest))
+    for (_, tare), pairs in groups.items():
+        filename, group, _, _, _ = bindings[pairs[0][1]]
+        colors = {id(bindings[dest][4]) for _, dest in pairs}
+        part = group
+        if len(colors) != len(group["colors"]):
+            keep = [color for color in group["colors"] if id(color) not in colors]
+            selected = [color for color in group["colors"] if id(color) in colors]
+            part = deepcopy(dict(group, colors=selected))
+            group["colors"] = keep
+            files[filename]["filaments"].append(part)
+        part["weights"][0]["spool_weight"] = tare
+        for src, dest in pairs:
+            expected[dest] = dict(expected[dest], spool_weight=tare)
+            applied[src] = dest
+    return applied
+
+
+def reconcile(previous, upstream, files, retired, materials, pending=()):
     """Mutate only local source dictionaries. Conflicts stay out of the patch."""
     before, _ = catalog(previous)
     after, incoming = catalog(upstream)
     current, local = catalog(files)
+    matches = product_matches(after, current, retired)
+    collisions = product_collisions(after, current)
+    proposals = {}
     removed = before.keys() - after.keys()
     held = {i: "removed or renamed upstream" for i in removed}
     names, packages, known_codes, brands = defaultdict(set), set(), set(), {}
@@ -106,6 +162,25 @@ def reconcile(previous, upstream, files, retired, materials):
         old, here = before.get(key), current.get(key)
         if old == row or here == row:
             continue
+        if key in pending:
+            held[key] = "previously held item changed upstream, review required"
+            continue
+        if key in matches:
+            # Only fill a blank tare. A code match cannot authorize an ID or profile edit.
+            dest = matches[key]
+            tare = row["spool_weight"]
+            existing = current[dest]["spool_weight"]
+            if dest in removed or dest in pending or (row["manufacturer"], row["material"], shade(row)) in packages:
+                held[key] = "possible replacement or unresolved local ID"
+            elif old and any(old[f] != row[f] for f in row if f != "spool_weight"):
+                held[key] = "additional upstream changes on a different ID"
+            elif existing == tare:
+                continue
+            elif existing is not None or type(tare) not in (int, float) or not 0 < tare < float("inf"):
+                held[key] = "product match has conflicting or missing tare"
+            else:
+                proposals[key] = dest
+            continue
         filename, group, weight, diameter, color = incoming[key]
         if here is None:
             brand = row["manufacturer"].casefold()
@@ -116,7 +191,7 @@ def reconcile(previous, upstream, files, retired, materials):
                 held[key] = "material absent from Community"
             elif dest.casefold() in paths and files[paths[dest.casefold()]]["manufacturer"] != row["manufacturer"]:
                 held[key] = "manufacturer or filename collision"
-            elif names[candidate_key(row)] or identifiers(row) & known_codes:
+            elif key in collisions or names[candidate_key(row)] or identifiers(row) & known_codes:
                 held[key] = "possible duplicate name, package or identifier"
             elif (row["manufacturer"], row["material"], shade(row)) in packages:
                 held[key] = "possible replacement of a removed variant"
@@ -142,7 +217,7 @@ def reconcile(previous, upstream, files, retired, materials):
             continue
         changes = {}
         for field, value in row.items():
-            if value == here[field] or (old and old[field] == value):
+            if value == here[field] or (old and old[field] == value) or (old is None and value is None):
                 continue
             if value is None or (here[field] is not None and (not old or here[field] != old[field])):
                 held[key] = "local conflict or removal: " + field
@@ -180,10 +255,14 @@ def reconcile(previous, upstream, files, retired, materials):
                 obj[attr] = after[key][field]
                 expected[key] = {**expected[key], field: after[key][field]}
                 edited.add(key)
+    applied = apply_product_tares(files, local, after, proposals, expected, held)
+    edited.update(applied.values())
     expected.update({key: after[key] for key in added})
     if catalog(files)[0] != expected:
         raise ValueError("Unexpected change after compilation")
-    return {"added": sorted(added), "updated": sorted(edited), "held": dict(sorted(held.items()))}
+    return {"added": sorted(added), "updated": sorted(edited), "held": dict(sorted(held.items())),
+            "matched_products": applied,
+            "held_brands": {k: (after.get(k) or before[k])["manufacturer"] for k in sorted(held)}}
 
 
 def load(path):
@@ -213,7 +292,17 @@ def update_links(audit):
         path.write_text("".join(lines), encoding="utf-8", newline="\n")
 
 
-def prepare(base, tip):
+def update_pending(pending, report):
+    """Carry unresolved decisions forward until a reviewer removes them."""
+    if pending.get("version") != 1 or not isinstance(pending.get("items"), dict):
+        raise ValueError("Unexpected Donkie pending ledger")
+    items = dict(pending["items"])
+    for key, reason in report["held"].items():
+        items[key] = dict(reason=reason, upstream=report["upstream"], manufacturer=report["held_brands"][key])
+    return {"version": 1, "items": dict(sorted(items.items()))}
+
+
+def prepare(base, tip, *, import_date=None):
     if git("rev-parse", "HEAD") != base or git("status", "--porcelain"):
         raise ValueError("Use a clean, isolated Community clone")
     status = load("contracts/upstream_status.json")
@@ -224,10 +313,13 @@ def prepare(base, tip):
     git("merge-base", "--is-ancestor", start, tip)
     files = {p.name: load(p) for p in sorted((ROOT / "filaments").glob("*.json"))}
     original = deepcopy(files)
+    pending = load(PENDING)
     report = reconcile(read_upstream(start), read_upstream(tip), files,
                        load("contracts/retired_ids.json")["retired"],
-                       {m["material"] for m in load("materials.json")})
+                       {m["material"] for m in load("materials.json")}, pending["items"])
     report.update(previous=start, upstream=tip, community=base)
+    pending = update_pending(pending, report)
+    report["pending_count"] = len(pending["items"])
     for name, data in files.items():
         if original.get(name) == data:
             continue
@@ -236,7 +328,9 @@ def prepare(base, tip):
         git("add", "--", path)
         git("commit", "-qm", "Sync Donkie catalog data for " + name, "--", path)
     if report["added"] or report["updated"]:
+        write(PENDING, pending)
         tracker.update(synced_through=tip, latest_known_commit=tip,
+                       last_import_date=import_date or datetime.now(timezone.utc).date().isoformat(),
                        latest_known_commit_date=git("show", "-s", "--format=%as", tip))
         write("contracts/upstream_status.json", status)
         audit = "docs/audits/donkie-" + tip + ".json"
@@ -249,7 +343,7 @@ def prepare(base, tip):
         ]:
             subprocess.run([sys.executable, "-X", "utf8", "scripts/" + script + ".py", *args],
                            cwd=ROOT, check=True)
-        paths = [audit, "public/index.html", "contracts/upstream_status.json", "contracts/compiled_id_baseline.json", "README.md"]
+        paths = [audit, PENDING, "public/index.html", "contracts/upstream_status.json", "contracts/compiled_id_baseline.json", "README.md"]
         git("add", "--", *paths)
         git("commit", "-qm", "Record reviewed Donkie revision, ID baseline and README totals", "--", *paths)
         git("diff", "--check", base, "HEAD")
