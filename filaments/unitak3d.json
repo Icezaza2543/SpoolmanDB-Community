@@ -51,17 +51,48 @@
           ]
         },
         {
-          "name": "Ivory White",
-          "hex": "fffff0",
-          "codes": [
-            "B0FJL533DX"
-          ]
-        },
-        {
           "name": "Ivory White + Charcoal",
           "hex": "d4d4c8",
           "codes": [
             "B0FJL9MWRK"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PLA Matte {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 217
+        },
+        {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        65
+      ],
+      "finish": "matte",
+      "country_of_origin": "CN",
+      "colors": [
+        {
+          "name": "Ivory White",
+          "hex": "fffff0",
+          "codes": [
+            "B0FJL533DX"
           ]
         }
       ]
