@@ -343,6 +343,23 @@ def test_legacy_id_spool_type_behavior():
     assert "legacy_id_spool_type" not in results[1]
 
 
+def test_corrected_refill_can_retain_its_historical_physical_spool_id():
+    data = {
+        "name": "{color_name}", "material": "PLA", "density": 1.24,
+        "weights": [
+            {"weight": 1000, "legacy_id_spool_type": "cardboard", "is_refill": True},
+            {"weight": 750, "legacy_id_spool_type": "plastic", "is_refill": True},
+            {"weight": 500, "is_refill": True},
+        ],
+        "diameters": [1.75], "colors": [{"name": "Blue", "hex": "0000ff"}],
+    }
+    rows = list(expand_filament_data("Test", data))
+    assert [row["id"].split("_")[-1] for row in rows] == ["c", "p", "r"]
+    for row in rows:
+        assert row["is_refill"] and row["spool_type"] is None and row["spool_weight"] is None
+        assert "legacy_id_spool_type" not in row
+
+
 def test_color_display_name_preserves_public_id_input():
     data = {
         "name": "PLA Pure {color_name}",
