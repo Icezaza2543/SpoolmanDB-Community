@@ -76,11 +76,11 @@ Last Donkie import on 2026-12-26 ([`cda62b99`](https://github.com/Donkie/Spoolma
 
 ### Empty spool weights
 
-32,383 of 51,451 non-refill variants have a recorded weight above zero. [Browse all brands](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=brands) or [view 19,068 missing weights](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?tare=missing) across 433 brands.
+32,383 of 51,368 non-refill variants have a recorded weight above zero. [Browse all brands](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=brands) or [view 18,985 missing weights](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?tare=missing) across 433 brands.
 
 | Brands with the most missing weights | Recorded | Missing |
 | --- | ---: | ---: |
-| [Formfutura](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Formfutura&tare=missing) | 1,710 | 790 |
+| [Formfutura](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Formfutura&tare=missing) | 1,710 | 779 |
 | [Print With Smile](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Print%20With%20Smile&tare=missing) | 247 | 444 |
 | [FiloAlfa](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=FiloAlfa&tare=missing) | 483 | 323 |
 | [Arianeplast](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Arianeplast&tare=missing) | 0 | 314 |
@@ -108,14 +108,14 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 9,800 |
-| `spool_type: cardboard` | 3,171 |
+| `spool_type: plastic` | 9,795 |
+| `spool_type: cardboard` | 3,168 |
 | `spool_type: metal` | 0 |
 | `spool_type: refill` (legacy) | 256 |
 | `spool_type: unknow` (legacy) | 26 |
 | `spool_type: null` | 0 |
-| `spool_type` omitted | 322 |
-| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 279 |
+| `spool_type` omitted | 330 |
+| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 287 |
 <!-- readme-snapshot:end -->
 
 Source counts include repeated entries when a group is split by package. These splits keep Community-only variants on their existing IDs. They add no new variants, product codes or EANs to the compiled records.

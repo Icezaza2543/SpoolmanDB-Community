@@ -268,7 +268,9 @@ def expand_filament_data(manufacturer: str, data: Filament) -> Iterator[dict]:
                         weight=weight,
                         diameter=diameter,
                         spool_type=id_spool_type,
-                        is_refill=is_refill,
+                        # An explicit legacy suffix preserves IDs after correcting
+                        # packaging. Only the ID uses it, never the physical fields.
+                        is_refill=is_refill and "legacy_id_spool_type" not in weight_obj,
                     ),
                     "manufacturer": manufacturer,
                     "name": output_name,
