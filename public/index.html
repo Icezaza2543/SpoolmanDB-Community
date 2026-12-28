@@ -100,7 +100,36 @@
                     <h2 id="tare-title">Empty spool weights</h2>
                     <p id="tare-coverage">Loading catalog coverage…</p>
                 </div>
-                <a href="https://github.com/Icezaza2543/SpoolmanDB-Community/blob/main/docs/audits/upstream-2026-12-26.md">Latest Donkie import ↗</a><!-- donkie-audit -->
+                <a class="button button-ghost" href="#explorer?tare=missing">View missing weights →</a>
+                <details class="coverage-breakdown">
+                    <summary>Spool weights by manufacturer</summary>
+                    <div class="coverage-search">
+                        <input id="tare-search" type="search" aria-label="Find a manufacturer" placeholder="Find a manufacturer…" autocomplete="off">
+                        <span id="tare-matches" role="status"></span>
+                    </div>
+                    <div class="coverage-scroll" tabindex="0" role="region" aria-label="Non-refill variants by manufacturer">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Manufacturer</th>
+                                    <th scope="col">Recorded</th>
+                                    <th scope="col">Missing</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tare-brands"></tbody>
+                        </table>
+                    </div>
+                </details>
+                <div class="donkie-summary">
+                    <a href="https://github.com/Icezaza2543/SpoolmanDB-Community/blob/main/docs/audits/upstream-2026-12-26.md">Latest Donkie import ↗</a><!-- donkie-audit -->
+                    <time id="donkie-date" hidden></time>
+                    <span id="donkie-status" role="status"></span>
+                    <details id="donkie-review" hidden>
+                        <summary id="donkie-review-count"></summary>
+                        <ol id="donkie-items" tabindex="0" aria-labelledby="donkie-review-count"></ol>
+                        <a href="https://github.com/Icezaza2543/SpoolmanDB-Community/blob/main/contracts/donkie_pending.json">Open review list on GitHub ↗</a>
+                    </details>
+                </div>
             </section>
 
             <section class="resource-section" aria-labelledby="resources-title">
@@ -259,6 +288,10 @@
                     <button class="icon-button" type="reset" aria-label="Reset filters">
                         <span class="material-symbols-outlined" aria-hidden="true">refresh</span>
                     </button>
+                    <label class="tare-filter">
+                        <input type="checkbox" id="tare-filter">
+                        Missing spool weight
+                    </label>
                 </form>
             </div>
 
@@ -289,7 +322,8 @@
                                 <th scope="col">Filament Name</th>
                                 <th scope="col">Material</th>
                                 <th scope="col">Diameter</th>
-                                <th scope="col">Weight</th>
+                                <th scope="col">Net weight</th>
+                                <th scope="col">Spool weight</th>
                                 <th scope="col">Packaging</th>
                                 <th scope="col">Temps</th>
                                 <th scope="col">TDS</th>
@@ -297,7 +331,7 @@
                         </thead>
                         <tbody id="results-body">
                             <tr>
-                                <td colspan="9">Loading...</td>
+                                <td colspan="10">Loading...</td>
                             </tr>
                         </tbody>
                     </table>

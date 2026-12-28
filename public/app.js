@@ -4,6 +4,7 @@
     const EXTERNAL_DB_URL = "https://icezaza2543.github.io/SpoolmanDB-Community/";
     const MAX_RENDERED_ROWS = 24;
     const searchCache = new WeakMap();
+    const numberFormat = new Intl.NumberFormat("en-US");
     const MAX_QUALITY_ROWS = 140;
     const GITHUB_REPO = "https://github.com/Icezaza2543/SpoolmanDB-Community";
     const SOURCE_FINDER_LIMIT = 8;
@@ -76,6 +77,7 @@
         manufacturer: document.querySelector("#manufacturer-filter"),
         diameter: document.querySelector("#diameter-filter"),
         spool: document.querySelector("#spool-filter"),
+        missingTare: document.querySelector("#tare-filter"),
         resultsSummary: document.querySelector("#results-summary"),
         activeFilters: document.querySelector("#active-filters"),
         resultsBody: document.querySelector("#results-body"),
@@ -156,10 +158,20 @@
             window.setTimeout(updateSchemaLines, 50);
         }
 
-        window.scrollTo(0, 0);
-        window.setTimeout(function () {
-            window.scrollTo(0, 0);
-        }, 50);
+        const route = window.location.hash;
+        const panel = route === "#home?view=brands" ? ".coverage-breakdown"
+            : route === "#home?view=reviews" ? "#donkie-review" : null;
+        if (panel) {
+            document.querySelector(panel).open = true;
+            if (panel === "#donkie-review") document.querySelector(".coverage-breakdown").open = false;
+        }
+        function positionPage() {
+            if (window.location.hash !== route) return;
+            if (panel) document.querySelector(".tare-summary").scrollIntoView();
+            else window.scrollTo(0, 0);
+        }
+        positionPage();
+        window.setTimeout(positionPage, 50);
     }
 
     async function init() {
@@ -202,6 +214,7 @@
             window.setTimeout(renderFilteredResults, 0);
         });
         bindCatalogControls();
+        loadDonkieSummary();
 
         // Initial route handling
         handleRouting();
@@ -233,6 +246,7 @@
             elements.resultsBody.replaceChildren(emptyRow("Data failed to load: " + error.message));
             document.querySelector("#catalog-cards").textContent = "The catalog could not load. Check your connection and reload this page.";
             elements.resultsSummary.textContent = "Catalog unavailable";
+            document.querySelector("#tare-coverage").textContent = "Catalog coverage unavailable.";
             renderQualityError("Data failed to load: " + error.message);
             renderContributorSourceFinder("Data not loaded. Serve this page through GitHub Pages or a local web server.");
             loadSchemas();
@@ -969,10 +983,11 @@
         const entry = !current && state.retired && Object.hasOwn(state.retired, text)
             ? state.retired[text] : null;
         const replacement = state.ids.has(entry?.replaced_by) ? entry.replaced_by : null;
-        return { text, replacement, exact: current ? text : replacement };
+        return { text, replacement, exact: current ? text : replacement, missingTare: elements.missingTare?.checked };
     }
 
     function matchesCatalog(item, query) {
+        if (query.missingTare && !needsSpoolWeight(item)) return false;
         if (query.exact) return item.id === query.exact;
         return !query.text || searchText(item).includes(query.text);
     }
@@ -1101,6 +1116,114 @@
         select.value = selected;
     }
 
+    function needsSpoolWeight(item) {
+        return spoolValue(item) !== "refill" && !(item.spool_weight > 0);
+    }
+
+    function spoolWeightLabel(item) {
+        if (spoolValue(item) === "refill") return "Not applicable";
+        return needsSpoolWeight(item) ? "Not recorded" : formatNumber(item.spool_weight) + " g";
+    }
+
+    function spoolCoverage(items) {
+        const byBrand = new Map();
+        let recorded = 0;
+        let missing = 0;
+        for (const item of items) {
+            const name = String(item.manufacturer || "Unknown");
+            if (!byBrand.has(name)) byBrand.set(name, { name, recorded: 0, missing: 0 });
+            if (spoolValue(item) === "refill") continue;
+            const brand = byBrand.get(name);
+            if (needsSpoolWeight(item)) {
+                brand.missing++;
+                missing++;
+            } else {
+                brand.recorded++;
+                recorded++;
+            }
+        }
+        const brands = Array.from(byBrand.values()).sort((a, b) =>
+            b.missing - a.missing || a.name.localeCompare(b.name));
+        return { brands, missing, recorded };
+    }
+
+    function renderSpoolCoverage() {
+        const { brands, missing, recorded } = spoolCoverage(state.filaments);
+        document.querySelector("#tare-coverage").textContent = formatNumber(recorded) + " of "
+            + formatNumber(recorded + missing) + " non-refill variants have a recorded tare. "
+            + formatNumber(missing) + " still need one.";
+        const search = document.querySelector("#tare-search");
+        const body = document.querySelector("#tare-brands");
+        function renderBrands() {
+            const query = search.value.trim().toLowerCase();
+            const matches = brands.filter(brand => brand.name.toLowerCase().includes(query));
+            document.querySelector("#tare-matches").textContent = matches.length
+                ? formatNumber(matches.length) + " of " + formatNumber(brands.length) + " manufacturers"
+                : "No matching manufacturers";
+            body.replaceChildren(...matches.map(brand => {
+                const row = document.createElement("tr");
+                const header = document.createElement("th");
+                header.scope = "row";
+                const link = document.createElement("a");
+                const params = new URLSearchParams({ manufacturer: brand.name });
+                if (brand.missing) params.set("tare", "missing");
+                link.href = "#explorer?" + params;
+                link.textContent = brand.name;
+                link.setAttribute("aria-label", brand.name + (brand.missing ? " — view missing weights" : " — browse all variants"));
+                header.appendChild(link);
+                row.append(header, textCell(formatNumber(brand.recorded)), textCell(formatNumber(brand.missing)));
+                return row;
+            }));
+            body.closest(".coverage-scroll").scrollTop = 0;
+        }
+        search.addEventListener("input", renderBrands);
+        renderBrands();
+    }
+
+    async function loadDonkieSummary() {
+        const path = SERVED_FROM_PUBLIC_DIR ? "../contracts/" : "";
+        const [tracker, pending] = await Promise.all([
+            fetchJson([path + "upstream_status.json"]).catch(() => null),
+            fetchJson([path + "donkie_pending.json"]).catch(() => null),
+        ]);
+        const date = tracker?.upstreams?.spoolmandb_upstream?.last_import_date;
+        if (typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)
+                && Number.isFinite(Date.parse(date)) && new Date(date).toISOString().startsWith(date)) {
+            const stamp = document.querySelector("#donkie-date");
+            stamp.dateTime = date;
+            stamp.textContent = new Date(date).toLocaleDateString("en-GB", {
+                day: "numeric", month: "short", year: "numeric", timeZone: "UTC",
+            });
+            stamp.hidden = false;
+        }
+        const status = document.querySelector("#donkie-status");
+        status.textContent = "";
+        const items = pending?.items;
+        if (pending?.version !== 1 || !items || typeof items !== "object" || Array.isArray(items)) {
+            status.textContent = "Review list unavailable";
+            return;
+        }
+        const entries = Object.entries(items);
+        if (!entries.length) {
+            status.textContent = "No items awaiting review";
+            return;
+        }
+        const rows = entries.map(([id, item]) => {
+            const row = document.createElement("li");
+            const brand = document.createElement("strong");
+            brand.textContent = typeof item?.manufacturer === "string" ? item.manufacturer : "Unknown manufacturer";
+            const code = document.createElement("code");
+            code.textContent = id;
+            const reason = typeof item?.reason === "string" ? item.reason : "Details unavailable";
+            row.append(brand, " · " + reason, code);
+            return row;
+        });
+        document.querySelector("#donkie-items").replaceChildren(...rows);
+        document.querySelector("#donkie-review-count").textContent = formatNumber(rows.length)
+            + (rows.length === 1 ? " item" : " items") + " awaiting review";
+        document.querySelector("#donkie-review").hidden = false;
+    }
+
     function renderStats() {
         const manufacturers = new Set(state.filaments.map((item) => item.manufacturer).filter(Boolean));
         const materials = new Set(state.filaments.map((item) => item.material).filter(Boolean));
@@ -1114,14 +1237,7 @@
         elements.statMulticolor.textContent = formatNumber(multicolor.length);
         elements.statProductIds.textContent = formatNumber(productIds.length);
         elements.statDocuments.textContent = formatNumber(documents.length);
-        const coverage = document.querySelector("#tare-coverage");
-        if (coverage) {
-            const regular = state.filaments.filter(item => spoolValue(item) !== "refill");
-            const recorded = regular.filter(item => item.spool_weight > 0).length;
-            coverage.textContent = formatNumber(recorded) + " of " + formatNumber(regular.length)
-                + " non-refill variants have a recorded tare. "
-                + formatNumber(regular.length - recorded) + " still need one.";
-        }
+        renderSpoolCoverage();
         const samples = state.filaments.filter(item => item.manufacturer === "Bambu Lab"
             && item.material === "TPU-75A" && item.diameter === 2.85 && isHex(item.color_hex));
         const sampleList = document.querySelector("#sample-colors");
@@ -1204,6 +1320,7 @@
         const values = item ? { q: item.id } : {
             q: elements.search.value, manufacturer: elements.manufacturer.value,
             material: elements.material.value, diameter: elements.diameter.value, spool: elements.spool.value,
+            tare: elements.missingTare.checked ? "missing" : "",
         };
         Object.entries(values).forEach(([key, value]) => { if (value) params.set(key, value); });
         return window.location.pathname + window.location.search + "#explorer" + (params.size ? "?" + params : "");
@@ -1212,6 +1329,7 @@
     function restoreCatalogFilters() {
         const params = new URLSearchParams(window.location.hash.split("?")[1] || "");
         elements.search.value = params.get("q") || "";
+        elements.missingTare.checked = params.get("tare") === "missing";
         for (const key of ["manufacturer", "material", "diameter", "spool"]) {
             const value = params.get(key) || "";
             const select = elements[key];
@@ -1274,13 +1392,13 @@
         specs.textContent = formatNumber(item.weight) + " g · " + formatNumber(item.diameter) + " mm · " + labelSpool(spoolValue(item));
         const quality = document.createElement("p");
         quality.className = "card-quality";
-        quality.textContent = (spoolValue(item) === "refill" ? "Refill" : item.spool_weight == null ? "Spool weight missing" : "Spool weight recorded") + " · " + (hasDocuments(item) ? "Document linked" : "No document linked");
+        quality.textContent = (spoolValue(item) === "refill" ? "Refill" : needsSpoolWeight(item) ? "Spool weight missing" : "Spool weight recorded") + " · " + (hasDocuments(item) ? "Document linked" : "No document linked");
         const details = document.createElement("details");
         const summary = document.createElement("summary");
         summary.textContent = "Product details";
         const list = document.createElement("dl");
         for (const [label, value] of [
-            ["Material", item.material], ["Spool tare", spoolValue(item) === "refill" ? "Not applicable" : item.spool_weight == null ? "Not recorded" : item.spool_weight + " g"],
+            ["Material", item.material], ["Spool tare", spoolWeightLabel(item)],
             ["Density", item.density == null ? "Not recorded" : item.density + " g/cm³"],
             ["Nozzle / bed", formatTemps(item)], ["Manufacturing origin", item.country_of_origin || "Not recorded"],
             ...(item.manufacturer === "NTH Grillon" ? [["Brand spelling", "Grilon3"]] : []),
@@ -1340,6 +1458,7 @@
         row.appendChild(textCell(item.material));
         row.appendChild(textCell(formatNumber(item.diameter) + " mm"));
         row.appendChild(textCell(formatNumber(item.weight) + " g"));
+        row.appendChild(textCell(spoolWeightLabel(item)));
         row.appendChild(textCell(labelSpool(spoolValue(item))));
         row.appendChild(textCell(formatTemps(item)));
         row.appendChild(item.tds_url ? cell(documentLink("Open TDS", item.tds_url)) : textCell("-"));
@@ -1390,7 +1509,7 @@
     function emptyRow(message) {
         const row = document.createElement("tr");
         const td = document.createElement("td");
-        td.colSpan = 9;
+        td.colSpan = 10;
         td.textContent = message;
         row.appendChild(td);
         return row;
@@ -1428,6 +1547,7 @@
         if (spool) {
             parts.push("packaging " + labelSpool(spool));
         }
+        if (elements.missingTare.checked) parts.push("missing spool weight");
         return parts.length > 0 ? parts.join(" / ") : "No filters applied.";
     }
 
@@ -1515,7 +1635,7 @@
         if (value === undefined || value === null || value === "") {
             return "-";
         }
-        return new Intl.NumberFormat("en-US").format(value);
+        return numberFormat.format(value);
     }
 
     function bindQualityDashboard() {
