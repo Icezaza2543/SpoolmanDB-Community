@@ -1,7 +1,9 @@
 """Daily Donkie sync. Preview by default, publish only with --publish."""
 import argparse
+from datetime import date, datetime, timezone
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -9,7 +11,7 @@ import tempfile
 import time
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from scripts.sync_donkie import ROOT, git, load, prepare
+from scripts.sync_donkie import PENDING, ROOT, git, load, prepare
 
 REPO = "Icezaza2543/SpoolmanDB-Community"
 UPSTREAM = "https://github.com/Donkie/SpoolmanDB.git"
@@ -76,9 +78,28 @@ def wait_for_build(sha):
     raise TimeoutError("No main build after merge")
 
 
+def sync_branch(base, tip):
+    return f"codex/donkie-{tip[:12]}-{base[:12]}"
+
+
+def prior_import_date(base, tip):
+    # Reproduce the original date when a previously opened PR resumes on another day.
+    ref = "refs/heads/" + sync_branch(base, tip)
+    if not git("ls-remote", ORIGIN, ref):
+        return None
+    git("fetch", "--no-tags", "origin", ref)
+    status = json.loads(git("show", "FETCH_HEAD:contracts/upstream_status.json"))
+    tracker = status["upstreams"]["spoolmandb_upstream"]
+    day = date.fromisoformat(tracker["last_import_date"])
+    if tracker["synced_through"] != tip or day > datetime.now(timezone.utc).date():
+        raise ValueError("Unexpected sync branch metadata")
+    # publish() still requires the entire regenerated Git tree to match.
+    return day.isoformat()
+
+
 def publish(report):
     base, tip = report["community"], report["upstream"]
-    branch = f"codex/donkie-{tip[:12]}-{base[:12]}"
+    branch = sync_branch(base, tip)
     user = gh("api", "user", "--jq", ".login")
 
     def fresh():
@@ -143,18 +164,24 @@ def run(publish_changes):
     base = git("rev-parse", "HEAD")
     tracker = load("contracts/upstream_status.json")["upstreams"]["spoolmandb_upstream"]
     tip = git("ls-remote", UPSTREAM, "refs/heads/main").split()[0]
+    if not re.fullmatch(r"[a-f0-9]{40}", tip):
+        raise ValueError("Invalid Donkie main revision")
     if tip == tracker["synced_through"]:
         print("Already synchronized:", tip)
-        return
+        return dict(community=base, previous=tip, upstream=tip, added=[], updated=[], held={},
+                    matched_products={}, held_brands={}, pending_count=len(load(PENDING)["items"]))
     git("fetch", "--no-tags", UPSTREAM, "refs/heads/main")
     if git("rev-parse", "FETCH_HEAD") != tip:
         raise RuntimeError("Donkie advanced during fetch")
-    report = prepare(base, tip)
-    print(json.dumps(report, ensure_ascii=False), flush=True)
+    day = prior_import_date(base, tip) if publish_changes else None
+    report = prepare(base, tip, import_date=day)
+    if publish_changes or os.environ.get("GITHUB_ACTIONS") != "true":
+        print(json.dumps(report, ensure_ascii=False), flush=True)
     if publish_changes and (report["added"] or report["updated"]):
         publish(report)
     if publish_changes and report["held"]:
         raise SystemExit("Review held changes in the report above.")
+    return report
 
 
 if __name__ == "__main__":

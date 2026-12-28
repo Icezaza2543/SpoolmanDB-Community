@@ -1,0 +1,54 @@
+name: Donkie preview
+
+on:
+  schedule:
+    - cron: '43 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: donkie-preview
+  cancel-in-progress: false
+
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+      - name: Compare the merged catalogs in this disposable checkout
+        env:
+          GIT_AUTHOR_NAME: Donkie preview
+          GIT_AUTHOR_EMAIL: preview@users.noreply.github.com
+          GIT_COMMITTER_NAME: Donkie preview
+          GIT_COMMITTER_EMAIL: preview@users.noreply.github.com
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from scripts.run_donkie_sync import run
+
+          report = run(False)
+          Path("donkie-preview.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
+              print("### Donkie main preview", file=summary)
+              print(f"Added {len(report['added'])} · Updated {len(report['updated'])} · "
+                    f"Held this run {len(report['held'])} · Pending {report['pending_count']}", file=summary)
+              print("Download the JSON artifact for the affected IDs. Publishing runs separately.", file=summary)
+          PY
+      - uses: actions/upload-artifact@v7
+        with:
+          name: donkie-preview
+          path: donkie-preview.json
+          retention-days: 30
+          if-no-files-found: error

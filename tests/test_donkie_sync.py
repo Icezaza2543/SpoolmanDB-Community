@@ -178,12 +178,111 @@ def test_publication_requires_fresh_green_pr_and_watches_deploy(monkeypatch):
 def test_no_publication_when_current_or_only_conflicts(monkeypatch):
     from scripts import run_donkie_sync as runner
 
-    monkeypatch.setattr(runner, "git", lambda *args: "tip")
-    tracker = {"synced_through": "tip"}
-    monkeypatch.setattr(runner, "load", lambda _: {"upstreams": {"spoolmandb_upstream": tracker}})
+    tip = "c" * 40
+    monkeypatch.setattr(runner, "git", lambda *args: tip)
+    tracker = {"synced_through": tip}
+    monkeypatch.setattr(runner, "load", lambda path: {"items": {"hold": {}}} if path == runner.PENDING
+                        else {"upstreams": {"spoolmandb_upstream": tracker}})
     monkeypatch.setattr(runner, "publish", lambda report: pytest.fail("Empty PR"))
-    runner.run(True)
+    assert runner.run(True)["pending_count"] == 1
     tracker["synced_through"] = "old"
-    monkeypatch.setattr(runner, "prepare", lambda *_: dict(added=[], updated=[], held={"id": "review"}))
+    monkeypatch.setattr(runner, "prior_import_date", lambda *_: None)
+    monkeypatch.setattr(runner, "prepare", lambda *a, **kw: dict(added=[], updated=[], held={"id": "review"}))
     with pytest.raises(SystemExit, match="Review held"):
         runner.run(True)
+
+
+def test_fill_unique_product_tares_without_overwriting_a_shared_package():
+    here = data("PLA Orange / 38-7986-9", "Other", "PLA Transparent / 38-7986-7", tare=None)
+    original = catalog(here)[0]
+    upstream = data("Orange 38-7986-9", "Transparent 38-7986-7", tare=107)
+    report = sync({}, upstream, here)
+    assert not report["added"] and not report["held"]
+    assert len(report["matched_products"]) == len(report["updated"]) == 2
+    rows = catalog(here)[0]
+    for key in report["updated"]:
+        original[key]["spool_weight"] = 107
+    assert rows == original
+    assert len(here["demo.json"]["filaments"]) == 2
+    assert not sync({}, upstream, here)["updated"]
+
+
+def test_same_code_different_material_or_local_measurement_is_held():
+    here = data("PLA Black / 38-9247-1", tare=154)
+    old = deepcopy(here)
+    upstream = data("Black 38-9247-1", tare=107)
+    assert sync({}, upstream, here)["held"]
+    upstream["demo.json"]["filaments"][0]["material"] = "PETG"
+    report = reconcile({}, upstream, here, {}, {"PLA", "PETG"})
+    assert report["held"] and not report["added"]
+    assert old == here
+
+
+def test_shared_color_defaults_preserve_per_color_overrides_and_zero_alpha():
+    from scripts.sync_donkie import expand_shared_colors
+
+    source = data("A", "B", "C")["demo.json"]
+    source["colors"] = {n: {"hex": "ABCDEF00", "translucent": True} for n in "ABC"}
+    a, b, c = source["filaments"][0]["colors"]
+    del a["hex"]
+    b["translucent"] = False
+    del c["hex"]
+    c.update(hexes=["990011", "0000FF"], multi_color_direction="coaxial")
+    result = expand_shared_colors(source)
+    assert "colors" not in result
+    assert a["hex"] == "ABCDEF00" and a["translucent"] is True
+    assert b["hex"] == "123456" and b["translucent"] is False
+    assert "hex" not in c and len(c["hexes"]) == 2
+
+
+@pytest.mark.parametrize("definition", [{"ral": "9001"}, {"hex": "zzzzzz"}, {"translucent": 1}])
+def test_unknown_color_reference_fails_before_publication(definition):
+    from scripts.sync_donkie import expand_shared_colors
+
+    source = data("A")["demo.json"]
+    del source["filaments"][0]["colors"][0]["hex"]
+    source["colors"] = {"A": definition}
+    with pytest.raises(ValueError):
+        expand_shared_colors(source)
+
+
+def test_unresolved_items_survive_mixed_and_later_clean_batches():
+    from scripts.sync_donkie import update_pending
+
+    old = data("A")
+    key = next(iter(catalog(old)[0]))
+    prior = {"old": dict(reason="preserve", manufacturer="Other", upstream="a" * 40)}
+    held = {"version": 1, "items": deepcopy(prior)}
+    here = data("A", tare=200)
+    report = sync(old, data("A", "B", tare=190), here)
+    assert report["added"] and report["held"]
+    ledger = update_pending(held, dict(report, upstream="b" * 40))
+    assert ledger["items"]["old"] == prior["old"]
+    assert ledger["items"][key]["manufacturer"] == "Demo"
+    assert update_pending(ledger, {"held": {}}) == ledger
+    # Later changes cannot silently take over an unresolved ID.
+    again = reconcile(old, data("A", tare=205), data("A"), {}, {"PLA"}, ledger["items"])
+    assert key in again["held"] and not again["updated"]
+
+
+def test_new_upstream_row_keeps_a_local_extension():
+    here = data("Wood")
+    here["demo.json"]["filaments"][0]["fill"] = "wood"
+    old = deepcopy(here)
+    result = sync({}, data("Wood"), here)
+    assert here == old and not result["held"] and not result["updated"]
+
+
+def test_retry_date_is_validated_against_the_exact_tip(monkeypatch):
+    import json
+    from scripts import run_donkie_sync as runner
+
+    tracker = dict(synced_through="tip", last_import_date="2020-12-30")
+    monkeypatch.setattr(runner, "git", lambda *a: json.dumps(
+        {"upstreams": {"spoolmandb_upstream": tracker}}))
+    assert runner.prior_import_date("base", "tip") == "2020-12-30"
+    with pytest.raises(ValueError):
+        runner.prior_import_date("base", "other")
+    tracker["last_import_date"] = "9999-01-01"
+    with pytest.raises(ValueError):
+        runner.prior_import_date("base", "tip")

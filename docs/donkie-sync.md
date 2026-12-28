@@ -13,12 +13,35 @@ with its previous import and the current Community catalog. The initial checkpoi
 * For existing IDs, changes to supported properties such as empty spool weight, color,
   density, temperatures and document URLs can fill a blank or update the previous upstream value.
   Every variant affected by a shared field must agree. Local additions and public IDs are preserved.
+* For different IDs, a unique SKU, valid GTIN or an item number such as `38-7986-9` can
+  fill an empty spool weight. Brand, normalized product label, material, swatch, finish,
+  weight, diameter and spool material must agree. Refills, reused codes, retired IDs,
+  conflicting data and ambiguous packages require review. Where only selected colors match
+  a single package, the importer separates those colors and compares every compiled field.
+  See the [Clas Ohlson example](audits/2026-12-28-clasohlson-tare.md).
+* Named manufacturer colors can supply missing HEX and translucency values. Explicit
+  color-level values win. An unsupported shared definition stops the batch for review.
+  No RAL conversions are inferred. This adapter reads only merged main data.
 * Deletions, ID migrations, conflicting values and unsupported changes stay out of the patch.
   The job reports these under `held`. With only held changes the checkpoint stays put and no PR opens.
   A mixed batch publishes only safe rows. The merged [audit](audits/) records all decisions.
-  Review held rows separately, since unchanged upstream rows are not retried after a checkpoint advances.
+  The [review queue](../contracts/donkie_pending.json) retains unresolved upstream IDs,
+  including the three holds from the December comparison. Subsequent changes to a held ID
+  require review. Resolve each entry in a reviewed PR by checking the source commit,
+  documenting the decision and removing its key from `items`. Refresh the README snapshot.
+  For an exclusively held batch, the unchanged checkpoint keeps it in the next comparison.
+  Its IDs are available in the preview artifact until a safe import records them in Git.
 * Each import updates the ID baseline, README counts and the latest report links in README and Explorer.
   After merge, the main build compiles the catalog and publishes the site to GitHub Pages.
+
+## Cloud preview
+
+[Donkie preview](https://github.com/Icezaza2543/SpoolmanDB-Community/actions/workflows/donkie-preview.yml)
+checks merged data daily at 00:43 UTC (07:43 in Bangkok) and can be started manually on main.
+It has read-only repository permissions and runs in a disposable checkout without persisted
+credentials. The summary shows the counts and the JSON artifact retains decisions for 30 days.
+The preview and publisher independently compare both repositories. The publisher never trusts an
+artifact as an instruction to merge. Only the local job opens PRs and publishes changes.
 
 ## Run or troubleshoot
 
