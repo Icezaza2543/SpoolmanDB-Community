@@ -8,7 +8,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 175
         }
       ],
       "diameters": [
@@ -68,24 +69,12 @@
           "hex": "61c680"
         },
         {
-          "name": "Ice Blue",
-          "hex": "808080"
-        },
-        {
           "name": "Lemon Yellow",
           "hex": "f7d959"
         },
         {
           "name": "Lilac Purple",
           "hex": "ae96d4"
-        },
-        {
-          "name": "Marina Blue",
-          "hex": "808080"
-        },
-        {
-          "name": "Marine Blue",
-          "hex": "346eb2"
         },
         {
           "name": "Nardo Gray",
@@ -108,20 +97,58 @@
           "hex": "950051"
         },
         {
-          "name": "Red",
-          "hex": "ff6652"
-        },
-        {
-          "name": "Red (Corrected)",
-          "hex": "be3231"
-        },
-        {
           "name": "Sakura Pink",
           "hex": "ffb7c5"
         },
         {
           "name": "White",
           "hex": "fffff1"
+        }
+      ],
+      "finish": "matte",
+      "country_of_origin": "CN"
+    },
+    {
+      "name": "PLA Matte {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        240
+      ],
+      "bed_temp_range": [
+        35,
+        35
+      ],
+      "colors": [
+        {
+          "name": "Ice Blue",
+          "hex": "808080"
+        },
+        {
+          "name": "Marina Blue",
+          "hex": "808080"
+        },
+        {
+          "name": "Marine Blue",
+          "hex": "346eb2"
+        },
+        {
+          "name": "Red",
+          "hex": "ff6652"
+        },
+        {
+          "name": "Red (Corrected)",
+          "hex": "be3231"
         }
       ],
       "finish": "matte",
