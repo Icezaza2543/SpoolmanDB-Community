@@ -209,7 +209,33 @@
           "eans": [
             "4064161481203"
           ]
-        },
+        }
+      ],
+      "bed_temp_range": [
+        70,
+        80
+      ]
+    },
+    {
+      "name": "PETG {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 126
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        230
+      ],
+      "country_of_origin": "CN",
+      "colors": [
         {
           "name": "Clear",
           "hex": "FFFFFF"

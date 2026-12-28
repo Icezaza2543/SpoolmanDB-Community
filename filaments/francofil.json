@@ -18988,7 +18988,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 246
         }
       ],
       "diameters": [
@@ -18999,6 +19000,35 @@
           "name": "Black",
           "hex": "000000"
         },
+        {
+          "name": "Virgin",
+          "hex": "F9F3E5"
+        }
+      ],
+      "extruder_temp_range": [
+        235,
+        260
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "FR"
+    },
+    {
+      "name": "ASA {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "Blanc",
           "hex": "F5F5F5"
@@ -19014,10 +19044,6 @@
         {
           "name": "Rouge",
           "hex": "E72F1D"
-        },
-        {
-          "name": "Virgin",
-          "hex": "F9F3E5"
         }
       ],
       "extruder_temp_range": [
@@ -19097,7 +19123,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 246
         }
       ],
       "diameters": [
@@ -19130,7 +19157,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 246
         }
       ],
       "diameters": [
@@ -19179,7 +19207,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 246
         }
       ],
       "diameters": [

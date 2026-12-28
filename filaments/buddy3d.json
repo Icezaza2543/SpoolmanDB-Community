@@ -463,7 +463,34 @@
           "name": "Natural",
           "hex": "EBEDDA",
           "translucent": true
-        },
+        }
+      ]
+    },
+    {
+      "name": "ASA {color_name}",
+      "material": "ASA",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 750.0,
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 258
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp": 260,
+      "extruder_temp_range": [
+        250,
+        270
+      ],
+      "bed_temp": 110,
+      "bed_temp_range": [
+        100,
+        120
+      ],
+      "colors": [
         {
           "name": "Light Blue",
           "hex": "0099E6"
@@ -551,7 +578,8 @@
       "weights": [
         {
           "weight": 750,
-          "legacy_id_spool_type": "plastic"
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 258
         }
       ],
       "diameters": [
@@ -629,7 +657,8 @@
       "weights": [
         {
           "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 258
         }
       ],
       "diameters": [
@@ -685,7 +714,8 @@
       "weights": [
         {
           "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 258
         }
       ],
       "diameters": [
@@ -1142,7 +1172,8 @@
       "weights": [
         {
           "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 258
         }
       ],
       "diameters": [
@@ -1173,7 +1204,8 @@
       "weights": [
         {
           "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 258
         }
       ],
       "diameters": [
@@ -1204,7 +1236,8 @@
       "weights": [
         {
           "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 258
         }
       ],
       "diameters": [
@@ -1235,7 +1268,8 @@
       "weights": [
         {
           "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 258
         }
       ],
       "diameters": [
@@ -1795,7 +1829,8 @@
       "weights": [
         {
           "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 258
         }
       ],
       "diameters": [

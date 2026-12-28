@@ -38,6 +38,8 @@ Data completeness describes which fields are present. It does **not** certify a 
 
 [Daily sync](docs/donkie-sync.md) compares merged Donkie data with Community. Each import goes through a pull request and CI. The [latest import report](docs/audits/upstream-2026-12-26.md) lists changes and items held for review. <!-- donkie-audit -->
 
+Review the [empty spool weights and evidence](docs/audits/spool-weights-2026-12-28.md) and [refill decisions](docs/audits/refill-2026-12-28.md) by public ID. Check the reel design and package size before using a reference weight.
+
 We prefer manufacturer product pages, technical documents and recorded measurements. Unknown density, colors, identifiers and spool tare must not be invented. A catalog entry is reference data; check the exact package and manufacturer's current guidance.
 
 Historical public IDs are protected by a baseline gate. Community extensions include document links, product identifiers and refill metadata. Some fields are supported by upstream SpoolmanDB but are not consumed by the Spoolman application. [Read the field compatibility matrix](docs/UPSTREAM_COMPATIBILITY.md).
@@ -76,15 +78,15 @@ Last Donkie import on 2026-12-26 ([`cda62b99`](https://github.com/Donkie/Spoolma
 
 ### Empty spool weights
 
-32,383 of 51,368 non-refill variants have a recorded weight above zero. [Browse all brands](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=brands) or [view 18,985 missing weights](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?tare=missing) across 433 brands.
+33,546 of 51,368 non-refill variants have a recorded weight above zero. [Browse all brands](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=brands) or [view 17,822 missing weights](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?tare=missing) across 427 brands.
 
 | Brands with the most missing weights | Recorded | Missing |
 | --- | ---: | ---: |
-| [Formfutura](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Formfutura&tare=missing) | 1,710 | 779 |
+| [Formfutura](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Formfutura&tare=missing) | 1,824 | 665 |
 | [Print With Smile](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Print%20With%20Smile&tare=missing) | 247 | 444 |
 | [FiloAlfa](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=FiloAlfa&tare=missing) | 483 | 323 |
 | [Arianeplast](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Arianeplast&tare=missing) | 0 | 314 |
-| [Amolen](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Amolen&tare=missing) | 0 | 305 |
+| [Amolen](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Amolen&tare=missing) | 27 | 278 |
 
 ### Catalog totals
 
@@ -92,10 +94,10 @@ Last Donkie import on 2026-12-26 ([`cda62b99`](https://github.com/Donkie/Spoolma
 | --- | ---: |
 | Manufacturer source files | 494 |
 | Material definitions | 157 |
-| Source filament objects | 12,440 |
+| Source filament objects | 12,457 |
 | Color entries | 36,004 |
 | Compiled filament variants | 52,420 |
-| Source filaments with country of origin | 9,739 |
+| Source filaments with country of origin | 9,752 |
 | Source filaments with TDS/product links | 5,720 |
 | Source filaments with SDS links | 1,851 |
 | Manufacturer product code/ID entries | 12,961 |
@@ -108,13 +110,13 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 9,795 |
+| `spool_type: plastic` | 9,809 |
 | `spool_type: cardboard` | 3,168 |
 | `spool_type: metal` | 0 |
 | `spool_type: refill` (legacy) | 256 |
 | `spool_type: unknow` (legacy) | 26 |
 | `spool_type: null` | 0 |
-| `spool_type` omitted | 330 |
+| `spool_type` omitted | 334 |
 | Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 287 |
 <!-- readme-snapshot:end -->
 

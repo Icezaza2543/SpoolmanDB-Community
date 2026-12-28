@@ -65,7 +65,33 @@
         {
           "name": "Rainbow",
           "hex": "ff0000"
-        },
+        }
+      ],
+      "country_of_origin": "US"
+    },
+    {
+      "name": "PLA Silk {color_name}",
+      "material": "PLA",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 172
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        200,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        50
+      ],
+      "colors": [
         {
           "name": "Silver",
           "hex": "d8d8d8"
@@ -108,28 +134,12 @@
           "hex": "af0303"
         },
         {
-          "name": "Gray",
-          "hex": "7e8081"
-        },
-        {
           "name": "Marble",
           "hex": "d6d6d6"
         },
         {
-          "name": "Orange",
-          "hex": "ff8800"
-        },
-        {
           "name": "Pink",
           "hex": "eaa1b0"
-        },
-        {
-          "name": "Purple",
-          "hex": "4a2775"
-        },
-        {
-          "name": "Red",
-          "hex": "ff0000"
         },
         {
           "name": "Red (2589653)",
@@ -142,6 +152,48 @@
         {
           "name": "White",
           "hex": "ffffff"
+        }
+      ],
+      "country_of_origin": "US"
+    },
+    {
+      "name": "PLA {color_name}",
+      "material": "PLA",
+      "density": 1.26,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 172
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        200,
+        220
+      ],
+      "bed_temp_range": [
+        35,
+        40
+      ],
+      "colors": [
+        {
+          "name": "Gray",
+          "hex": "7e8081"
+        },
+        {
+          "name": "Orange",
+          "hex": "ff8800"
+        },
+        {
+          "name": "Purple",
+          "hex": "4a2775"
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000"
         },
         {
           "name": "Wood",

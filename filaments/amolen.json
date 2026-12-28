@@ -222,20 +222,12 @@
           "hex": "F0C7E7"
         },
         {
-          "name": "Navy Blue",
-          "hex": "003B80"
-        },
-        {
           "name": "Olive Green",
           "hex": "748C45"
         },
         {
           "name": "Pale Peach",
           "hex": "E2D1C0"
-        },
-        {
-          "name": "Porcelain White",
-          "hex": "E3E0D3"
         },
         {
           "name": "Purple",
@@ -250,16 +242,8 @@
           "hex": "FFBADE"
         },
         {
-          "name": "Sand Beige",
-          "hex": "E0DABB"
-        },
-        {
           "name": "Sunny Orange",
           "hex": "FA7F1B"
-        },
-        {
-          "name": "Terracotta",
-          "hex": "B47D6C"
         },
         {
           "name": "Wasabi Green",
@@ -281,13 +265,56 @@
       "finish": "matte"
     },
     {
+      "name": "Basic Matte PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 190
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Navy Blue",
+          "hex": "003B80"
+        },
+        {
+          "name": "Porcelain White",
+          "hex": "E3E0D3"
+        },
+        {
+          "name": "Sand Beige",
+          "hex": "E0DABB"
+        },
+        {
+          "name": "Terracotta",
+          "hex": "B47D6C"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "finish": "matte"
+    },
+    {
       "name": "Basic Silk PLA {color_name}",
       "material": "PLA",
       "density": 1.27,
       "weights": [
         {
           "weight": 1000,
-          "legacy_id_spool_type": "plastic"
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 190
         }
       ],
       "diameters": [
@@ -327,10 +354,6 @@
           "hex": "F4AC23"
         },
         {
-          "name": "Gradient Aged Brass",
-          "hex": "606935"
-        },
-        {
           "name": "Ice Blue",
           "hex": "9FD9F0"
         },
@@ -361,6 +384,34 @@
         {
           "name": "Silver Grey",
           "hex": "999AA0"
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        65
+      ]
+    },
+    {
+      "name": "Basic Silk PLA {color_name}",
+      "material": "PLA",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "legacy_id_spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Gradient Aged Brass",
+          "hex": "606935"
         },
         {
           "name": "White",
@@ -814,10 +865,6 @@
           "hex": "F2DE00"
         },
         {
-          "name": "Basic- Carrot Orange",
-          "hex": "FF7A33"
-        },
-        {
           "name": "Basic- Charcoal Black",
           "hex": "545252"
         },
@@ -826,20 +873,12 @@
           "hex": "FFE15B"
         },
         {
-          "name": "Basic- Chestnut Brown",
-          "hex": "AD4E38"
-        },
-        {
           "name": "Basic- Cream Yellow",
           "hex": "F5F3D1"
         },
         {
           "name": "Basic- Eggnt Purple",
           "hex": "CD00D7"
-        },
-        {
-          "name": "Basic- Forest Green",
-          "hex": "02776F"
         },
         {
           "name": "Basic- Ice Blue",
@@ -866,24 +905,8 @@
           "hex": "0378D0"
         },
         {
-          "name": "Basic- Paper White",
-          "hex": "ECEFED"
-        },
-        {
-          "name": "Basic- Peach Fuzz",
-          "hex": "FEC8A4"
-        },
-        {
-          "name": "Basic- Real Gold",
-          "hex": "F1BB51"
-        },
-        {
           "name": "Basic- Sakura Pink",
           "hex": "FFBADE"
-        },
-        {
-          "name": "Basic- Sand Beige",
-          "hex": "D2D9B9"
         },
         {
           "name": "Chameleon Green",
@@ -912,6 +935,59 @@
         {
           "name": "Sea Blue",
           "hex": "4921C1"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ]
+    },
+    {
+      "name": "High Speed PLA {color_name}",
+      "material": "PLA",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 190
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Basic- Carrot Orange",
+          "hex": "FF7A33"
+        },
+        {
+          "name": "Basic- Chestnut Brown",
+          "hex": "AD4E38"
+        },
+        {
+          "name": "Basic- Forest Green",
+          "hex": "02776F"
+        },
+        {
+          "name": "Basic- Paper White",
+          "hex": "ECEFED"
+        },
+        {
+          "name": "Basic- Peach Fuzz",
+          "hex": "FEC8A4"
+        },
+        {
+          "name": "Basic- Real Gold",
+          "hex": "F1BB51"
+        },
+        {
+          "name": "Basic- Sand Beige",
+          "hex": "D2D9B9"
         }
       ],
       "extruder_temp_range": [

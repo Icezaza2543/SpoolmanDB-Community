@@ -742,31 +742,10 @@
           ]
         },
         {
-          "name": "Blue",
-          "hex": "013F96",
-          "codes": [
-            "AS2145"
-          ]
-        },
-        {
-          "name": "Red",
-          "hex": "B41C10",
-          "codes": [
-            "AS199"
-          ]
-        },
-        {
           "name": "Silver",
           "hex": "76757A",
           "codes": [
             "AS422"
-          ]
-        },
-        {
-          "name": "Pearl White",
-          "hex": "DDD9CE",
-          "codes": [
-            "AS9003"
           ]
         },
         {
@@ -844,6 +823,54 @@
           "hex": "D3BCD6",
           "codes": [
             "AS256"
+          ]
+        }
+      ],
+      "finish": "glossy",
+      "country_of_origin": "CN"
+    },
+    {
+      "name": "Silk {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 185
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        35,
+        55
+      ],
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "013F96",
+          "codes": [
+            "AS2145"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "B41C10",
+          "codes": [
+            "AS199"
+          ]
+        },
+        {
+          "name": "Pearl White",
+          "hex": "DDD9CE",
+          "codes": [
+            "AS9003"
           ]
         }
       ],

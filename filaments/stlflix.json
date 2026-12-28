@@ -185,10 +185,6 @@
           "hex": "1fa1c1"
         },
         {
-          "name": "Beige",
-          "hex": "f2d4c0"
-        },
-        {
           "name": "Black",
           "hex": "000000"
         },
@@ -213,24 +209,12 @@
           "hex": "34bb52"
         },
         {
-          "name": "Light Blue",
-          "hex": "00c7fc"
-        },
-        {
-          "name": "Light Pink",
-          "hex": "f7bbd5"
-        },
-        {
           "name": "Mármore Branco",
           "hex": "f4f4f4"
         },
         {
           "name": "Orange",
           "hex": "ff8647"
-        },
-        {
-          "name": "Purple",
-          "hex": "862b7f"
         },
         {
           "name": "Red",
@@ -247,6 +231,48 @@
         {
           "name": "Yellow",
           "hex": "fffc41"
+        }
+      ],
+      "country_of_origin": "BR"
+    },
+    {
+      "name": "PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 240
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        195,
+        230
+      ],
+      "bed_temp_range": [
+        40,
+        195
+      ],
+      "colors": [
+        {
+          "name": "Beige",
+          "hex": "f2d4c0"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "00c7fc"
+        },
+        {
+          "name": "Light Pink",
+          "hex": "f7bbd5"
+        },
+        {
+          "name": "Purple",
+          "hex": "862b7f"
         }
       ],
       "country_of_origin": "BR"

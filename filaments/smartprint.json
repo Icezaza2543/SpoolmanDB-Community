@@ -436,7 +436,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -467,7 +468,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -524,7 +526,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -548,7 +551,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -587,7 +591,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -642,7 +647,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -654,16 +660,8 @@
           "hex": "00F900"
         },
         {
-          "name": "Black",
-          "hex": "000000"
-        },
-        {
           "name": "Blue",
           "hex": "3A88FE"
-        },
-        {
-          "name": "Brown",
-          "hex": "AA7942"
         },
         {
           "name": "Chocolate",
@@ -676,10 +674,6 @@
         {
           "name": "Cyan",
           "hex": "00FDFF"
-        },
-        {
-          "name": "Gradient",
-          "hex": "00C7FC"
         },
         {
           "name": "Grass Green",
@@ -734,10 +728,6 @@
           "hex": "C72C48"
         },
         {
-          "name": "Red",
-          "hex": "FF2600"
-        },
-        {
           "name": "Silver",
           "hex": "C0C0C0"
         },
@@ -746,16 +736,51 @@
           "hex": "F2C9AC"
         },
         {
+          "name": "Yellow",
+          "hex": "F5EC00"
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 210,
+      "bed_temp": 60
+    },
+    {
+      "name": "PLA {color_name}",
+      "material": "PLA",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Brown",
+          "hex": "AA7942"
+        },
+        {
+          "name": "Gradient",
+          "hex": "00C7FC"
+        },
+        {
+          "name": "Red",
+          "hex": "FF2600"
+        },
+        {
           "name": "Transparent",
           "hex": "FFFFFF"
         },
         {
           "name": "White",
           "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow",
-          "hex": "F5EC00"
         }
       ],
       "country_of_origin": "PL",
@@ -848,7 +873,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -884,7 +910,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -911,7 +938,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -942,7 +970,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -973,7 +1002,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -1013,7 +1043,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -1060,7 +1091,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -1096,10 +1128,6 @@
           "hex": "800080"
         },
         {
-          "name": "Rainbow",
-          "hex": "BE38F3"
-        },
-        {
           "name": "Silver",
           "hex": "919191"
         },
@@ -1114,6 +1142,29 @@
         {
           "name": "Yellow",
           "hex": "FFEF00"
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 210,
+      "bed_temp": 60
+    },
+    {
+      "name": "PLA Silk {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Rainbow",
+          "hex": "BE38F3"
         }
       ],
       "country_of_origin": "PL",
@@ -1151,10 +1202,6 @@
           "hex": "000000"
         },
         {
-          "name": "Oceans Embrace",
-          "hex": "008CB4"
-        },
-        {
           "name": "Pink Gold",
           "hex": "FF40FF"
         },
@@ -1169,6 +1216,30 @@
         {
           "name": "Twilight Serenity",
           "hex": "000000"
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 210,
+      "bed_temp": 60
+    },
+    {
+      "name": "PLA Silk Dual {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 180
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Oceans Embrace",
+          "hex": "008CB4"
         }
       ],
       "country_of_origin": "PL",
@@ -1218,10 +1289,6 @@
           "hex": "FF2600"
         },
         {
-          "name": "Royal Blossom",
-          "hex": "38571A"
-        },
-        {
           "name": "Storms Whisper",
           "hex": "000000"
         },
@@ -1235,13 +1302,38 @@
       "bed_temp": 60
     },
     {
+      "name": "PLA Silk Tri {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 180
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Royal Blossom",
+          "hex": "38571A"
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 210,
+      "bed_temp": 60
+    },
+    {
       "name": "PLA Wood {color_name}",
       "material": "PLA",
       "density": 1.21,
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
