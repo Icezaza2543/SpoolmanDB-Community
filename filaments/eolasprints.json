@@ -10,16 +10,6 @@
           "weight": 900,
           "spool_weight": 500,
           "spool_type": "cardboard"
-        },
-        {
-          "weight": 2200,
-          "spool_weight": 800,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 4500,
-          "spool_weight": 1100,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -31,14 +21,10 @@
           "name": "Black",
           "hex": "000000",
           "codes": [
-            "ABS-PRM-1.75M-BLK-900G",
-            "ABS-PRM-1.75M-BLK-2.2KG",
-            "ABS-PRM-1.75M-BLK-4.5KG"
+            "ABS-PRM-1.75M-BLK-900G"
           ],
           "eans": [
-            "8436583684979",
-            "8436583684986",
-            "8436583685143"
+            "8436583684979"
           ]
         },
         {
@@ -55,14 +41,10 @@
           "name": "Grey",
           "hex": "808080",
           "codes": [
-            "ABS-PRM-1.75M-GRY-900G",
-            "ABS-PRM-1.75M-GRY-2.2KG",
-            "ABS-PRM-1.75M-GRY-4.5KG"
+            "ABS-PRM-1.75M-GRY-900G"
           ],
           "eans": [
-            "8436583685037",
-            "8436583685044",
-            "8436583685150"
+            "8436583685037"
           ]
         },
         {
@@ -79,13 +61,137 @@
           "name": "White",
           "hex": "ffffff",
           "codes": [
-            "ABS-PRM-1.75M-WHT-900G",
-            "ABS-PRM-1.75M-WHT-2.2KG",
+            "ABS-PRM-1.75M-WHT-900G"
+          ],
+          "eans": [
+            "8436583685006"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        250
+      ],
+      "bed_temp_range": [
+        80,
+        110
+      ]
+    },
+    {
+      "name": "ABS {color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 2200,
+          "spool_weight": 800,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "ES",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "ABS-PRM-1.75M-BLK-2.2KG"
+          ],
+          "eans": [
+            "8436583684986"
+          ]
+        },
+        {
+          "name": "Cyan",
+          "hex": "00bcd4"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "ABS-PRM-1.75M-GRY-2.2KG"
+          ],
+          "eans": [
+            "8436583685044"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
+            "ABS-PRM-1.75M-WHT-2.2KG"
+          ],
+          "eans": [
+            "8436583685020"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        250
+      ],
+      "bed_temp_range": [
+        80,
+        110
+      ]
+    },
+    {
+      "name": "ABS {color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 4500,
+          "spool_weight": 1100,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "ES",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "ABS-PRM-1.75M-BLK-4.5KG"
+          ],
+          "eans": [
+            "8436583685143"
+          ]
+        },
+        {
+          "name": "Cyan",
+          "hex": "00bcd4"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "ABS-PRM-1.75M-GRY-4.5KG"
+          ],
+          "eans": [
+            "8436583685150"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
             "ABS-PRM-1.75M-WHT-4.5KG"
           ],
           "eans": [
-            "8436583685006",
-            "8436583685020",
             "8436583685013"
           ]
         }
@@ -108,16 +214,6 @@
           "weight": 900,
           "spool_weight": 700,
           "spool_type": "cardboard"
-        },
-        {
-          "weight": 2200,
-          "spool_weight": 1000,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 4500,
-          "spool_weight": 1300,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -129,14 +225,10 @@
           "name": "Black",
           "hex": "000000",
           "codes": [
-            "ASA-PRM-1.75M-BLK-900G",
-            "ASA-PRM-1.75M-BLK-2.2KG",
-            "ASA-PRM-1.75M-BLK-4.5KG"
+            "ASA-PRM-1.75M-BLK-900G"
           ],
           "eans": [
-            "8436583685464",
-            "8436583685518",
-            "8436583685549"
+            "8436583685464"
           ]
         },
         {
@@ -153,14 +245,10 @@
           "name": "Grey",
           "hex": "808080",
           "codes": [
-            "ASA-PRM-1.75M-GRY-900G",
-            "ASA-PRM-1.75M-GRY-2.2KG",
-            "ASA-PRM-1.75M-GRY-4.5KG"
+            "ASA-PRM-1.75M-GRY-900G"
           ],
           "eans": [
-            "8436583685471",
-            "8436583685525",
-            "8436583685556"
+            "8436583685471"
           ]
         },
         {
@@ -177,13 +265,137 @@
           "name": "White",
           "hex": "ffffff",
           "codes": [
-            "ASA-PRM-1.75M-WHT-900G",
-            "ASA-PRM-1.75M-WHT-2.2KG",
+            "ASA-PRM-1.75M-WHT-900G"
+          ],
+          "eans": [
+            "8436583685457"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        240,
+        260
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ]
+    },
+    {
+      "name": "ASA {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 2200,
+          "spool_weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "ES",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "ASA-PRM-1.75M-BLK-2.2KG"
+          ],
+          "eans": [
+            "8436583685518"
+          ]
+        },
+        {
+          "name": "Cyan",
+          "hex": "00bcd4"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "ASA-PRM-1.75M-GRY-2.2KG"
+          ],
+          "eans": [
+            "8436583685525"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "ff8c00"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
+            "ASA-PRM-1.75M-WHT-2.2KG"
+          ],
+          "eans": [
+            "8436583685501"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        240,
+        260
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ]
+    },
+    {
+      "name": "ASA {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 4500,
+          "spool_weight": 1300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "ES",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "ASA-PRM-1.75M-BLK-4.5KG"
+          ],
+          "eans": [
+            "8436583685549"
+          ]
+        },
+        {
+          "name": "Cyan",
+          "hex": "00bcd4"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "ASA-PRM-1.75M-GRY-4.5KG"
+          ],
+          "eans": [
+            "8436583685556"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "ff8c00"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
             "ASA-PRM-1.75M-WHT-4.5KG"
           ],
           "eans": [
-            "8436583685457",
-            "8436583685501",
             "8436583685532"
           ]
         }
@@ -206,7 +418,46 @@
           "weight": 250,
           "spool_weight": 350,
           "spool_type": "cardboard"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "ES",
+      "colors": [
+        {
+          "name": "Transition",
+          "hexes": [
+            "ff0000",
+            "ff8800",
+            "ffff00",
+            "00ff00",
+            "0000ff",
+            "8b00ff"
+          ],
+          "multi_color_direction": "longitudinal",
+          "codes": [
+            "PTG-TRN-1.75M-250G"
+          ],
+          "eans": [
+            "8436583683521"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        245
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ]
+    },
+    {
+      "name": "PETG Transition {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 1000,
           "spool_weight": 600,
@@ -230,11 +481,9 @@
           ],
           "multi_color_direction": "longitudinal",
           "codes": [
-            "PTG-TRN-1.75M-250G",
             "PTG-TRN-1.75M-1KG"
           ],
           "eans": [
-            "8436583683521",
             "8436583683538"
           ]
         }
@@ -303,16 +552,6 @@
           "weight": 1000,
           "spool_weight": 600,
           "spool_type": "cardboard"
-        },
-        {
-          "weight": 2500,
-          "spool_weight": 700,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 5000,
-          "spool_weight": 1000,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -324,14 +563,10 @@
           "name": "Black",
           "hex": "000000",
           "codes": [
-            "PTG-PRM-1.75M-BLK-1KG",
-            "PTG-PRM-1.75M-BLK-2.5KG",
-            "PTG-PRM-1.75M-BLK-5KG"
+            "PTG-PRM-1.75M-BLK-1KG"
           ],
           "eans": [
-            "8436583683293",
-            "8436583684689",
-            "8436583684764"
+            "8436583683293"
           ]
         },
         {
@@ -358,14 +593,10 @@
           "name": "Grey",
           "hex": "808080",
           "codes": [
-            "PTG-PRM-1.75M-GRY-1KG",
-            "PTG-PRM-1.75M-GRY-2.5KG",
-            "PTG-PRM-1.75M-GRY-5KG"
+            "PTG-PRM-1.75M-GRY-1KG"
           ],
           "eans": [
-            "8436583683361",
-            "8436583684702",
-            "8436583684771"
+            "8436583683361"
           ]
         },
         {
@@ -373,14 +604,10 @@
           "hex": "e8dcc8",
           "translucent": true,
           "codes": [
-            "PTG-PRM-1.75M-NTR-1KG",
-            "PTG-PRM-1.75M-NTR-2.5KG",
-            "PTG-PRM-1.75M-NTR-5KG"
+            "PTG-PRM-1.75M-NTR-1KG"
           ],
           "eans": [
-            "8436583683385",
-            "8436583684719",
-            "8436583684788"
+            "8436583683385"
           ]
         },
         {
@@ -398,11 +625,193 @@
           "hex": "ffffff",
           "codes": [
             "PTG-PRM-1.75M-WHT-1KG",
+            "PTG-PRM-2.85M-WHT-2.5KG"
+          ],
+          "eans": [
+            "8436583683330",
+            "8436583684696"
+          ]
+        },
+        {
+          "name": "Certified UV Resistant Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Certified UV Resistant White",
+          "hex": "F5F5F5"
+        },
+        {
+          "name": "Transition",
+          "hex": "F5F5F5"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        245
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ]
+    },
+    {
+      "name": "PETG {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_weight": 700,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "ES",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "PTG-PRM-1.75M-BLK-2.5KG"
+          ],
+          "eans": [
+            "8436583684689"
+          ]
+        },
+        {
+          "name": "Cyan",
+          "hex": "00bcd4"
+        },
+        {
+          "name": "Green",
+          "hex": "228b22"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "PTG-PRM-1.75M-GRY-2.5KG"
+          ],
+          "eans": [
+            "8436583684702"
+          ]
+        },
+        {
+          "name": "Natural",
+          "hex": "e8dcc8",
+          "translucent": true,
+          "codes": [
+            "PTG-PRM-1.75M-NTR-2.5KG"
+          ],
+          "eans": [
+            "8436583684719"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
+            "PTG-PRM-2.85M-WHT-2.5KG"
+          ],
+          "eans": [
+            "8436583684696"
+          ]
+        },
+        {
+          "name": "Certified UV Resistant Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Certified UV Resistant White",
+          "hex": "F5F5F5"
+        },
+        {
+          "name": "Transition",
+          "hex": "F5F5F5"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        245
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ]
+    },
+    {
+      "name": "PETG {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "ES",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "PTG-PRM-1.75M-BLK-5KG"
+          ],
+          "eans": [
+            "8436583684764"
+          ]
+        },
+        {
+          "name": "Cyan",
+          "hex": "00bcd4"
+        },
+        {
+          "name": "Green",
+          "hex": "228b22"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "PTG-PRM-1.75M-GRY-5KG"
+          ],
+          "eans": [
+            "8436583684771"
+          ]
+        },
+        {
+          "name": "Natural",
+          "hex": "e8dcc8",
+          "translucent": true,
+          "codes": [
+            "PTG-PRM-1.75M-NTR-5KG"
+          ],
+          "eans": [
+            "8436583684788"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
             "PTG-PRM-2.85M-WHT-2.5KG",
             "PTG-PRM-1.75M-WHT-5KG"
           ],
           "eans": [
-            "8436583683330",
             "8436583684696",
             "8436583683347"
           ]
@@ -935,16 +1344,6 @@
           "weight": 1000,
           "spool_weight": 600,
           "spool_type": "cardboard"
-        },
-        {
-          "weight": 2500,
-          "spool_weight": 700,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 5000,
-          "spool_weight": 1000,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -976,14 +1375,10 @@
           "name": "Black",
           "hex": "000000",
           "codes": [
-            "PLA-PRM-1.75M-BLK-1KG",
-            "PLA-PRM-1.75M-BLK-2.5KG",
-            "PLA-PRM-1.75M-BLK-5KG"
+            "PLA-PRM-1.75M-BLK-1KG"
           ],
           "eans": [
-            "8436583683217",
-            "8436583683934",
-            "8436583683941"
+            "8436583683217"
           ]
         },
         {
@@ -1054,14 +1449,10 @@
           "name": "Grey",
           "hex": "808080",
           "codes": [
-            "PLA-PRM-1.75M-GRY-1KG",
-            "PLA-PRM-1.75M-GRY-2.5KG",
-            "PLA-PRM-1.75M-GRY-5KG"
+            "PLA-PRM-1.75M-GRY-1KG"
           ],
           "eans": [
-            "8436583684115",
-            "8436583684122",
-            "8436583684139"
+            "8436583684115"
           ]
         },
         {
@@ -1089,14 +1480,10 @@
           "hex": "e8dcc8",
           "translucent": true,
           "codes": [
-            "PLA-PRM-1.75M-NTR-1KG",
-            "PLA-PRM-1.75M-NTR-2.5KG",
-            "PLA-PRM-1.75M-NTR-5KG"
+            "PLA-PRM-1.75M-NTR-1KG"
           ],
           "eans": [
-            "8436583684313",
-            "8436583684320",
-            "8436583684337"
+            "8436583684313"
           ]
         },
         {
@@ -1173,14 +1560,10 @@
           "name": "White",
           "hex": "ffffff",
           "codes": [
-            "PLA-PRM-1.75M-WHT-1KG",
-            "PLA-PRM-1.75M-WHT-2.5KG",
-            "PLA-PRM-1.75M-WHT-5KG"
+            "PLA-PRM-1.75M-WHT-1KG"
           ],
           "eans": [
-            "8436583684054",
-            "8436583684061",
-            "8436583684078"
+            "8436583684054"
           ]
         },
         {
@@ -1192,6 +1575,300 @@
           "eans": [
             "8436583684153"
           ]
+        },
+        {
+          "name": "Transition",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        195,
+        220
+      ],
+      "bed_temp_range": [
+        0,
+        60
+      ]
+    },
+    {
+      "name": "PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_weight": 700,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "ES",
+      "colors": [
+        {
+          "name": "Baby Blue",
+          "hex": "89cff0"
+        },
+        {
+          "name": "Beige",
+          "hex": "f5f5dc"
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "PLA-PRM-1.75M-BLK-2.5KG"
+          ],
+          "eans": [
+            "8436583683934"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "0066cc"
+        },
+        {
+          "name": "Brown",
+          "hex": "8b4513"
+        },
+        {
+          "name": "Cyan",
+          "hex": "00bcd4"
+        },
+        {
+          "name": "Dark Brown",
+          "hex": "5c4033"
+        },
+        {
+          "name": "Dark Green",
+          "hex": "006400"
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "4a4a4a"
+        },
+        {
+          "name": "Green",
+          "hex": "228b22"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "PLA-PRM-1.75M-GRY-2.5KG"
+          ],
+          "eans": [
+            "8436583684122"
+          ]
+        },
+        {
+          "name": "Light Orange",
+          "hex": "ffb347"
+        },
+        {
+          "name": "Mint",
+          "hex": "98ff98"
+        },
+        {
+          "name": "Natural",
+          "hex": "e8dcc8",
+          "translucent": true,
+          "codes": [
+            "PLA-PRM-1.75M-NTR-2.5KG"
+          ],
+          "eans": [
+            "8436583684320"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "ff8c00"
+        },
+        {
+          "name": "Pink",
+          "hex": "ff69b4"
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000"
+        },
+        {
+          "name": "Skin",
+          "hex": "e8beac"
+        },
+        {
+          "name": "Straw",
+          "hex": "e4d96f"
+        },
+        {
+          "name": "Turquoise",
+          "hex": "40e0d0"
+        },
+        {
+          "name": "Violet",
+          "hex": "8a2be2"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
+            "PLA-PRM-1.75M-WHT-2.5KG"
+          ],
+          "eans": [
+            "8436583684061"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "ffdd00"
+        },
+        {
+          "name": "Transition",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        195,
+        220
+      ],
+      "bed_temp_range": [
+        0,
+        60
+      ]
+    },
+    {
+      "name": "PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "ES",
+      "colors": [
+        {
+          "name": "Baby Blue",
+          "hex": "89cff0"
+        },
+        {
+          "name": "Beige",
+          "hex": "f5f5dc"
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "PLA-PRM-1.75M-BLK-5KG"
+          ],
+          "eans": [
+            "8436583683941"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "0066cc"
+        },
+        {
+          "name": "Brown",
+          "hex": "8b4513"
+        },
+        {
+          "name": "Cyan",
+          "hex": "00bcd4"
+        },
+        {
+          "name": "Dark Brown",
+          "hex": "5c4033"
+        },
+        {
+          "name": "Dark Green",
+          "hex": "006400"
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "4a4a4a"
+        },
+        {
+          "name": "Green",
+          "hex": "228b22"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "PLA-PRM-1.75M-GRY-5KG"
+          ],
+          "eans": [
+            "8436583684139"
+          ]
+        },
+        {
+          "name": "Light Orange",
+          "hex": "ffb347"
+        },
+        {
+          "name": "Mint",
+          "hex": "98ff98"
+        },
+        {
+          "name": "Natural",
+          "hex": "e8dcc8",
+          "translucent": true,
+          "codes": [
+            "PLA-PRM-1.75M-NTR-5KG"
+          ],
+          "eans": [
+            "8436583684337"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "ff8c00"
+        },
+        {
+          "name": "Pink",
+          "hex": "ff69b4"
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000"
+        },
+        {
+          "name": "Skin",
+          "hex": "e8beac"
+        },
+        {
+          "name": "Straw",
+          "hex": "e4d96f"
+        },
+        {
+          "name": "Turquoise",
+          "hex": "40e0d0"
+        },
+        {
+          "name": "Violet",
+          "hex": "8a2be2"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
+            "PLA-PRM-1.75M-WHT-5KG"
+          ],
+          "eans": [
+            "8436583684078"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "ffdd00"
         },
         {
           "name": "Transition",
@@ -1545,7 +2222,46 @@
           "weight": 250,
           "spool_weight": 350,
           "spool_type": "cardboard"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "ES",
+      "colors": [
+        {
+          "name": "Transition",
+          "hexes": [
+            "ff0000",
+            "ff8800",
+            "ffff00",
+            "00ff00",
+            "0000ff",
+            "8b00ff"
+          ],
+          "multi_color_direction": "longitudinal",
+          "codes": [
+            "TPU-TRN-1.75M-250G"
+          ],
+          "eans": [
+            "8436583683491"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        195,
+        235
+      ],
+      "bed_temp_range": [
+        0,
+        50
+      ]
+    },
+    {
+      "name": "TPU Transition {color_name}",
+      "material": "TPU",
+      "density": 1.21,
+      "weights": [
         {
           "weight": 1000,
           "spool_weight": 600,
@@ -1569,11 +2285,9 @@
           ],
           "multi_color_direction": "longitudinal",
           "codes": [
-            "TPU-TRN-1.75M-250G",
             "TPU-TRN-1.75M-1KG"
           ],
           "eans": [
-            "8436583683491",
             "8436583683507"
           ]
         }
