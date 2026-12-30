@@ -50,7 +50,40 @@
           "weight": 500.0,
           "spool_weight": 190.0,
           "spool_type": "cardboard"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        280,
+        300
+      ],
+      "bed_temp_range": [
+        25,
+        50
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "PG03001"
+          ],
+          "eans": [
+            "6938936711551"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "Fiberon™ PA6-CF20 {color_name}",
+      "material": "PA",
+      "density": 1.17,
+      "weights": [
         {
           "weight": 2000.0,
           "spool_weight": 370.0,
@@ -73,11 +106,9 @@
           "name": "Black",
           "hex": "000000",
           "codes": [
-            "PG03001",
             "PG03003"
           ],
           "eans": [
-            "6938936711551",
             "6938936712800"
           ]
         }
@@ -95,7 +126,40 @@
           "weight": 500.0,
           "spool_weight": 190.0,
           "spool_type": "cardboard"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        280,
+        300
+      ],
+      "bed_temp_range": [
+        25,
+        50
+      ],
+      "colors": [
+        {
+          "name": "Grey",
+          "hex": "9b9b9b",
+          "codes": [
+            "PG02001"
+          ],
+          "eans": [
+            "6938936711575"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "fill": "glass fiber"
+    },
+    {
+      "name": "Fiberon™ PA6-GF25 {color_name}",
+      "material": "PA",
+      "density": 1.2,
+      "weights": [
         {
           "weight": 2000.0,
           "spool_weight": 370.0,
@@ -118,11 +182,9 @@
           "name": "Grey",
           "hex": "9b9b9b",
           "codes": [
-            "PG02001",
             "PG02003"
           ],
           "eans": [
-            "6938936711575",
             "6938936712824"
           ]
         }
@@ -139,11 +201,6 @@
         {
           "weight": 500.0,
           "spool_weight": 190.0,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 2000.0,
-          "spool_weight": 370.0,
           "spool_type": "cardboard"
         }
       ],
@@ -168,6 +225,38 @@
           "eans": [
             "6938936707837"
           ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "Fiberon™ PA612-CF15 {color_name}",
+      "material": "PA",
+      "density": 1.03,
+      "weights": [
+        {
+          "weight": 2000.0,
+          "spool_weight": 370.0,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        250,
+        300
+      ],
+      "bed_temp_range": [
+        40,
+        50
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
         }
       ],
       "country_of_origin": "CN",
@@ -257,7 +346,39 @@
           "weight": 500.0,
           "spool_weight": 190.0,
           "spool_type": "cardboard"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        250,
+        290
+      ],
+      "bed_temp_range": [
+        70,
+        80
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "PB03001"
+          ],
+          "eans": [
+            "6938936702023"
+          ]
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+    },
+    {
+      "name": "Fiberon™ PETG-ESD {color_name}",
+      "material": "PETG",
+      "density": 1.24,
+      "weights": [
         {
           "weight": 2000.0,
           "spool_weight": 370.0,
@@ -280,11 +401,9 @@
           "name": "Black",
           "hex": "000000",
           "codes": [
-            "PB03001",
             "PB03004"
           ],
           "eans": [
-            "6938936702023",
             "6938936713722"
           ]
         }
@@ -2358,12 +2477,10 @@
           "name": "Dark Grey",
           "hex": "6C6D71",
           "codes": [
-            "PF01037",
-            "PF01046"
+            "PF01037"
           ],
           "eans": [
-            "6938936708711",
-            "6938936713715"
+            "6938936708711"
           ]
         },
         {
@@ -2408,7 +2525,13 @@
         },
         {
           "name": "Dark Green Grey",
-          "hex": "4C5F46"
+          "hex": "4C5F46",
+          "codes": [
+            "PF01046"
+          ],
+          "eans": [
+            "6938936713715"
+          ]
         },
         {
           "name": "Olive Brown",
@@ -2575,13 +2698,7 @@
         },
         {
           "name": "Dark Grey",
-          "hex": "6C6D71",
-          "codes": [
-            "PF01046"
-          ],
-          "eans": [
-            "6938936713715"
-          ]
+          "hex": "6C6D71"
         },
         {
           "name": "Pop Blue",
@@ -2726,13 +2843,7 @@
         },
         {
           "name": "Dark Grey",
-          "hex": "6C6D71",
-          "codes": [
-            "PF01046"
-          ],
-          "eans": [
-            "6938936713715"
-          ]
+          "hex": "6C6D71"
         },
         {
           "name": "Pop Blue",
@@ -2913,13 +3024,7 @@
         },
         {
           "name": "Dark Grey",
-          "hex": "6C6D71",
-          "codes": [
-            "PF01046"
-          ],
-          "eans": [
-            "6938936713715"
-          ]
+          "hex": "6C6D71"
         },
         {
           "name": "Pop Blue",
@@ -3064,13 +3169,7 @@
         },
         {
           "name": "Dark Grey",
-          "hex": "6C6D71",
-          "codes": [
-            "PF01046"
-          ],
-          "eans": [
-            "6938936713715"
-          ]
+          "hex": "6C6D71"
         },
         {
           "name": "Pop Blue",
@@ -3197,13 +3296,7 @@
         },
         {
           "name": "Dark Grey",
-          "hex": "6C6D71",
-          "codes": [
-            "PF01046"
-          ],
-          "eans": [
-            "6938936713715"
-          ]
+          "hex": "6C6D71"
         },
         {
           "name": "Pop Blue",
@@ -5820,12 +5913,10 @@
           "name": "Black",
           "hex": "08090D",
           "codes": [
-            "PA02001",
-            "PA02016"
+            "PA02001"
           ],
           "eans": [
-            "6938936709664",
-            "6938936711025"
+            "6938936709664"
           ]
         },
         {
@@ -5842,24 +5933,20 @@
           "name": "Grey",
           "hex": "8C9099",
           "codes": [
-            "PA02003",
-            "PA02018"
+            "PA02003"
           ],
           "eans": [
-            "6938936709688",
-            "6938936711049"
+            "6938936709688"
           ]
         },
         {
           "name": "Purple",
           "hex": "6C47B2",
           "codes": [
-            "PA02009",
-            "PA02024"
+            "PA02009"
           ],
           "eans": [
-            "6938936709749",
-            "6938936711100"
+            "6938936709749"
           ]
         },
         {
@@ -5896,12 +5983,10 @@
           "name": "Red",
           "hex": "E72F1D",
           "codes": [
-            "PA02004",
-            "PA02019"
+            "PA02004"
           ],
           "eans": [
-            "6938936709695",
-            "6938936711056"
+            "6938936709695"
           ]
         },
         {
@@ -5918,24 +6003,20 @@
           "name": "White",
           "hex": "E2DEDB",
           "codes": [
-            "PA02002",
-            "PA02017"
+            "PA02002"
           ],
           "eans": [
-            "6938936709671",
-            "6938936711032"
+            "6938936709671"
           ]
         },
         {
           "name": "Orange",
           "hex": "F67405",
           "codes": [
-            "PA02008",
-            "PA02023"
+            "PA02008"
           ],
           "eans": [
-            "6938936709732",
-            "6938936711094"
+            "6938936709732"
           ]
         },
         {
@@ -5962,12 +6043,10 @@
           "name": "Yellow",
           "hex": "F3B400",
           "codes": [
-            "PA02007",
-            "PA02022"
+            "PA02007"
           ],
           "eans": [
-            "6938936709725",
-            "6938936711087"
+            "6938936709725"
           ]
         },
         {
@@ -5984,12 +6063,10 @@
           "name": "Natural",
           "hex": "E8E6D0",
           "codes": [
-            "PA02011",
-            "PA02026"
+            "PA02011"
           ],
           "eans": [
-            "6938936709794",
-            "6938936711445"
+            "6938936709794"
           ]
         },
         {
@@ -6026,24 +6103,20 @@
           "name": "Green",
           "hex": "06924D",
           "codes": [
-            "PA02006",
-            "PA02021"
+            "PA02006"
           ],
           "eans": [
-            "6938936709718",
-            "6938936711070"
+            "6938936709718"
           ]
         },
         {
           "name": "Polymaker Teal",
           "hex": "4CC0C7",
           "codes": [
-            "PA02010",
-            "PA02025"
+            "PA02010"
           ],
           "eans": [
-            "6938936709756",
-            "6938936711117"
+            "6938936709756"
           ]
         },
         {
@@ -6080,12 +6153,10 @@
           "name": "Blue",
           "hex": "003776",
           "codes": [
-            "PA02005",
-            "PA02020"
+            "PA02005"
           ],
           "eans": [
-            "6938936709701",
-            "6938936711063"
+            "6938936709701"
           ]
         },
         {
@@ -6209,295 +6280,141 @@
           "name": "Black",
           "hex": "08090D",
           "codes": [
-            "PA02001",
-            "PA02016",
             "PA02037"
           ],
           "eans": [
-            "6938936709664",
-            "6938936711025",
             "6938936712473"
           ]
         },
         {
           "name": "Steel Grey",
-          "hex": "616469",
-          "codes": [
-            "PA02065"
-          ],
-          "eans": [
-            "6938936707103"
-          ]
+          "hex": "616469"
         },
         {
           "name": "Grey",
           "hex": "8C9099",
           "codes": [
-            "PA02003",
-            "PA02018",
             "PA02035"
           ],
           "eans": [
-            "6938936709688",
-            "6938936711049",
             "6938936712459"
           ]
         },
         {
           "name": "Purple",
-          "hex": "6C47B2",
-          "codes": [
-            "PA02009",
-            "PA02024"
-          ],
-          "eans": [
-            "6938936709749",
-            "6938936711100"
-          ]
+          "hex": "6C47B2"
         },
         {
           "name": "Magenta",
-          "hex": "F2306E",
-          "codes": [
-            "PA02054"
-          ],
-          "eans": [
-            "6938936706953"
-          ]
+          "hex": "F2306E"
         },
         {
           "name": "Pink",
-          "hex": "F2306E",
-          "codes": [
-            "PA02053"
-          ],
-          "eans": [
-            "6938936706946"
-          ]
+          "hex": "F2306E"
         },
         {
           "name": "Wine Red",
-          "hex": "E0191E",
-          "codes": [
-            "PA02057"
-          ],
-          "eans": [
-            "6938936706984"
-          ]
+          "hex": "E0191E"
         },
         {
           "name": "Red",
           "hex": "E72F1D",
           "codes": [
-            "PA02004",
-            "PA02019",
             "PA02066"
           ],
           "eans": [
-            "6938936709695",
-            "6938936711056",
             "6938936707295"
           ]
         },
         {
           "name": "Brown",
-          "hex": "55331A",
-          "codes": [
-            "PA02052"
-          ],
-          "eans": [
-            "6938936706939"
-          ]
+          "hex": "55331A"
         },
         {
           "name": "White",
           "hex": "E2DEDB",
           "codes": [
-            "PA02002",
-            "PA02017",
             "PA02036"
           ],
           "eans": [
-            "6938936709671",
-            "6938936711032",
             "6938936712466"
           ]
         },
         {
           "name": "Orange",
-          "hex": "F67405",
-          "codes": [
-            "PA02008",
-            "PA02023"
-          ],
-          "eans": [
-            "6938936709732",
-            "6938936711094"
-          ]
+          "hex": "F67405"
         },
         {
           "name": "Cream",
-          "hex": "E5C8A2",
-          "codes": [
-            "PA02056"
-          ],
-          "eans": [
-            "6938936706977"
-          ]
+          "hex": "E5C8A2"
         },
         {
           "name": "Beige",
-          "hex": "C6AD74",
-          "codes": [
-            "PA02055"
-          ],
-          "eans": [
-            "6938936706960"
-          ]
+          "hex": "C6AD74"
         },
         {
           "name": "Yellow",
-          "hex": "F3B400",
-          "codes": [
-            "PA02007",
-            "PA02022"
-          ],
-          "eans": [
-            "6938936709725",
-            "6938936711087"
-          ]
+          "hex": "F3B400"
         },
         {
           "name": "Lemon Yellow",
-          "hex": "F1D335",
-          "codes": [
-            "PA02061"
-          ],
-          "eans": [
-            "6938936707066"
-          ]
+          "hex": "F1D335"
         },
         {
           "name": "Natural",
           "hex": "E8E6D0",
           "codes": [
-            "PA02011",
-            "PA02026",
             "PA02049"
           ],
           "eans": [
-            "6938936709794",
-            "6938936711445",
             "6938936702207"
           ]
         },
         {
           "name": "Olive Green",
-          "hex": "857C00",
-          "codes": [
-            "PA02058"
-          ],
-          "eans": [
-            "6938936706991"
-          ]
+          "hex": "857C00"
         },
         {
           "name": "Lime Green",
-          "hex": "DEDE00",
-          "codes": [
-            "PA02060"
-          ],
-          "eans": [
-            "6938936707028"
-          ]
+          "hex": "DEDE00"
         },
         {
           "name": "Jungle Green",
-          "hex": "446B20",
-          "codes": [
-            "PA02059"
-          ],
-          "eans": [
-            "6938936707011"
-          ]
+          "hex": "446B20"
         },
         {
           "name": "Green",
-          "hex": "06924D",
-          "codes": [
-            "PA02006",
-            "PA02021"
-          ],
-          "eans": [
-            "6938936709718",
-            "6938936711070"
-          ]
+          "hex": "06924D"
         },
         {
           "name": "Polymaker Teal",
-          "hex": "4CC0C7",
-          "codes": [
-            "PA02010",
-            "PA02025"
-          ],
-          "eans": [
-            "6938936709756",
-            "6938936711117"
-          ]
+          "hex": "4CC0C7"
         },
         {
           "name": "Aqua Blue",
-          "hex": "39B9DB",
-          "codes": [
-            "PA02063"
-          ],
-          "eans": [
-            "6938936707080"
-          ]
+          "hex": "39B9DB"
         },
         {
           "name": "Stone Blue",
-          "hex": "40719A",
-          "codes": [
-            "PA02062"
-          ],
-          "eans": [
-            "6938936707073"
-          ]
+          "hex": "40719A"
         },
         {
           "name": "Azure Blue",
-          "hex": "0066D9",
-          "codes": [
-            "PA02064"
-          ],
-          "eans": [
-            "6938936707097"
-          ]
+          "hex": "0066D9"
         },
         {
           "name": "Blue",
           "hex": "003776",
           "codes": [
-            "PA02005",
-            "PA02020",
             "PA02067"
           ],
           "eans": [
-            "6938936709701",
-            "6938936711063",
             "6938936707301"
           ]
         },
         {
           "name": "Dark Blue",
-          "hex": "041B3D",
-          "codes": [
-            "PA02075"
-          ],
-          "eans": [
-            "6938936707615"
-          ]
+          "hex": "041B3D"
         },
         {
           "name": "Army Green",
@@ -6509,13 +6426,7 @@
         },
         {
           "name": "Cold White",
-          "hex": "EAECF5",
-          "codes": [
-            "PA02096"
-          ],
-          "eans": [
-            "6938936714132"
-          ]
+          "hex": "EAECF5"
         },
         {
           "name": "Cos Version A",
@@ -6527,23 +6438,11 @@
         },
         {
           "name": "Dark Grey",
-          "hex": "6A6C6E",
-          "codes": [
-            "PA02098"
-          ],
-          "eans": [
-            "6938936714026"
-          ]
+          "hex": "6A6C6E"
         },
         {
           "name": "Dark Grey Green",
-          "hex": "4C5E46",
-          "codes": [
-            "PA02095"
-          ],
-          "eans": [
-            "6938936713692"
-          ]
+          "hex": "4C5E46"
         },
         {
           "name": "Dark Purple",
@@ -6571,13 +6470,7 @@
         },
         {
           "name": "Olive Brown",
-          "hex": "A99465",
-          "codes": [
-            "PA02094"
-          ],
-          "eans": [
-            "6938936713685"
-          ]
+          "hex": "A99465"
         }
       ],
       "country_of_origin": "CN",
@@ -6610,289 +6503,123 @@
           "name": "Black",
           "hex": "08090D",
           "codes": [
-            "PA02001",
-            "PA02016",
             "PM70896"
           ],
           "eans": [
-            "6938936709664",
-            "6938936711025",
             "6938936708964"
           ]
         },
         {
           "name": "Steel Grey",
-          "hex": "616469",
-          "codes": [
-            "PA02065"
-          ],
-          "eans": [
-            "6938936707103"
-          ]
+          "hex": "616469"
         },
         {
           "name": "Grey",
           "hex": "8C9099",
           "codes": [
-            "PA02003",
-            "PA02018",
             "PA02080"
           ],
           "eans": [
-            "6938936709688",
-            "6938936711049",
             "6938936709183"
           ]
         },
         {
           "name": "Purple",
-          "hex": "6C47B2",
-          "codes": [
-            "PA02009",
-            "PA02024"
-          ],
-          "eans": [
-            "6938936709749",
-            "6938936711100"
-          ]
+          "hex": "6C47B2"
         },
         {
           "name": "Magenta",
-          "hex": "F2306E",
-          "codes": [
-            "PA02054"
-          ],
-          "eans": [
-            "6938936706953"
-          ]
+          "hex": "F2306E"
         },
         {
           "name": "Pink",
-          "hex": "F2306E",
-          "codes": [
-            "PA02053"
-          ],
-          "eans": [
-            "6938936706946"
-          ]
+          "hex": "F2306E"
         },
         {
           "name": "Wine Red",
-          "hex": "E0191E",
-          "codes": [
-            "PA02057"
-          ],
-          "eans": [
-            "6938936706984"
-          ]
+          "hex": "E0191E"
         },
         {
           "name": "Red",
-          "hex": "E72F1D",
-          "codes": [
-            "PA02004",
-            "PA02019"
-          ],
-          "eans": [
-            "6938936709695",
-            "6938936711056"
-          ]
+          "hex": "E72F1D"
         },
         {
           "name": "Brown",
-          "hex": "55331A",
-          "codes": [
-            "PA02052"
-          ],
-          "eans": [
-            "6938936706939"
-          ]
+          "hex": "55331A"
         },
         {
           "name": "White",
           "hex": "E2DEDB",
           "codes": [
-            "PA02002",
-            "PA02017",
             "PM70985"
           ],
           "eans": [
-            "6938936709671",
-            "6938936711032",
             "6938936712923"
           ]
         },
         {
           "name": "Orange",
-          "hex": "F67405",
-          "codes": [
-            "PA02008",
-            "PA02023"
-          ],
-          "eans": [
-            "6938936709732",
-            "6938936711094"
-          ]
+          "hex": "F67405"
         },
         {
           "name": "Cream",
-          "hex": "E5C8A2",
-          "codes": [
-            "PA02056"
-          ],
-          "eans": [
-            "6938936706977"
-          ]
+          "hex": "E5C8A2"
         },
         {
           "name": "Beige",
-          "hex": "C6AD74",
-          "codes": [
-            "PA02055"
-          ],
-          "eans": [
-            "6938936706960"
-          ]
+          "hex": "C6AD74"
         },
         {
           "name": "Yellow",
-          "hex": "F3B400",
-          "codes": [
-            "PA02007",
-            "PA02022"
-          ],
-          "eans": [
-            "6938936709725",
-            "6938936711087"
-          ]
+          "hex": "F3B400"
         },
         {
           "name": "Lemon Yellow",
-          "hex": "F1D335",
-          "codes": [
-            "PA02061"
-          ],
-          "eans": [
-            "6938936707066"
-          ]
+          "hex": "F1D335"
         },
         {
           "name": "Natural",
-          "hex": "E8E6D0",
-          "codes": [
-            "PA02011",
-            "PA02026"
-          ],
-          "eans": [
-            "6938936709794",
-            "6938936711445"
-          ]
+          "hex": "E8E6D0"
         },
         {
           "name": "Olive Green",
-          "hex": "857C00",
-          "codes": [
-            "PA02058"
-          ],
-          "eans": [
-            "6938936706991"
-          ]
+          "hex": "857C00"
         },
         {
           "name": "Lime Green",
-          "hex": "DEDE00",
-          "codes": [
-            "PA02060"
-          ],
-          "eans": [
-            "6938936707028"
-          ]
+          "hex": "DEDE00"
         },
         {
           "name": "Jungle Green",
-          "hex": "446B20",
-          "codes": [
-            "PA02059"
-          ],
-          "eans": [
-            "6938936707011"
-          ]
+          "hex": "446B20"
         },
         {
           "name": "Green",
-          "hex": "06924D",
-          "codes": [
-            "PA02006",
-            "PA02021"
-          ],
-          "eans": [
-            "6938936709718",
-            "6938936711070"
-          ]
+          "hex": "06924D"
         },
         {
           "name": "Polymaker Teal",
-          "hex": "4CC0C7",
-          "codes": [
-            "PA02010",
-            "PA02025"
-          ],
-          "eans": [
-            "6938936709756",
-            "6938936711117"
-          ]
+          "hex": "4CC0C7"
         },
         {
           "name": "Aqua Blue",
-          "hex": "39B9DB",
-          "codes": [
-            "PA02063"
-          ],
-          "eans": [
-            "6938936707080"
-          ]
+          "hex": "39B9DB"
         },
         {
           "name": "Stone Blue",
-          "hex": "40719A",
-          "codes": [
-            "PA02062"
-          ],
-          "eans": [
-            "6938936707073"
-          ]
+          "hex": "40719A"
         },
         {
           "name": "Azure Blue",
-          "hex": "0066D9",
-          "codes": [
-            "PA02064"
-          ],
-          "eans": [
-            "6938936707097"
-          ]
+          "hex": "0066D9"
         },
         {
           "name": "Blue",
-          "hex": "003776",
-          "codes": [
-            "PA02005",
-            "PA02020"
-          ],
-          "eans": [
-            "6938936709701",
-            "6938936711063"
-          ]
+          "hex": "003776"
         },
         {
           "name": "Dark Blue",
-          "hex": "041B3D",
-          "codes": [
-            "PA02075"
-          ],
-          "eans": [
-            "6938936707615"
-          ]
+          "hex": "041B3D"
         },
         {
           "name": "Army Green",
@@ -6904,13 +6631,7 @@
         },
         {
           "name": "Cold White",
-          "hex": "EAECF5",
-          "codes": [
-            "PA02096"
-          ],
-          "eans": [
-            "6938936714132"
-          ]
+          "hex": "EAECF5"
         },
         {
           "name": "Cos Version A",
@@ -6922,23 +6643,11 @@
         },
         {
           "name": "Dark Grey",
-          "hex": "6A6C6E",
-          "codes": [
-            "PA02098"
-          ],
-          "eans": [
-            "6938936714026"
-          ]
+          "hex": "6A6C6E"
         },
         {
           "name": "Dark Grey Green",
-          "hex": "4C5E46",
-          "codes": [
-            "PA02095"
-          ],
-          "eans": [
-            "6938936713692"
-          ]
+          "hex": "4C5E46"
         },
         {
           "name": "Dark Purple",
@@ -6966,13 +6675,7 @@
         },
         {
           "name": "Olive Brown",
-          "hex": "A99465",
-          "codes": [
-            "PA02094"
-          ],
-          "eans": [
-            "6938936713685"
-          ]
+          "hex": "A99465"
         }
       ],
       "country_of_origin": "CN",
@@ -6992,11 +6695,6 @@
           "weight": 1000.0,
           "spool_weight": 250.0,
           "spool_type": "plastic"
-        },
-        {
-          "weight": 5000.0,
-          "spool_weight": 819.0,
-          "spool_type": "plastic"
         }
       ],
       "diameters": [
@@ -7015,33 +6713,23 @@
           "name": "Black",
           "hex": "08090D",
           "codes": [
-            "PA02001",
             "PA02016"
           ],
           "eans": [
-            "6938936709664",
             "6938936711025"
           ]
         },
         {
           "name": "Steel Grey",
-          "hex": "616469",
-          "codes": [
-            "PA02065"
-          ],
-          "eans": [
-            "6938936707103"
-          ]
+          "hex": "616469"
         },
         {
           "name": "Grey",
           "hex": "8C9099",
           "codes": [
-            "PA02003",
             "PA02018"
           ],
           "eans": [
-            "6938936709688",
             "6938936711049"
           ]
         },
@@ -7049,75 +6737,45 @@
           "name": "Purple",
           "hex": "6C47B2",
           "codes": [
-            "PA02009",
             "PA02024"
           ],
           "eans": [
-            "6938936709749",
             "6938936711100"
           ]
         },
         {
           "name": "Magenta",
-          "hex": "F2306E",
-          "codes": [
-            "PA02054"
-          ],
-          "eans": [
-            "6938936706953"
-          ]
+          "hex": "F2306E"
         },
         {
           "name": "Pink",
-          "hex": "F2306E",
-          "codes": [
-            "PA02053"
-          ],
-          "eans": [
-            "6938936706946"
-          ]
+          "hex": "F2306E"
         },
         {
           "name": "Wine Red",
-          "hex": "E0191E",
-          "codes": [
-            "PA02057"
-          ],
-          "eans": [
-            "6938936706984"
-          ]
+          "hex": "E0191E"
         },
         {
           "name": "Red",
           "hex": "E72F1D",
           "codes": [
-            "PA02004",
             "PA02019"
           ],
           "eans": [
-            "6938936709695",
             "6938936711056"
           ]
         },
         {
           "name": "Brown",
-          "hex": "55331A",
-          "codes": [
-            "PA02052"
-          ],
-          "eans": [
-            "6938936706939"
-          ]
+          "hex": "55331A"
         },
         {
           "name": "White",
           "hex": "E2DEDB",
           "codes": [
-            "PA02002",
             "PA02017"
           ],
           "eans": [
-            "6938936709671",
             "6938936711032"
           ]
         },
@@ -7125,107 +6783,63 @@
           "name": "Orange",
           "hex": "F67405",
           "codes": [
-            "PA02008",
             "PA02023"
           ],
           "eans": [
-            "6938936709732",
             "6938936711094"
           ]
         },
         {
           "name": "Cream",
-          "hex": "E5C8A2",
-          "codes": [
-            "PA02056"
-          ],
-          "eans": [
-            "6938936706977"
-          ]
+          "hex": "E5C8A2"
         },
         {
           "name": "Beige",
-          "hex": "C6AD74",
-          "codes": [
-            "PA02055"
-          ],
-          "eans": [
-            "6938936706960"
-          ]
+          "hex": "C6AD74"
         },
         {
           "name": "Yellow",
           "hex": "F3B400",
           "codes": [
-            "PA02007",
             "PA02022"
           ],
           "eans": [
-            "6938936709725",
             "6938936711087"
           ]
         },
         {
           "name": "Lemon Yellow",
-          "hex": "F1D335",
-          "codes": [
-            "PA02061"
-          ],
-          "eans": [
-            "6938936707066"
-          ]
+          "hex": "F1D335"
         },
         {
           "name": "Natural",
           "hex": "E8E6D0",
           "codes": [
-            "PA02011",
             "PA02026"
           ],
           "eans": [
-            "6938936709794",
             "6938936711445"
           ]
         },
         {
           "name": "Olive Green",
-          "hex": "857C00",
-          "codes": [
-            "PA02058"
-          ],
-          "eans": [
-            "6938936706991"
-          ]
+          "hex": "857C00"
         },
         {
           "name": "Lime Green",
-          "hex": "DEDE00",
-          "codes": [
-            "PA02060"
-          ],
-          "eans": [
-            "6938936707028"
-          ]
+          "hex": "DEDE00"
         },
         {
           "name": "Jungle Green",
-          "hex": "446B20",
-          "codes": [
-            "PA02059"
-          ],
-          "eans": [
-            "6938936707011"
-          ]
+          "hex": "446B20"
         },
         {
           "name": "Green",
           "hex": "06924D",
           "codes": [
-            "PA02006",
             "PA02021"
           ],
           "eans": [
-            "6938936709718",
             "6938936711070"
           ]
         },
@@ -7233,65 +6847,37 @@
           "name": "Polymaker Teal",
           "hex": "4CC0C7",
           "codes": [
-            "PA02010",
             "PA02025"
           ],
           "eans": [
-            "6938936709756",
             "6938936711117"
           ]
         },
         {
           "name": "Aqua Blue",
-          "hex": "39B9DB",
-          "codes": [
-            "PA02063"
-          ],
-          "eans": [
-            "6938936707080"
-          ]
+          "hex": "39B9DB"
         },
         {
           "name": "Stone Blue",
-          "hex": "40719A",
-          "codes": [
-            "PA02062"
-          ],
-          "eans": [
-            "6938936707073"
-          ]
+          "hex": "40719A"
         },
         {
           "name": "Azure Blue",
-          "hex": "0066D9",
-          "codes": [
-            "PA02064"
-          ],
-          "eans": [
-            "6938936707097"
-          ]
+          "hex": "0066D9"
         },
         {
           "name": "Blue",
           "hex": "003776",
           "codes": [
-            "PA02005",
             "PA02020"
           ],
           "eans": [
-            "6938936709701",
             "6938936711063"
           ]
         },
         {
           "name": "Dark Blue",
-          "hex": "041B3D",
-          "codes": [
-            "PA02075"
-          ],
-          "eans": [
-            "6938936707615"
-          ]
+          "hex": "041B3D"
         },
         {
           "name": "Army Green",
@@ -7303,13 +6889,7 @@
         },
         {
           "name": "Cold White",
-          "hex": "EAECF5",
-          "codes": [
-            "PA02096"
-          ],
-          "eans": [
-            "6938936714132"
-          ]
+          "hex": "EAECF5"
         },
         {
           "name": "Cos Version A",
@@ -7321,23 +6901,11 @@
         },
         {
           "name": "Dark Grey",
-          "hex": "6A6C6E",
-          "codes": [
-            "PA02098"
-          ],
-          "eans": [
-            "6938936714026"
-          ]
+          "hex": "6A6C6E"
         },
         {
           "name": "Dark Grey Green",
-          "hex": "4C5E46",
-          "codes": [
-            "PA02095"
-          ],
-          "eans": [
-            "6938936713692"
-          ]
+          "hex": "4C5E46"
         },
         {
           "name": "Dark Purple",
@@ -7365,13 +6933,194 @@
         },
         {
           "name": "Olive Brown",
-          "hex": "A99465",
-          "codes": [
-            "PA02094"
-          ],
-          "eans": [
-            "6938936713685"
-          ]
+          "hex": "A99465"
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+    },
+    {
+      "name": "PolyLite™ {color_name}",
+      "material": "PLA",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 5000.0,
+          "spool_weight": 819.0,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        25,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "08090D"
+        },
+        {
+          "name": "Steel Grey",
+          "hex": "616469"
+        },
+        {
+          "name": "Grey",
+          "hex": "8C9099"
+        },
+        {
+          "name": "Purple",
+          "hex": "6C47B2"
+        },
+        {
+          "name": "Magenta",
+          "hex": "F2306E"
+        },
+        {
+          "name": "Pink",
+          "hex": "F2306E"
+        },
+        {
+          "name": "Wine Red",
+          "hex": "E0191E"
+        },
+        {
+          "name": "Red",
+          "hex": "E72F1D"
+        },
+        {
+          "name": "Brown",
+          "hex": "55331A"
+        },
+        {
+          "name": "White",
+          "hex": "E2DEDB"
+        },
+        {
+          "name": "Orange",
+          "hex": "F67405"
+        },
+        {
+          "name": "Cream",
+          "hex": "E5C8A2"
+        },
+        {
+          "name": "Beige",
+          "hex": "C6AD74"
+        },
+        {
+          "name": "Yellow",
+          "hex": "F3B400"
+        },
+        {
+          "name": "Lemon Yellow",
+          "hex": "F1D335"
+        },
+        {
+          "name": "Natural",
+          "hex": "E8E6D0"
+        },
+        {
+          "name": "Olive Green",
+          "hex": "857C00"
+        },
+        {
+          "name": "Lime Green",
+          "hex": "DEDE00"
+        },
+        {
+          "name": "Jungle Green",
+          "hex": "446B20"
+        },
+        {
+          "name": "Green",
+          "hex": "06924D"
+        },
+        {
+          "name": "Polymaker Teal",
+          "hex": "4CC0C7"
+        },
+        {
+          "name": "Aqua Blue",
+          "hex": "39B9DB"
+        },
+        {
+          "name": "Stone Blue",
+          "hex": "40719A"
+        },
+        {
+          "name": "Azure Blue",
+          "hex": "0066D9"
+        },
+        {
+          "name": "Blue",
+          "hex": "003776"
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "041B3D"
+        },
+        {
+          "name": "Army Green",
+          "hex": "857C00"
+        },
+        {
+          "name": "Blue Green",
+          "hex": "00272F"
+        },
+        {
+          "name": "Cold White",
+          "hex": "EAECF5"
+        },
+        {
+          "name": "Cos Version A",
+          "hex": "B2B8B8"
+        },
+        {
+          "name": "Cos Version B",
+          "hex": "B2B8B8"
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "6A6C6E"
+        },
+        {
+          "name": "Dark Grey Green",
+          "hex": "4C5E46"
+        },
+        {
+          "name": "Dark Purple",
+          "hex": "292036"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "8CC6E4"
+        },
+        {
+          "name": "Light Green",
+          "hex": "BCD69B"
+        },
+        {
+          "name": "Light Red",
+          "hex": "F54053"
+        },
+        {
+          "name": "Light Yellow",
+          "hex": "FCE575"
+        },
+        {
+          "name": "Lw",
+          "hex": "EF3340"
+        },
+        {
+          "name": "Olive Brown",
+          "hex": "A99465"
         }
       ],
       "country_of_origin": "CN",
@@ -7404,117 +7153,63 @@
           "name": "Black",
           "hex": "08090D",
           "codes": [
-            "PA02001",
-            "PA02016",
             "PA02039"
           ],
           "eans": [
-            "6938936709664",
-            "6938936711025",
             "6938936712497"
           ]
         },
         {
           "name": "Steel Grey",
-          "hex": "616469",
-          "codes": [
-            "PA02065"
-          ],
-          "eans": [
-            "6938936707103"
-          ]
+          "hex": "616469"
         },
         {
           "name": "Grey",
           "hex": "8C9099",
           "codes": [
-            "PA02003",
-            "PA02018",
             "PA02040"
           ],
           "eans": [
-            "6938936709688",
-            "6938936711049",
             "6938936712503"
           ]
         },
         {
           "name": "Purple",
-          "hex": "6C47B2",
-          "codes": [
-            "PA02009",
-            "PA02024"
-          ],
-          "eans": [
-            "6938936709749",
-            "6938936711100"
-          ]
+          "hex": "6C47B2"
         },
         {
           "name": "Magenta",
-          "hex": "F2306E",
-          "codes": [
-            "PA02054"
-          ],
-          "eans": [
-            "6938936706953"
-          ]
+          "hex": "F2306E"
         },
         {
           "name": "Pink",
-          "hex": "F2306E",
-          "codes": [
-            "PA02053"
-          ],
-          "eans": [
-            "6938936706946"
-          ]
+          "hex": "F2306E"
         },
         {
           "name": "Wine Red",
-          "hex": "E0191E",
-          "codes": [
-            "PA02057"
-          ],
-          "eans": [
-            "6938936706984"
-          ]
+          "hex": "E0191E"
         },
         {
           "name": "Red",
           "hex": "E72F1D",
           "codes": [
-            "PA02004",
-            "PA02019",
             "PA02043"
           ],
           "eans": [
-            "6938936709695",
-            "6938936711056",
             "6938936712534"
           ]
         },
         {
           "name": "Brown",
-          "hex": "55331A",
-          "codes": [
-            "PA02052"
-          ],
-          "eans": [
-            "6938936706939"
-          ]
+          "hex": "55331A"
         },
         {
           "name": "White",
           "hex": "E2DEDB",
           "codes": [
-            "PA02002",
-            "PA02017",
             "PA02038"
           ],
           "eans": [
-            "6938936709671",
-            "6938936711032",
             "6938936712480"
           ]
         },
@@ -7522,181 +7217,89 @@
           "name": "Orange",
           "hex": "F67405",
           "codes": [
-            "PA02008",
-            "PA02023",
             "PA02073"
           ],
           "eans": [
-            "6938936709732",
-            "6938936711094",
             "6938936707585"
           ]
         },
         {
           "name": "Cream",
-          "hex": "E5C8A2",
-          "codes": [
-            "PA02056"
-          ],
-          "eans": [
-            "6938936706977"
-          ]
+          "hex": "E5C8A2"
         },
         {
           "name": "Beige",
-          "hex": "C6AD74",
-          "codes": [
-            "PA02055"
-          ],
-          "eans": [
-            "6938936706960"
-          ]
+          "hex": "C6AD74"
         },
         {
           "name": "Yellow",
           "hex": "F3B400",
           "codes": [
-            "PA02007",
-            "PA02022",
             "PA02074"
           ],
           "eans": [
-            "6938936709725",
-            "6938936711087",
             "6938936707592"
           ]
         },
         {
           "name": "Lemon Yellow",
-          "hex": "F1D335",
-          "codes": [
-            "PA02061"
-          ],
-          "eans": [
-            "6938936707066"
-          ]
+          "hex": "F1D335"
         },
         {
           "name": "Natural",
-          "hex": "E8E6D0",
-          "codes": [
-            "PA02011",
-            "PA02026"
-          ],
-          "eans": [
-            "6938936709794",
-            "6938936711445"
-          ]
+          "hex": "E8E6D0"
         },
         {
           "name": "Olive Green",
-          "hex": "857C00",
-          "codes": [
-            "PA02058"
-          ],
-          "eans": [
-            "6938936706991"
-          ]
+          "hex": "857C00"
         },
         {
           "name": "Lime Green",
-          "hex": "DEDE00",
-          "codes": [
-            "PA02060"
-          ],
-          "eans": [
-            "6938936707028"
-          ]
+          "hex": "DEDE00"
         },
         {
           "name": "Jungle Green",
-          "hex": "446B20",
-          "codes": [
-            "PA02059"
-          ],
-          "eans": [
-            "6938936707011"
-          ]
+          "hex": "446B20"
         },
         {
           "name": "Green",
           "hex": "06924D",
           "codes": [
-            "PA02006",
-            "PA02021",
             "PA02042"
           ],
           "eans": [
-            "6938936709718",
-            "6938936711070",
             "6938936712527"
           ]
         },
         {
           "name": "Polymaker Teal",
-          "hex": "4CC0C7",
-          "codes": [
-            "PA02010",
-            "PA02025"
-          ],
-          "eans": [
-            "6938936709756",
-            "6938936711117"
-          ]
+          "hex": "4CC0C7"
         },
         {
           "name": "Aqua Blue",
-          "hex": "39B9DB",
-          "codes": [
-            "PA02063"
-          ],
-          "eans": [
-            "6938936707080"
-          ]
+          "hex": "39B9DB"
         },
         {
           "name": "Stone Blue",
-          "hex": "40719A",
-          "codes": [
-            "PA02062"
-          ],
-          "eans": [
-            "6938936707073"
-          ]
+          "hex": "40719A"
         },
         {
           "name": "Azure Blue",
-          "hex": "0066D9",
-          "codes": [
-            "PA02064"
-          ],
-          "eans": [
-            "6938936707097"
-          ]
+          "hex": "0066D9"
         },
         {
           "name": "Blue",
           "hex": "003776",
           "codes": [
-            "PA02005",
-            "PA02020",
             "PA02041"
           ],
           "eans": [
-            "6938936709701",
-            "6938936711063",
             "6938936712510"
           ]
         },
         {
           "name": "Dark Blue",
-          "hex": "041B3D",
-          "codes": [
-            "PA02075"
-          ],
-          "eans": [
-            "6938936707615"
-          ]
+          "hex": "041B3D"
         },
         {
           "name": "Army Green",
@@ -7708,13 +7311,7 @@
         },
         {
           "name": "Cold White",
-          "hex": "EAECF5",
-          "codes": [
-            "PA02096"
-          ],
-          "eans": [
-            "6938936714132"
-          ]
+          "hex": "EAECF5"
         },
         {
           "name": "Cos Version A",
@@ -7726,23 +7323,11 @@
         },
         {
           "name": "Dark Grey",
-          "hex": "6A6C6E",
-          "codes": [
-            "PA02098"
-          ],
-          "eans": [
-            "6938936714026"
-          ]
+          "hex": "6A6C6E"
         },
         {
           "name": "Dark Grey Green",
-          "hex": "4C5E46",
-          "codes": [
-            "PA02095"
-          ],
-          "eans": [
-            "6938936713692"
-          ]
+          "hex": "4C5E46"
         },
         {
           "name": "Dark Purple",
@@ -7770,13 +7355,7 @@
         },
         {
           "name": "Olive Brown",
-          "hex": "A99465",
-          "codes": [
-            "PA02094"
-          ],
-          "eans": [
-            "6938936713685"
-          ]
+          "hex": "A99465"
         }
       ],
       "country_of_origin": "CN",
@@ -7888,7 +7467,41 @@
         }
       ],
       "diameters": [
-        1.75,
+        1.75
+      ],
+      "extruder_temp_range": [
+        260,
+        280
+      ],
+      "bed_temp_range": [
+        100,
+        115
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "101820"
+        },
+        {
+          "name": "Natural",
+          "hex": "E8E6D0"
+        }
+      ],
+      "country_of_origin": "CN",
+      "tds_url": "https://wiki.polymaker.com/en/Technical_Data_Sheets"
+    },
+    {
+      "name": "Polymaker PC-PBT {color_name}",
+      "material": "PC",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_weight": 140.0,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
         2.85
       ],
       "extruder_temp_range": [
@@ -15053,7 +14666,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "cardboard"
+          "spool_type": "cardboard",
+          "spool_weight": 140
         }
       ],
       "diameters": [
@@ -15121,7 +14735,8 @@
       "weights": [
         {
           "weight": 3000,
-          "spool_type": "cardboard"
+          "spool_type": "cardboard",
+          "spool_weight": 425
         }
       ],
       "diameters": [
@@ -15153,7 +14768,8 @@
       "density": 1.09,
       "weights": [
         {
-          "weight": 500
+          "weight": 500,
+          "spool_weight": 190
         }
       ],
       "diameters": [
@@ -15221,7 +14837,8 @@
       "density": 1.09,
       "weights": [
         {
-          "weight": 3000
+          "weight": 3000,
+          "spool_weight": 425
         }
       ],
       "diameters": [

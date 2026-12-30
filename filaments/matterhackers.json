@@ -501,7 +501,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 212
         }
       ],
       "diameters": [
@@ -513,24 +514,12 @@
           "hex": "000000"
         },
         {
-          "name": "Black Series",
-          "hex": "000000"
-        },
-        {
           "name": "Blue MH Build Series",
           "hex": "0E21AE"
         },
         {
-          "name": "Blue Series",
-          "hex": "0353BA"
-        },
-        {
           "name": "Brown MH Build Series",
           "hex": "503529"
-        },
-        {
-          "name": "Brown Series",
-          "hex": "6E4325"
         },
         {
           "name": "Forest Green MH Build Series",
@@ -541,20 +530,8 @@
           "hex": "737282"
         },
         {
-          "name": "Gray Series",
-          "hex": "B2B8B8"
-        },
-        {
           "name": "Green MH Build Series",
           "hex": "668C80"
-        },
-        {
-          "name": "Green Series",
-          "hex": "0B6A2F"
-        },
-        {
-          "name": "Jet Gray Series",
-          "hex": "737282"
         },
         {
           "name": "Light Blue MH Build Series",
@@ -565,28 +542,12 @@
           "hex": "7FE200"
         },
         {
-          "name": "Lime Green Series",
-          "hex": "7FE200"
-        },
-        {
-          "name": "Midnight Blue Series",
-          "hex": "183681"
-        },
-        {
           "name": "Natural MH Build Series",
-          "hex": "DFDFD3"
-        },
-        {
-          "name": "Natural Series",
           "hex": "DFDFD3"
         },
         {
           "name": "Orange MH Build Series",
           "hex": "FF8E24"
-        },
-        {
-          "name": "Orange Series",
-          "hex": "F67405"
         },
         {
           "name": "Pink MH Build Series",
@@ -597,36 +558,101 @@
           "hex": "6802BC"
         },
         {
-          "name": "Purple Series",
-          "hex": "8178C8"
-        },
-        {
           "name": "Red MH Build Series",
           "hex": "E03F26"
-        },
-        {
-          "name": "Red Series",
-          "hex": "E20010"
         },
         {
           "name": "Silver MH Build Series",
           "hex": "ABACB0"
         },
         {
-          "name": "Silver Series",
-          "hex": "8C9099"
-        },
-        {
           "name": "White MH Build Series",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "White Series",
           "hex": "FFFFFF"
         },
         {
           "name": "Yellow MH Build Series",
           "hex": "FFFB00"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        260
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "US"
+    },
+    {
+      "name": "ABS {color_name}",
+      "material": "ABS",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black Series",
+          "hex": "000000"
+        },
+        {
+          "name": "Blue Series",
+          "hex": "0353BA"
+        },
+        {
+          "name": "Brown Series",
+          "hex": "6E4325"
+        },
+        {
+          "name": "Gray Series",
+          "hex": "B2B8B8"
+        },
+        {
+          "name": "Green Series",
+          "hex": "0B6A2F"
+        },
+        {
+          "name": "Jet Gray Series",
+          "hex": "737282"
+        },
+        {
+          "name": "Lime Green Series",
+          "hex": "7FE200"
+        },
+        {
+          "name": "Midnight Blue Series",
+          "hex": "183681"
+        },
+        {
+          "name": "Natural Series",
+          "hex": "DFDFD3"
+        },
+        {
+          "name": "Orange Series",
+          "hex": "F67405"
+        },
+        {
+          "name": "Purple Series",
+          "hex": "8178C8"
+        },
+        {
+          "name": "Red Series",
+          "hex": "E20010"
+        },
+        {
+          "name": "Silver Series",
+          "hex": "8C9099"
+        },
+        {
+          "name": "White Series",
+          "hex": "FFFFFF"
         },
         {
           "name": "Yellow Series",
@@ -832,7 +858,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 212
         }
       ],
       "diameters": [
@@ -844,16 +871,77 @@
           "hex": "000000"
         },
         {
+          "name": "Clear Translucent MH Build Series",
+          "hex": "E4E7E5"
+        },
+        {
+          "name": "Red MH Build Series",
+          "hex": "E03F26"
+        },
+        {
+          "name": "Silver MH Build Series",
+          "hex": "ABACB0"
+        },
+        {
+          "name": "Translucent Blue MH Build Series",
+          "hex": "0E21AE",
+          "translucent": true
+        },
+        {
+          "name": "Translucent Green MH Build Series",
+          "hex": "00CC00",
+          "translucent": true
+        },
+        {
+          "name": "Translucent Orange MH Build Series",
+          "hex": "FD9106",
+          "translucent": true
+        },
+        {
+          "name": "Translucent Red MH Build Series",
+          "hex": "D21B31",
+          "translucent": true
+        },
+        {
+          "name": "White MH Build Series",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Yellow MH Build Series",
+          "hex": "FBE200"
+        }
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ],
+      "country_of_origin": "US"
+    },
+    {
+      "name": "PETG {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
           "name": "Black Series",
           "hex": "000000"
         },
         {
           "name": "Blue Series",
           "hex": "2E56F1"
-        },
-        {
-          "name": "Clear Translucent MH Build Series",
-          "hex": "E4E7E5"
         },
         {
           "name": "Jet Gray Series",
@@ -872,21 +960,8 @@
           "hex": "C3CCD5"
         },
         {
-          "name": "Red MH Build Series",
-          "hex": "E03F26"
-        },
-        {
           "name": "Red Series",
           "hex": "E20010"
-        },
-        {
-          "name": "Silver MH Build Series",
-          "hex": "ABACB0"
-        },
-        {
-          "name": "Translucent Blue MH Build Series",
-          "hex": "0E21AE",
-          "translucent": true
         },
         {
           "name": "Translucent Blue Series",
@@ -898,36 +973,13 @@
           "hex": "E4E7E5"
         },
         {
-          "name": "Translucent Green MH Build Series",
-          "hex": "00CC00",
-          "translucent": true
-        },
-        {
-          "name": "Translucent Orange MH Build Series",
-          "hex": "FD9106",
-          "translucent": true
-        },
-        {
-          "name": "Translucent Red MH Build Series",
-          "hex": "D21B31",
-          "translucent": true
-        },
-        {
           "name": "Translucent Red Series",
           "hex": "D21B31",
           "translucent": true
         },
         {
-          "name": "White MH Build Series",
-          "hex": "FFFFFF"
-        },
-        {
           "name": "White Series",
           "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow MH Build Series",
-          "hex": "FBE200"
         }
       ],
       "extruder_temp_range": [
@@ -947,7 +999,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 212
         }
       ],
       "diameters": [
@@ -963,11 +1016,142 @@
           "name": "MH Build Series",
           "hex": "9AED51",
           "glow": true
-        },
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "country_of_origin": "US"
+    },
+    {
+      "name": "Glow PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "Series",
           "hex": "F2EFE9",
           "glow": true
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "country_of_origin": "US"
+    },
+    {
+      "name": "PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 212
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black MH Build Series",
+          "hex": "000000"
+        },
+        {
+          "name": "Blue MH Build Series",
+          "hex": "0E21AE"
+        },
+        {
+          "name": "Brown MH Build Series",
+          "hex": "6E4325"
+        },
+        {
+          "name": "Forest Green MH Build Series",
+          "hex": "11784F"
+        },
+        {
+          "name": "Gold MH Build Series",
+          "hex": "FFCB47"
+        },
+        {
+          "name": "Green MH Build Series",
+          "hex": "668C80"
+        },
+        {
+          "name": "Grey MH Build Series",
+          "hex": "88899D"
+        },
+        {
+          "name": "Light Blue MH Build Series",
+          "hex": "1ADAFB"
+        },
+        {
+          "name": "Lime Green MH Build Series",
+          "hex": "9AED51"
+        },
+        {
+          "name": "Magenta MH Build Series",
+          "hex": "C80181"
+        },
+        {
+          "name": "Natural MH Build Series",
+          "hex": "DFDFD3"
+        },
+        {
+          "name": "Orange MH Build Series",
+          "hex": "FF7A33"
+        },
+        {
+          "name": "Pink MH Build Series",
+          "hex": "FF72B6"
+        },
+        {
+          "name": "Purple MH Build Series",
+          "hex": "7142A3"
+        },
+        {
+          "name": "Red MH Build Series",
+          "hex": "E03F26"
+        },
+        {
+          "name": "Royal Blue MH Build Series",
+          "hex": "2E56F1"
+        },
+        {
+          "name": "Silver MH Build Series",
+          "hex": "ABACB0"
+        },
+        {
+          "name": "Tan MH Build Series",
+          "hex": "E6BA83"
+        },
+        {
+          "name": "White MH Build Series",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Yellow MH Build Series",
+          "hex": "FFFB00"
         }
       ],
       "extruder_temp_range": [
@@ -995,24 +1179,12 @@
       ],
       "colors": [
         {
-          "name": "Black MH Build Series",
-          "hex": "000000"
-        },
-        {
           "name": "Black Series",
           "hex": "000000"
         },
         {
-          "name": "Blue MH Build Series",
-          "hex": "0E21AE"
-        },
-        {
           "name": "Blue Series",
           "hex": "2E56F1"
-        },
-        {
-          "name": "Brown MH Build Series",
-          "hex": "6E4325"
         },
         {
           "name": "Brown Series",
@@ -1056,14 +1228,6 @@
           "translucent": true
         },
         {
-          "name": "Forest Green MH Build Series",
-          "hex": "11784F"
-        },
-        {
-          "name": "Gold MH Build Series",
-          "hex": "FFCB47"
-        },
-        {
           "name": "Gold Series",
           "hex": "A78403"
         },
@@ -1072,24 +1236,12 @@
           "hex": "C5C5BF"
         },
         {
-          "name": "Green MH Build Series",
-          "hex": "668C80"
-        },
-        {
           "name": "Green Series",
           "hex": "089A45"
         },
         {
-          "name": "Grey MH Build Series",
-          "hex": "88899D"
-        },
-        {
           "name": "Jet Gray Series",
           "hex": "55657C"
-        },
-        {
-          "name": "Light Blue MH Build Series",
-          "hex": "1ADAFB"
         },
         {
           "name": "Light Blue Series",
@@ -1100,16 +1252,8 @@
           "hex": "C7BCF8"
         },
         {
-          "name": "Lime Green MH Build Series",
-          "hex": "9AED51"
-        },
-        {
           "name": "Lime Green Series",
           "hex": "00CC00"
-        },
-        {
-          "name": "Magenta MH Build Series",
-          "hex": "C80181"
         },
         {
           "name": "Magenta Series",
@@ -1124,16 +1268,8 @@
           "hex": "1E2F5A"
         },
         {
-          "name": "Natural MH Build Series",
-          "hex": "DFDFD3"
-        },
-        {
           "name": "Natural Translucent Series",
           "hex": "F2EFE9"
-        },
-        {
-          "name": "Orange MH Build Series",
-          "hex": "FF7A33"
         },
         {
           "name": "Orange Series",
@@ -1148,36 +1284,16 @@
           "hex": "EDF0F2"
         },
         {
-          "name": "Pink MH Build Series",
-          "hex": "FF72B6"
-        },
-        {
-          "name": "Purple MH Build Series",
-          "hex": "7142A3"
-        },
-        {
           "name": "Purple Series",
           "hex": "6802BC"
-        },
-        {
-          "name": "Red MH Build Series",
-          "hex": "E03F26"
         },
         {
           "name": "Red Series",
           "hex": "F00C00"
         },
         {
-          "name": "Royal Blue MH Build Series",
-          "hex": "2E56F1"
-        },
-        {
           "name": "Royal Blue Series",
           "hex": "2E56F1"
-        },
-        {
-          "name": "Silver MH Build Series",
-          "hex": "ABACB0"
         },
         {
           "name": "Silver Series",
@@ -1186,10 +1302,6 @@
         {
           "name": "Solar Flare Series",
           "hex": "F27E81"
-        },
-        {
-          "name": "Tan MH Build Series",
-          "hex": "E6BA83"
         },
         {
           "name": "Tan Series",
@@ -1224,16 +1336,8 @@
           "translucent": true
         },
         {
-          "name": "White MH Build Series",
-          "hex": "FFFFFF"
-        },
-        {
           "name": "White Series",
           "hex": "FFFFFF"
-        },
-        {
-          "name": "Yellow MH Build Series",
-          "hex": "FFFB00"
         },
         {
           "name": "Yellow Series",
@@ -1257,7 +1361,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 212
         }
       ],
       "diameters": [

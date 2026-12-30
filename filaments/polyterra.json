@@ -8,7 +8,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "cardboard"
+          "spool_type": "cardboard",
+          "spool_weight": 140
         }
       ],
       "diameters": [
@@ -37,7 +38,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "cardboard"
+          "spool_type": "cardboard",
+          "spool_weight": 140
         }
       ],
       "diameters": [
@@ -91,7 +93,33 @@
         {
           "name": "Sunrise Orange",
           "hex": "f88b17"
-        },
+        }
+      ],
+      "finish": "matte",
+      "country_of_origin": "CN"
+    },
+    {
+      "name": "PLA Matte {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        25,
+        27
+      ],
+      "colors": [
         {
           "name": "white",
           "hex": "f7f7f7"
@@ -136,7 +164,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "cardboard"
+          "spool_type": "cardboard",
+          "spool_weight": 140
         }
       ],
       "diameters": [
@@ -204,10 +233,6 @@
           "hex": "7c5c78"
         },
         {
-          "name": "Peanut",
-          "hex": "b88656"
-        },
-        {
           "name": "Sakura Pink",
           "hex": "eaaabb"
         },
@@ -223,13 +248,43 @@
       "country_of_origin": "CN"
     },
     {
-      "name": "Polyterra {color_name}",
+      "name": "PLA {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
         {
           "weight": 1000,
           "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        25,
+        25
+      ],
+      "colors": [
+        {
+          "name": "Peanut",
+          "hex": "b88656"
+        }
+      ],
+      "country_of_origin": "CN"
+    },
+    {
+      "name": "Polyterra {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 140
         }
       ],
       "diameters": [
