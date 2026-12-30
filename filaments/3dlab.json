@@ -8,7 +8,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 240
         }
       ],
       "diameters": [
@@ -32,16 +33,8 @@
           "hex": "666666"
         },
         {
-          "name": "Rosê Gold",
-          "hex": "c96d7f"
-        },
-        {
           "name": "Roxo",
           "hex": "590c97"
-        },
-        {
-          "name": "Speed Premium Alumínio",
-          "hex": "636b74"
         },
         {
           "name": "Speed Premium Amarelo",
@@ -50,6 +43,43 @@
         {
           "name": "Speed Premium Azul",
           "hex": "000a99"
+        },
+        {
+          "name": "Speed Premium Transparente",
+          "hex": "e8e8e8"
+        }
+      ],
+      "country_of_origin": "BR"
+    },
+    {
+      "name": "High Speed {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        240
+      ],
+      "bed_temp_range": [
+        35,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Rosê Gold",
+          "hex": "c96d7f"
+        },
+        {
+          "name": "Speed Premium Alumínio",
+          "hex": "636b74"
         },
         {
           "name": "Speed Premium Azul Claro",
@@ -66,10 +96,6 @@
         {
           "name": "Speed Premium Transparent",
           "hex": "ffffff"
-        },
-        {
-          "name": "Speed Premium Transparente",
-          "hex": "e8e8e8"
         }
       ],
       "country_of_origin": "BR"
@@ -81,7 +107,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 240
         }
       ],
       "diameters": [
@@ -110,7 +137,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 240
         }
       ],
       "diameters": [
@@ -139,7 +167,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 240
         }
       ],
       "diameters": [
