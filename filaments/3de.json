@@ -1243,13 +1243,7 @@
         },
         {
           "name": "Sort",
-          "hex": "808080",
-          "codes": [
-            "210006"
-          ],
-          "eans": [
-            "5745001109356"
-          ]
+          "hex": "808080"
         },
         {
           "name": "Transparent",
@@ -1529,13 +1523,7 @@
         },
         {
           "name": "Sort",
-          "hex": "808080",
-          "codes": [
-            "210006"
-          ],
-          "eans": [
-            "5745001109356"
-          ]
+          "hex": "808080"
         },
         {
           "name": "Transparent",
@@ -1619,21 +1607,10 @@
           "weight": 1000,
           "spool_weight": 200,
           "spool_type": "plastic"
-        },
-        {
-          "weight": 2000,
-          "spool_weight": 400,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 5000,
-          "spool_weight": 200,
-          "spool_type": "plastic"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "extruder_temp_range": [
         190,
@@ -1962,6 +1939,729 @@
           "eans": [
             "7426934815276"
           ]
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
+            "200142"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "ffff00",
+          "codes": [
+            "200146"
+          ]
+        }
+      ],
+      "country_of_origin": "DK",
+      "tds_url": "https://www.3deksperten.dk/collections/3de-premium-pla-max"
+    },
+    {
+      "name": "MAX PLA {color_name}",
+      "material": "PLA",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_weight": 400,
+          "spool_type": "plastic"
+        },
+        {
+          "weight": 5000,
+          "spool_weight": 200,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Barbados Cherry",
+          "hex": "808080",
+          "codes": [
+            "207094"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "200141"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "0000ff",
+          "codes": [
+            "200147"
+          ]
+        },
+        {
+          "name": "Bone",
+          "hex": "808080",
+          "codes": [
+            "200125"
+          ]
+        },
+        {
+          "name": "Cappucino",
+          "hex": "808080",
+          "codes": [
+            "207095"
+          ]
+        },
+        {
+          "name": "Chili Red",
+          "hex": "ce0037",
+          "codes": [
+            "200106",
+            "250110"
+          ]
+        },
+        {
+          "name": "Coffee Brown",
+          "hex": "808080",
+          "codes": [
+            "200114"
+          ]
+        },
+        {
+          "name": "Cold White",
+          "hex": "808080",
+          "codes": [
+            "200103"
+          ]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "808080",
+          "codes": [
+            "200143"
+          ]
+        },
+        {
+          "name": "Desert Beige",
+          "hex": "808080",
+          "codes": [
+            "200122"
+          ]
+        },
+        {
+          "name": "Dusty Rose",
+          "hex": "808080",
+          "codes": [
+            "207092"
+          ]
+        },
+        {
+          "name": "Evening Sand",
+          "hex": "808080",
+          "codes": [
+            "200124"
+          ]
+        },
+        {
+          "name": "Fluorescent Green",
+          "hex": "78d64b",
+          "codes": [
+            "200115"
+          ]
+        },
+        {
+          "name": "Fluorescent Orange",
+          "hex": "808080",
+          "codes": [
+            "200117"
+          ]
+        },
+        {
+          "name": "Fluorescent Yellow",
+          "hex": "e1e000",
+          "codes": [
+            "200116"
+          ]
+        },
+        {
+          "name": "Grass Green",
+          "hex": "808080",
+          "codes": [
+            "200109",
+            "250112"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "008000",
+          "codes": [
+            "200148"
+          ]
+        },
+        {
+          "name": "Green Gin Fruit",
+          "hex": "808080",
+          "codes": [
+            "207090"
+          ]
+        },
+        {
+          "name": "Green-Blue Slate",
+          "hex": "808080",
+          "codes": [
+            "207091"
+          ]
+        },
+        {
+          "name": "Greige",
+          "hex": "808080",
+          "codes": [
+            "207089"
+          ]
+        },
+        {
+          "name": "Gun Metal",
+          "hex": "808080",
+          "codes": [
+            "200107",
+            "250107"
+          ]
+        },
+        {
+          "name": "Jade Green",
+          "hex": "808080",
+          "codes": [
+            "200119"
+          ]
+        },
+        {
+          "name": "Lemon Yellow",
+          "hex": "808080",
+          "codes": [
+            "200113",
+            "250114"
+          ]
+        },
+        {
+          "name": "Light Grey",
+          "hex": "97999b",
+          "codes": [
+            "200144"
+          ]
+        },
+        {
+          "name": "Ocean Blue",
+          "hex": "005eb8",
+          "codes": [
+            "200108"
+          ]
+        },
+        {
+          "name": "Olive Green",
+          "hex": "808080",
+          "codes": [
+            "200121"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "ffa500",
+          "codes": [
+            "200149"
+          ]
+        },
+        {
+          "name": "Pacific Turquoise",
+          "hex": "808080",
+          "codes": [
+            "200127"
+          ]
+        },
+        {
+          "name": "Popular Green",
+          "hex": "808080",
+          "codes": [
+            "207088"
+          ]
+        },
+        {
+          "name": "Pure Black",
+          "hex": "25282a",
+          "codes": [
+            "200101",
+            "250101",
+            "250195",
+            "200190",
+            "207056",
+            "200084"
+          ]
+        },
+        {
+          "name": "Pure Gold",
+          "hex": "808080",
+          "codes": [
+            "200120"
+          ]
+        },
+        {
+          "name": "Pure White",
+          "hex": "25282a",
+          "codes": [
+            "250196"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000",
+          "codes": [
+            "200145"
+          ]
+        },
+        {
+          "name": "Royal Blue",
+          "hex": "808080",
+          "codes": [
+            "200128"
+          ]
+        },
+        {
+          "name": "Shadow Grey",
+          "hex": "808080",
+          "codes": [
+            "200104",
+            "250108",
+            "200192"
+          ]
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "05c3de",
+          "codes": [
+            "200110"
+          ]
+        },
+        {
+          "name": "Solid Deep Purple",
+          "hex": "512d6d",
+          "codes": [
+            "200111"
+          ]
+        },
+        {
+          "name": "Summer Sky Blue",
+          "hex": "808080",
+          "codes": [
+            "207093"
+          ]
+        },
+        {
+          "name": "Thunder Grey",
+          "hex": "97999b",
+          "codes": [
+            "200105",
+            "250109",
+            "200193"
+          ]
+        },
+        {
+          "name": "True Orange",
+          "hex": "ff6900",
+          "codes": [
+            "200112",
+            "250113"
+          ]
+        },
+        {
+          "name": "Walnut Brown",
+          "hex": "808080",
+          "codes": [
+            "200118"
+          ]
+        },
+        {
+          "name": "Warm White",
+          "hex": "808080",
+          "codes": [
+            "200102",
+            "207084"
+          ]
+        },
+        {
+          "name": "Warm Yellow",
+          "hex": "808080"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
+            "200142"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "ffff00",
+          "codes": [
+            "200146"
+          ]
+        }
+      ],
+      "country_of_origin": "DK",
+      "tds_url": "https://www.3deksperten.dk/collections/3de-premium-pla-max"
+    },
+    {
+      "name": "MAX PLA {color_name}",
+      "material": "PLA",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_weight": 200,
+          "spool_type": "plastic"
+        },
+        {
+          "weight": 2000,
+          "spool_weight": 400,
+          "spool_type": "plastic"
+        },
+        {
+          "weight": 5000,
+          "spool_weight": 200,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        45,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Barbados Cherry",
+          "hex": "808080",
+          "codes": [
+            "207094"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "200141"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "0000ff",
+          "codes": [
+            "200147"
+          ]
+        },
+        {
+          "name": "Bone",
+          "hex": "808080",
+          "codes": [
+            "200125"
+          ]
+        },
+        {
+          "name": "Cappucino",
+          "hex": "808080",
+          "codes": [
+            "207095"
+          ]
+        },
+        {
+          "name": "Chili Red",
+          "hex": "ce0037",
+          "codes": [
+            "200106",
+            "250110"
+          ]
+        },
+        {
+          "name": "Coffee Brown",
+          "hex": "808080",
+          "codes": [
+            "200114"
+          ]
+        },
+        {
+          "name": "Cold White",
+          "hex": "808080",
+          "codes": [
+            "200103"
+          ]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "808080",
+          "codes": [
+            "200143"
+          ]
+        },
+        {
+          "name": "Desert Beige",
+          "hex": "808080",
+          "codes": [
+            "200122"
+          ]
+        },
+        {
+          "name": "Dusty Rose",
+          "hex": "808080",
+          "codes": [
+            "207092"
+          ]
+        },
+        {
+          "name": "Evening Sand",
+          "hex": "808080",
+          "codes": [
+            "200124"
+          ]
+        },
+        {
+          "name": "Fluorescent Green",
+          "hex": "78d64b",
+          "codes": [
+            "200115"
+          ]
+        },
+        {
+          "name": "Fluorescent Orange",
+          "hex": "808080",
+          "codes": [
+            "200117"
+          ]
+        },
+        {
+          "name": "Fluorescent Yellow",
+          "hex": "e1e000",
+          "codes": [
+            "200116"
+          ]
+        },
+        {
+          "name": "Grass Green",
+          "hex": "808080",
+          "codes": [
+            "200109",
+            "250112"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "008000",
+          "codes": [
+            "200148"
+          ]
+        },
+        {
+          "name": "Green Gin Fruit",
+          "hex": "808080",
+          "codes": [
+            "207090"
+          ]
+        },
+        {
+          "name": "Green-Blue Slate",
+          "hex": "808080",
+          "codes": [
+            "207091"
+          ]
+        },
+        {
+          "name": "Greige",
+          "hex": "808080",
+          "codes": [
+            "207089"
+          ]
+        },
+        {
+          "name": "Gun Metal",
+          "hex": "808080",
+          "codes": [
+            "200107",
+            "250107"
+          ]
+        },
+        {
+          "name": "Jade Green",
+          "hex": "808080",
+          "codes": [
+            "200119"
+          ]
+        },
+        {
+          "name": "Lemon Yellow",
+          "hex": "808080",
+          "codes": [
+            "200113",
+            "250114"
+          ]
+        },
+        {
+          "name": "Light Grey",
+          "hex": "97999b",
+          "codes": [
+            "200144"
+          ]
+        },
+        {
+          "name": "Ocean Blue",
+          "hex": "005eb8",
+          "codes": [
+            "200108"
+          ]
+        },
+        {
+          "name": "Olive Green",
+          "hex": "808080",
+          "codes": [
+            "200121"
+          ]
+        },
+        {
+          "name": "Orange",
+          "hex": "ffa500",
+          "codes": [
+            "200149"
+          ]
+        },
+        {
+          "name": "Pacific Turquoise",
+          "hex": "808080",
+          "codes": [
+            "200127"
+          ]
+        },
+        {
+          "name": "Popular Green",
+          "hex": "808080",
+          "codes": [
+            "207088"
+          ]
+        },
+        {
+          "name": "Pure Black",
+          "hex": "25282a",
+          "codes": [
+            "200101",
+            "250101",
+            "250195",
+            "200190",
+            "207056",
+            "200084"
+          ]
+        },
+        {
+          "name": "Pure Gold",
+          "hex": "808080",
+          "codes": [
+            "200120"
+          ]
+        },
+        {
+          "name": "Pure White",
+          "hex": "25282a",
+          "codes": [
+            "250196"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000",
+          "codes": [
+            "200145"
+          ]
+        },
+        {
+          "name": "Royal Blue",
+          "hex": "808080",
+          "codes": [
+            "200128"
+          ]
+        },
+        {
+          "name": "Shadow Grey",
+          "hex": "808080",
+          "codes": [
+            "200104",
+            "250108",
+            "200192"
+          ]
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "05c3de",
+          "codes": [
+            "200110"
+          ]
+        },
+        {
+          "name": "Solid Deep Purple",
+          "hex": "512d6d",
+          "codes": [
+            "200111"
+          ]
+        },
+        {
+          "name": "Summer Sky Blue",
+          "hex": "808080",
+          "codes": [
+            "207093"
+          ]
+        },
+        {
+          "name": "Thunder Grey",
+          "hex": "97999b",
+          "codes": [
+            "200105",
+            "250109",
+            "200193"
+          ]
+        },
+        {
+          "name": "True Orange",
+          "hex": "ff6900",
+          "codes": [
+            "200112",
+            "250113"
+          ]
+        },
+        {
+          "name": "Walnut Brown",
+          "hex": "808080",
+          "codes": [
+            "200118"
+          ]
+        },
+        {
+          "name": "Warm White",
+          "hex": "808080",
+          "codes": [
+            "200102",
+            "207084"
+          ]
+        },
+        {
+          "name": "Warm Yellow",
+          "hex": "808080"
         },
         {
           "name": "White",
@@ -4666,13 +5366,7 @@
         {
           "name": "Silky Rainbow Forest",
           "hex": "808080",
-          "finish": "glossy",
-          "codes": [
-            "210010"
-          ],
-          "eans": [
-            "5745001109394"
-          ]
+          "finish": "glossy"
         },
         {
           "name": "Silky Rainbow Macaron",
