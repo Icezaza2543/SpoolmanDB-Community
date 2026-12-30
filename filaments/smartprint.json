@@ -751,7 +751,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 180
         }
       ],
       "diameters": [
@@ -767,10 +768,6 @@
           "hex": "AA7942"
         },
         {
-          "name": "Gradient",
-          "hex": "00C7FC"
-        },
-        {
           "name": "Red",
           "hex": "FF2600"
         },
@@ -781,6 +778,29 @@
         {
           "name": "White",
           "hex": "FFFFFF"
+        }
+      ],
+      "country_of_origin": "PL",
+      "extruder_temp": 210,
+      "bed_temp": 60
+    },
+    {
+      "name": "PLA {color_name}",
+      "material": "PLA",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Gradient",
+          "hex": "00C7FC"
         }
       ],
       "country_of_origin": "PL",
