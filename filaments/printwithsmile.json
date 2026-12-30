@@ -150,10 +150,6 @@
         {
           "weight": 850,
           "spool_type": "cardboard"
-        },
-        {
-          "weight": 2500,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -251,12 +247,6 @@
         },
         {
           "name": "XXL BLACK Volkano",
-          "codes": [
-            "421"
-          ],
-          "eans": [
-            "8594196454218"
-          ],
           "hex": "000000"
         },
         {
@@ -277,6 +267,86 @@
           "eans": [
             "8594196454027"
           ],
+          "hex": "228b22"
+        },
+        {
+          "name": "KEVLAR BLACK",
+          "hex": "000000"
+        }
+      ],
+      "finish": "glossy"
+    },
+    {
+      "name": "ASA {color_name}",
+      "material": "ASA",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "CZ",
+      "colors": [
+        {
+          "name": "BLACK volkano",
+          "hex": "000000"
+        },
+        {
+          "name": "CHERRY RED",
+          "hex": "cc0000"
+        },
+        {
+          "name": "DARK BLUE",
+          "hex": "00008b"
+        },
+        {
+          "name": "Dark GREY",
+          "hex": "808080"
+        },
+        {
+          "name": "NATURAL",
+          "hex": "f5e6c8"
+        },
+        {
+          "name": "ORANGE",
+          "hex": "ff8c00"
+        },
+        {
+          "name": "SIVER SHINE",
+          "hex": "808080"
+        },
+        {
+          "name": "WHITE",
+          "hex": "ffffff"
+        },
+        {
+          "name": "XXL BLACK Volkano",
+          "codes": [
+            "421"
+          ],
+          "eans": [
+            "8594196454218"
+          ],
+          "hex": "000000"
+        },
+        {
+          "name": "YELLOW",
+          "hex": "ffff00"
+        },
+        {
+          "name": "Yellow GREEN",
           "hex": "228b22"
         },
         {
@@ -710,19 +780,6 @@
         {
           "weight": 750,
           "spool_type": "cardboard"
-        },
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 175
-        },
-        {
-          "weight": 2500,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 3000,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -777,6 +834,181 @@
         },
         {
           "name": "REC PET G COLOR CHANGE",
+          "hex": "808080"
+        },
+        {
+          "name": "XXL Satine BLACK",
+          "hex": "000000"
+        },
+        {
+          "name": "XXL Satine WHITE",
+          "hex": "ffffff"
+        },
+        {
+          "name": "Anthracite",
+          "hex": "3F4647"
+        },
+        {
+          "name": "Blue Lagoon",
+          "hex": "0066D9"
+        },
+        {
+          "name": "Bright Orange",
+          "hex": "FFB031"
+        },
+        {
+          "name": "Chocolade BROWN",
+          "hex": "4F3638"
+        },
+        {
+          "name": "Cobalt BLUE",
+          "hex": "0353BA"
+        },
+        {
+          "name": "CYAN Blue",
+          "hex": "0099E6"
+        },
+        {
+          "name": "GOLD Shine",
+          "hex": "F4AC23"
+        },
+        {
+          "name": "GREEN",
+          "hex": "089A45"
+        },
+        {
+          "name": "GREEN Bottle",
+          "hex": "1E5A4F"
+        },
+        {
+          "name": "GREEN Field",
+          "hex": "7FE200"
+        },
+        {
+          "name": "GREY",
+          "hex": "6A6C6E"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "C3CCD5"
+        },
+        {
+          "name": "MARBLE",
+          "hex": "E9D1C1"
+        },
+        {
+          "name": "Metallic BLUE",
+          "hex": "2C3294"
+        },
+        {
+          "name": "Natural",
+          "hex": "D9D8DE"
+        },
+        {
+          "name": "Neon RED",
+          "hex": "CB4726"
+        },
+        {
+          "name": "Neon YELLOW",
+          "hex": "E4FF33"
+        },
+        {
+          "name": "Orange",
+          "hex": "CB4726"
+        },
+        {
+          "name": "Orange Glass",
+          "hex": "FF5F2E"
+        },
+        {
+          "name": "Raspberry PINK",
+          "hex": "EB0075"
+        },
+        {
+          "name": "RED",
+          "hex": "E60000"
+        },
+        {
+          "name": "Rubin RED",
+          "hex": "F14147"
+        },
+        {
+          "name": "Satine Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Satine white",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Silver Shine",
+          "hex": "88899D"
+        },
+        {
+          "name": "V0 WHITE",
+          "hex": "EFEFEF"
+        },
+        {
+          "name": "Violet Glass",
+          "hex": "0353BA"
+        },
+        {
+          "name": "Yellow",
+          "hex": "E8BD00"
+        },
+        {
+          "name": "Yellow Glass",
+          "hex": "F2DE00",
+          "translucent": true
+        }
+      ],
+      "finish": "glossy"
+    },
+    {
+      "name": "PETG {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 175
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "country_of_origin": "CZ",
+      "colors": [
+        {
+          "name": "BICOLOR METALLIC PET G GREEN BROWN",
+          "hex": "8b4513"
+        },
+        {
+          "name": "BICOLOR METALLIC PET G VIOLET SILVER",
+          "hex": "c0c0c0"
+        },
+        {
+          "name": "BICOLOR METALLIC PET G VIOLET SPARKLE",
+          "hex": "8a2be2"
+        },
+        {
+          "name": "PET G COLOR CHANGE",
+          "codes": [
+            "935"
+          ],
+          "hex": "808080"
+        },
+        {
+          "name": "REC PET G COLOR CHANGE",
           "codes": [
             "299"
           ],
@@ -787,12 +1019,360 @@
         },
         {
           "name": "XXL Satine BLACK",
+          "hex": "000000"
+        },
+        {
+          "name": "XXL Satine WHITE",
+          "hex": "ffffff"
+        },
+        {
+          "name": "Anthracite",
+          "hex": "3F4647"
+        },
+        {
+          "name": "Blue Lagoon",
+          "hex": "0066D9"
+        },
+        {
+          "name": "Bright Orange",
+          "hex": "FFB031"
+        },
+        {
+          "name": "Chocolade BROWN",
+          "hex": "4F3638"
+        },
+        {
+          "name": "Cobalt BLUE",
+          "hex": "0353BA"
+        },
+        {
+          "name": "CYAN Blue",
+          "hex": "0099E6"
+        },
+        {
+          "name": "GOLD Shine",
+          "hex": "F4AC23"
+        },
+        {
+          "name": "GREEN",
+          "hex": "089A45"
+        },
+        {
+          "name": "GREEN Bottle",
+          "hex": "1E5A4F"
+        },
+        {
+          "name": "GREEN Field",
+          "hex": "7FE200"
+        },
+        {
+          "name": "GREY",
+          "hex": "6A6C6E"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "C3CCD5"
+        },
+        {
+          "name": "MARBLE",
+          "hex": "E9D1C1"
+        },
+        {
+          "name": "Metallic BLUE",
+          "hex": "2C3294"
+        },
+        {
+          "name": "Natural",
+          "hex": "D9D8DE"
+        },
+        {
+          "name": "Neon RED",
+          "hex": "CB4726"
+        },
+        {
+          "name": "Neon YELLOW",
+          "hex": "E4FF33"
+        },
+        {
+          "name": "Orange",
+          "hex": "CB4726"
+        },
+        {
+          "name": "Orange Glass",
+          "hex": "FF5F2E"
+        },
+        {
+          "name": "Raspberry PINK",
+          "hex": "EB0075"
+        },
+        {
+          "name": "RED",
+          "hex": "E60000"
+        },
+        {
+          "name": "Rubin RED",
+          "hex": "F14147"
+        },
+        {
+          "name": "Satine Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Satine white",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Silver Shine",
+          "hex": "88899D"
+        },
+        {
+          "name": "V0 WHITE",
+          "hex": "EFEFEF"
+        },
+        {
+          "name": "Violet Glass",
+          "hex": "0353BA"
+        },
+        {
+          "name": "Yellow",
+          "hex": "E8BD00"
+        },
+        {
+          "name": "Yellow Glass",
+          "hex": "F2DE00",
+          "translucent": true
+        }
+      ],
+      "finish": "glossy"
+    },
+    {
+      "name": "PETG {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 2500,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "country_of_origin": "CZ",
+      "colors": [
+        {
+          "name": "BICOLOR METALLIC PET G GREEN BROWN",
+          "hex": "8b4513"
+        },
+        {
+          "name": "BICOLOR METALLIC PET G VIOLET SILVER",
+          "hex": "c0c0c0"
+        },
+        {
+          "name": "BICOLOR METALLIC PET G VIOLET SPARKLE",
+          "hex": "8a2be2"
+        },
+        {
+          "name": "PET G COLOR CHANGE",
+          "codes": [
+            "935"
+          ],
+          "hex": "808080"
+        },
+        {
+          "name": "REC PET G COLOR CHANGE",
+          "hex": "808080"
+        },
+        {
+          "name": "XXL Satine BLACK",
           "codes": [
             "227"
           ],
           "eans": [
             "8594196452276"
           ],
+          "hex": "000000"
+        },
+        {
+          "name": "XXL Satine WHITE",
+          "hex": "ffffff"
+        },
+        {
+          "name": "Anthracite",
+          "hex": "3F4647"
+        },
+        {
+          "name": "Blue Lagoon",
+          "hex": "0066D9"
+        },
+        {
+          "name": "Bright Orange",
+          "hex": "FFB031"
+        },
+        {
+          "name": "Chocolade BROWN",
+          "hex": "4F3638"
+        },
+        {
+          "name": "Cobalt BLUE",
+          "hex": "0353BA"
+        },
+        {
+          "name": "CYAN Blue",
+          "hex": "0099E6"
+        },
+        {
+          "name": "GOLD Shine",
+          "hex": "F4AC23"
+        },
+        {
+          "name": "GREEN",
+          "hex": "089A45"
+        },
+        {
+          "name": "GREEN Bottle",
+          "hex": "1E5A4F"
+        },
+        {
+          "name": "GREEN Field",
+          "hex": "7FE200"
+        },
+        {
+          "name": "GREY",
+          "hex": "6A6C6E"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "C3CCD5"
+        },
+        {
+          "name": "MARBLE",
+          "hex": "E9D1C1"
+        },
+        {
+          "name": "Metallic BLUE",
+          "hex": "2C3294"
+        },
+        {
+          "name": "Natural",
+          "hex": "D9D8DE"
+        },
+        {
+          "name": "Neon RED",
+          "hex": "CB4726"
+        },
+        {
+          "name": "Neon YELLOW",
+          "hex": "E4FF33"
+        },
+        {
+          "name": "Orange",
+          "hex": "CB4726"
+        },
+        {
+          "name": "Orange Glass",
+          "hex": "FF5F2E"
+        },
+        {
+          "name": "Raspberry PINK",
+          "hex": "EB0075"
+        },
+        {
+          "name": "RED",
+          "hex": "E60000"
+        },
+        {
+          "name": "Rubin RED",
+          "hex": "F14147"
+        },
+        {
+          "name": "Satine Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Satine white",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Silver Shine",
+          "hex": "88899D"
+        },
+        {
+          "name": "V0 WHITE",
+          "hex": "EFEFEF"
+        },
+        {
+          "name": "Violet Glass",
+          "hex": "0353BA"
+        },
+        {
+          "name": "Yellow",
+          "hex": "E8BD00"
+        },
+        {
+          "name": "Yellow Glass",
+          "hex": "F2DE00",
+          "translucent": true
+        }
+      ],
+      "finish": "glossy"
+    },
+    {
+      "name": "PETG {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "country_of_origin": "CZ",
+      "colors": [
+        {
+          "name": "BICOLOR METALLIC PET G GREEN BROWN",
+          "hex": "8b4513"
+        },
+        {
+          "name": "BICOLOR METALLIC PET G VIOLET SILVER",
+          "hex": "c0c0c0"
+        },
+        {
+          "name": "BICOLOR METALLIC PET G VIOLET SPARKLE",
+          "hex": "8a2be2"
+        },
+        {
+          "name": "PET G COLOR CHANGE",
+          "codes": [
+            "935"
+          ],
+          "hex": "808080"
+        },
+        {
+          "name": "REC PET G COLOR CHANGE",
+          "hex": "808080"
+        },
+        {
+          "name": "XXL Satine BLACK",
           "hex": "000000"
         },
         {
@@ -951,12 +1531,6 @@
       "colors": [
         {
           "name": "5XL BLACK",
-          "codes": [
-            "065"
-          ],
-          "eans": [
-            "8594196450654"
-          ],
           "hex": "000000"
         }
       ],
@@ -988,12 +1562,6 @@
       "colors": [
         {
           "name": "5XL WHITE",
-          "codes": [
-            "064"
-          ],
-          "eans": [
-            "8594196450647"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -1025,12 +1593,6 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SILVER",
-          "codes": [
-            "093"
-          ],
-          "eans": [
-            "8594196450937"
-          ],
           "hex": "c0c0c0"
         }
       ],
@@ -1062,12 +1624,6 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SPARKLE",
-          "codes": [
-            "092"
-          ],
-          "eans": [
-            "8594196450920"
-          ],
           "hex": "8a2be2"
         }
       ],
@@ -1100,12 +1656,10 @@
         {
           "name": "Black",
           "codes": [
-            "041",
-            "005"
+            "041"
           ],
           "eans": [
-            "8594196450418",
-            "8594196450050"
+            "8594196450418"
           ],
           "hex": "000000"
         }
@@ -1139,12 +1693,10 @@
         {
           "name": "BLACK STAR",
           "codes": [
-            "063",
-            "061"
+            "063"
           ],
           "eans": [
-            "8594196450630",
-            "8594196450616"
+            "8594196450630"
           ],
           "hex": "000000"
         }
@@ -1178,12 +1730,10 @@
         {
           "name": "Chocolade Shine",
           "codes": [
-            "042",
-            "014"
+            "042"
           ],
           "eans": [
-            "8594196450425",
-            "8594196450142"
+            "8594196450425"
           ],
           "hex": "808080"
         }
@@ -1217,12 +1767,10 @@
         {
           "name": "Cloudy Grey",
           "codes": [
-            "021",
-            "016"
+            "021"
           ],
           "eans": [
-            "8594196450210",
-            "8594196450166"
+            "8594196450210"
           ],
           "hex": "808080"
         }
@@ -1256,12 +1804,10 @@
         {
           "name": "Cobalt BLUE",
           "codes": [
-            "040",
-            "006"
+            "040"
           ],
           "eans": [
-            "8594196450401",
-            "8594196450067"
+            "8594196450401"
           ],
           "hex": "0066cc"
         }
@@ -1295,12 +1841,10 @@
         {
           "name": "Copper BROWN",
           "codes": [
-            "050",
-            "049"
+            "050"
           ],
           "eans": [
-            "8594196450500",
-            "8594196450494"
+            "8594196450500"
           ],
           "hex": "8b4513"
         }
@@ -1334,12 +1878,10 @@
         {
           "name": "Coral PINK",
           "codes": [
-            "031",
-            "010"
+            "031"
           ],
           "eans": [
-            "8594196450319",
-            "8594196450104"
+            "8594196450319"
           ],
           "hex": "ff69b4"
         }
@@ -1373,12 +1915,10 @@
         {
           "name": "Creamy",
           "codes": [
-            "019",
-            "091"
+            "019"
           ],
           "eans": [
-            "8594196450197",
-            "8594196450913"
+            "8594196450197"
           ],
           "hex": "fffdd0"
         }
@@ -1411,12 +1951,6 @@
       "colors": [
         {
           "name": "Dark GREEN",
-          "codes": [
-            "023"
-          ],
-          "eans": [
-            "8594196450234"
-          ],
           "hex": "006400"
         }
       ],
@@ -1448,12 +1982,6 @@
       "colors": [
         {
           "name": "Eco TYRKYS",
-          "codes": [
-            "528"
-          ],
-          "eans": [
-            "8594196455284"
-          ],
           "hex": "808080"
         }
       ],
@@ -1486,12 +2014,10 @@
         {
           "name": "Fresh MINT",
           "codes": [
-            "044",
-            "015"
+            "044"
           ],
           "eans": [
-            "8594196450449",
-            "8594196450159"
+            "8594196450449"
           ],
           "hex": "98ff98"
         }
@@ -1561,12 +2087,6 @@
       "colors": [
         {
           "name": "GREEN Apple",
-          "codes": [
-            "018"
-          ],
-          "eans": [
-            "8594196450180"
-          ],
           "hex": "228b22"
         }
       ],
@@ -1635,12 +2155,6 @@
       "colors": [
         {
           "name": "Just BLUE",
-          "codes": [
-            "537"
-          ],
-          "eans": [
-            "8594196455376"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -1672,12 +2186,6 @@
       "colors": [
         {
           "name": "Just BROWN",
-          "codes": [
-            "588"
-          ],
-          "eans": [
-            "8594196455888"
-          ],
           "hex": "8b4513"
         }
       ],
@@ -1709,12 +2217,6 @@
       "colors": [
         {
           "name": "Just GREY",
-          "codes": [
-            "542"
-          ],
-          "eans": [
-            "8594196455420"
-          ],
           "hex": "808080"
         }
       ],
@@ -1746,12 +2248,6 @@
       "colors": [
         {
           "name": "Just RED",
-          "codes": [
-            "534"
-          ],
-          "eans": [
-            "8594196455345"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -1783,12 +2279,6 @@
       "colors": [
         {
           "name": "Just YELLOW",
-          "codes": [
-            "532"
-          ],
-          "eans": [
-            "8594196455321"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -1821,12 +2311,10 @@
         {
           "name": "Lemon Drop",
           "codes": [
-            "029",
-            "008"
+            "029"
           ],
           "eans": [
-            "8594196450296",
-            "8594196450081"
+            "8594196450296"
           ],
           "hex": "808080"
         }
@@ -1860,12 +2348,10 @@
         {
           "name": "Light GREEN",
           "codes": [
-            "035",
-            "017"
+            "035"
           ],
           "eans": [
-            "8594196450357",
-            "8594196450173"
+            "8594196450357"
           ],
           "hex": "90ee90"
         }
@@ -1898,12 +2384,6 @@
       "colors": [
         {
           "name": "Low GREY",
-          "codes": [
-            "587"
-          ],
-          "eans": [
-            "8594196455871"
-          ],
           "hex": "808080"
         }
       ],
@@ -1936,12 +2416,10 @@
         {
           "name": "MARBLE Bright",
           "codes": [
-            "054",
-            "053"
+            "054"
           ],
           "eans": [
-            "8594196450548",
-            "8594196450531"
+            "8594196450548"
           ],
           "hex": "f0f0f0"
         }
@@ -1974,12 +2452,6 @@
       "colors": [
         {
           "name": "May GREEN",
-          "codes": [
-            "535"
-          ],
-          "eans": [
-            "8594196455352"
-          ],
           "hex": "228b22"
         }
       ],
@@ -2011,12 +2483,6 @@
       "colors": [
         {
           "name": "Maya BLUE",
-          "codes": [
-            "536"
-          ],
-          "eans": [
-            "8594196455369"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -2049,12 +2515,10 @@
         {
           "name": "Metallic BLUE",
           "codes": [
-            "089",
-            "087"
+            "089"
           ],
           "eans": [
-            "8594196450890",
-            "8594196450876"
+            "8594196450890"
           ],
           "hex": "0066cc"
         }
@@ -2088,12 +2552,10 @@
         {
           "name": "Metallic GREEN",
           "codes": [
-            "052",
-            "051"
+            "052"
           ],
           "eans": [
-            "8594196450524",
-            "8594196450517"
+            "8594196450524"
           ],
           "hex": "228b22"
         }
@@ -2126,12 +2588,6 @@
       "colors": [
         {
           "name": "Natural",
-          "codes": [
-            "001"
-          ],
-          "eans": [
-            "8594196450012"
-          ],
           "hex": "f5e6c8"
         }
       ],
@@ -2164,12 +2620,10 @@
         {
           "name": "Orange",
           "codes": [
-            "033",
-            "012"
+            "033"
           ],
           "eans": [
-            "8594196450333",
-            "8594196450128"
+            "8594196450333"
           ],
           "hex": "ff8c00"
         }
@@ -2203,12 +2657,10 @@
         {
           "name": "Pastel BLUE",
           "codes": [
-            "028",
-            "007"
+            "028"
           ],
           "eans": [
-            "8594196450289",
-            "8594196450074"
+            "8594196450289"
           ],
           "hex": "0066cc"
         }
@@ -2241,12 +2693,6 @@
       "colors": [
         {
           "name": "Pumkin ORANGE",
-          "codes": [
-            "533"
-          ],
-          "eans": [
-            "8594196455338"
-          ],
           "hex": "ff8c00"
         }
       ],
@@ -2279,12 +2725,10 @@
         {
           "name": "Purple",
           "codes": [
-            "043",
-            "004"
+            "043"
           ],
           "eans": [
-            "8594196450432",
-            "8594196450043"
+            "8594196450432"
           ],
           "hex": "800080"
         }
@@ -2318,12 +2762,10 @@
         {
           "name": "Rubin RED",
           "codes": [
-            "032",
-            "011"
+            "032"
           ],
           "eans": [
-            "8594196450326",
-            "8594196450111"
+            "8594196450326"
           ],
           "hex": "cc0000"
         }
@@ -2356,12 +2798,6 @@
       "colors": [
         {
           "name": "SATIN PLA Princess PINK",
-          "codes": [
-            "057"
-          ],
-          "eans": [
-            "8594196450579"
-          ],
           "hex": "ff69b4"
         }
       ],
@@ -2394,12 +2830,10 @@
         {
           "name": "SATIN PLA Sky BLUE",
           "codes": [
-            "068",
-            "058"
+            "068"
           ],
           "eans": [
-            "8594196450685",
-            "8594196450586"
+            "8594196450685"
           ],
           "hex": "0066cc"
         }
@@ -2433,12 +2867,10 @@
         {
           "name": "SATIN PLA Spring GREEN",
           "codes": [
-            "069",
-            "059"
+            "069"
           ],
           "eans": [
-            "8594196450692",
-            "8594196450593"
+            "8594196450692"
           ],
           "hex": "228b22"
         }
@@ -2472,12 +2904,10 @@
         {
           "name": "SATIN PLA Violet",
           "codes": [
-            "070",
-            "060"
+            "070"
           ],
           "eans": [
-            "8594196450708",
-            "8594196450609"
+            "8594196450708"
           ],
           "hex": "8a2be2"
         }
@@ -2511,12 +2941,10 @@
         {
           "name": "SATIN PLA Yellow",
           "codes": [
-            "071",
-            "055"
+            "071"
           ],
           "eans": [
-            "8594196450715",
-            "8594196450555"
+            "8594196450715"
           ],
           "hex": "ffff00"
         }
@@ -2549,12 +2977,6 @@
       "colors": [
         {
           "name": "SILK PLA COPPER",
-          "codes": [
-            "592"
-          ],
-          "eans": [
-            "8594196455925"
-          ],
           "hex": "b87333"
         }
       ],
@@ -2586,12 +3008,6 @@
       "colors": [
         {
           "name": "SILK PLA OLD GOLD",
-          "codes": [
-            "582"
-          ],
-          "eans": [
-            "8594196455826"
-          ],
           "hex": "daa520"
         }
       ],
@@ -2624,12 +3040,10 @@
         {
           "name": "Silver",
           "codes": [
-            "038",
-            "024"
+            "038"
           ],
           "eans": [
-            "8594196450388",
-            "8594196450241"
+            "8594196450388"
           ],
           "hex": "c0c0c0"
         }
@@ -2737,12 +3151,10 @@
         {
           "name": "Turquoise BLUE",
           "codes": [
-            "090",
-            "088"
+            "090"
           ],
           "eans": [
-            "8594196450906",
-            "8594196450883"
+            "8594196450906"
           ],
           "hex": "0066cc"
         }
@@ -2776,12 +3188,10 @@
         {
           "name": "White",
           "codes": [
-            "025",
-            "002"
+            "025"
           ],
           "eans": [
-            "8594196450258",
-            "8594196450029"
+            "8594196450258"
           ],
           "hex": "ffffff"
         }
@@ -2814,12 +3224,6 @@
       "colors": [
         {
           "name": "XXL BLACK",
-          "codes": [
-            "046"
-          ],
-          "eans": [
-            "8594196450463"
-          ],
           "hex": "000000"
         }
       ],
@@ -2851,12 +3255,6 @@
       "colors": [
         {
           "name": "XXL Just BLACK",
-          "codes": [
-            "540"
-          ],
-          "eans": [
-            "8594196455406"
-          ],
           "hex": "000000"
         }
       ],
@@ -2888,12 +3286,6 @@
       "colors": [
         {
           "name": "XXL Just WHITE",
-          "codes": [
-            "539"
-          ],
-          "eans": [
-            "8594196455390"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -2925,12 +3317,6 @@
       "colors": [
         {
           "name": "XXL WHITE",
-          "codes": [
-            "045"
-          ],
-          "eans": [
-            "8594196450456"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -2963,12 +3349,10 @@
         {
           "name": "Yellow",
           "codes": [
-            "030",
-            "009"
+            "030"
           ],
           "eans": [
-            "8594196450302",
-            "8594196450098"
+            "8594196450302"
           ],
           "hex": "ffff00"
         }
@@ -3001,13 +3385,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC GREEN BROWN",
-          "hex": "BA8960",
-          "codes": [
-            "094"
-          ],
-          "eans": [
-            "8594196450944"
-          ]
+          "hex": "BA8960"
         }
       ],
       "finish": "glossy"
@@ -3536,12 +3914,10 @@
           "name": "SATIN Peach RED",
           "hex": "FC496D",
           "codes": [
-            "066",
-            "056"
+            "066"
           ],
           "eans": [
-            "8594196450661",
-            "8594196450562"
+            "8594196450661"
           ]
         }
       ],
@@ -3671,12 +4047,6 @@
       "colors": [
         {
           "name": "5XL BLACK",
-          "codes": [
-            "065"
-          ],
-          "eans": [
-            "8594196450654"
-          ],
           "hex": "000000"
         }
       ],
@@ -3707,12 +4077,6 @@
       "colors": [
         {
           "name": "5XL WHITE",
-          "codes": [
-            "064"
-          ],
-          "eans": [
-            "8594196450647"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -3815,14 +4179,6 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
-            "041",
-            "005"
-          ],
-          "eans": [
-            "8594196450418",
-            "8594196450050"
-          ],
           "hex": "000000"
         }
       ],
@@ -3853,14 +4209,6 @@
       "colors": [
         {
           "name": "BLACK STAR",
-          "codes": [
-            "063",
-            "061"
-          ],
-          "eans": [
-            "8594196450630",
-            "8594196450616"
-          ],
           "hex": "000000"
         }
       ],
@@ -3891,14 +4239,6 @@
       "colors": [
         {
           "name": "Chocolade Shine",
-          "codes": [
-            "042",
-            "014"
-          ],
-          "eans": [
-            "8594196450425",
-            "8594196450142"
-          ],
           "hex": "808080"
         }
       ],
@@ -3929,14 +4269,6 @@
       "colors": [
         {
           "name": "Cloudy Grey",
-          "codes": [
-            "021",
-            "016"
-          ],
-          "eans": [
-            "8594196450210",
-            "8594196450166"
-          ],
           "hex": "808080"
         }
       ],
@@ -3967,14 +4299,6 @@
       "colors": [
         {
           "name": "Cobalt BLUE",
-          "codes": [
-            "040",
-            "006"
-          ],
-          "eans": [
-            "8594196450401",
-            "8594196450067"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -4005,14 +4329,6 @@
       "colors": [
         {
           "name": "Copper BROWN",
-          "codes": [
-            "050",
-            "049"
-          ],
-          "eans": [
-            "8594196450500",
-            "8594196450494"
-          ],
           "hex": "8b4513"
         }
       ],
@@ -4043,14 +4359,6 @@
       "colors": [
         {
           "name": "Coral PINK",
-          "codes": [
-            "031",
-            "010"
-          ],
-          "eans": [
-            "8594196450319",
-            "8594196450104"
-          ],
           "hex": "ff69b4"
         }
       ],
@@ -4081,14 +4389,6 @@
       "colors": [
         {
           "name": "Creamy",
-          "codes": [
-            "019",
-            "091"
-          ],
-          "eans": [
-            "8594196450197",
-            "8594196450913"
-          ],
           "hex": "fffdd0"
         }
       ],
@@ -4119,12 +4419,6 @@
       "colors": [
         {
           "name": "Dark GREEN",
-          "codes": [
-            "023"
-          ],
-          "eans": [
-            "8594196450234"
-          ],
           "hex": "006400"
         }
       ],
@@ -4155,12 +4449,6 @@
       "colors": [
         {
           "name": "Eco TYRKYS",
-          "codes": [
-            "528"
-          ],
-          "eans": [
-            "8594196455284"
-          ],
           "hex": "808080"
         }
       ],
@@ -4191,14 +4479,6 @@
       "colors": [
         {
           "name": "Fresh MINT",
-          "codes": [
-            "044",
-            "015"
-          ],
-          "eans": [
-            "8594196450449",
-            "8594196450159"
-          ],
           "hex": "98ff98"
         }
       ],
@@ -4229,12 +4509,6 @@
       "colors": [
         {
           "name": "GREEN",
-          "codes": [
-            "037"
-          ],
-          "eans": [
-            "8594196450371"
-          ],
           "hex": "228b22"
         }
       ],
@@ -4265,12 +4539,6 @@
       "colors": [
         {
           "name": "GREEN Apple",
-          "codes": [
-            "018"
-          ],
-          "eans": [
-            "8594196450180"
-          ],
           "hex": "228b22"
         }
       ],
@@ -4301,12 +4569,6 @@
       "colors": [
         {
           "name": "Grey",
-          "codes": [
-            "026"
-          ],
-          "eans": [
-            "8594196450265"
-          ],
           "hex": "808080"
         }
       ],
@@ -4337,12 +4599,6 @@
       "colors": [
         {
           "name": "Just BLUE",
-          "codes": [
-            "537"
-          ],
-          "eans": [
-            "8594196455376"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -4373,12 +4629,6 @@
       "colors": [
         {
           "name": "Just BROWN",
-          "codes": [
-            "588"
-          ],
-          "eans": [
-            "8594196455888"
-          ],
           "hex": "8b4513"
         }
       ],
@@ -4409,12 +4659,6 @@
       "colors": [
         {
           "name": "Just GREY",
-          "codes": [
-            "542"
-          ],
-          "eans": [
-            "8594196455420"
-          ],
           "hex": "808080"
         }
       ],
@@ -4445,12 +4689,6 @@
       "colors": [
         {
           "name": "Just RED",
-          "codes": [
-            "534"
-          ],
-          "eans": [
-            "8594196455345"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -4481,12 +4719,6 @@
       "colors": [
         {
           "name": "Just YELLOW",
-          "codes": [
-            "532"
-          ],
-          "eans": [
-            "8594196455321"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -4517,14 +4749,6 @@
       "colors": [
         {
           "name": "Lemon Drop",
-          "codes": [
-            "029",
-            "008"
-          ],
-          "eans": [
-            "8594196450296",
-            "8594196450081"
-          ],
           "hex": "808080"
         }
       ],
@@ -4555,14 +4779,6 @@
       "colors": [
         {
           "name": "Light GREEN",
-          "codes": [
-            "035",
-            "017"
-          ],
-          "eans": [
-            "8594196450357",
-            "8594196450173"
-          ],
           "hex": "90ee90"
         }
       ],
@@ -4593,12 +4809,6 @@
       "colors": [
         {
           "name": "Low GREY",
-          "codes": [
-            "587"
-          ],
-          "eans": [
-            "8594196455871"
-          ],
           "hex": "808080"
         }
       ],
@@ -4629,14 +4839,6 @@
       "colors": [
         {
           "name": "MARBLE Bright",
-          "codes": [
-            "054",
-            "053"
-          ],
-          "eans": [
-            "8594196450548",
-            "8594196450531"
-          ],
           "hex": "f0f0f0"
         }
       ],
@@ -4667,12 +4869,6 @@
       "colors": [
         {
           "name": "May GREEN",
-          "codes": [
-            "535"
-          ],
-          "eans": [
-            "8594196455352"
-          ],
           "hex": "228b22"
         }
       ],
@@ -4703,12 +4899,6 @@
       "colors": [
         {
           "name": "Maya BLUE",
-          "codes": [
-            "536"
-          ],
-          "eans": [
-            "8594196455369"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -4739,14 +4929,6 @@
       "colors": [
         {
           "name": "Metallic BLUE",
-          "codes": [
-            "089",
-            "087"
-          ],
-          "eans": [
-            "8594196450890",
-            "8594196450876"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -4777,14 +4959,6 @@
       "colors": [
         {
           "name": "Metallic GREEN",
-          "codes": [
-            "052",
-            "051"
-          ],
-          "eans": [
-            "8594196450524",
-            "8594196450517"
-          ],
           "hex": "228b22"
         }
       ],
@@ -4815,12 +4989,6 @@
       "colors": [
         {
           "name": "Natural",
-          "codes": [
-            "001"
-          ],
-          "eans": [
-            "8594196450012"
-          ],
           "hex": "f5e6c8"
         }
       ],
@@ -4851,14 +5019,6 @@
       "colors": [
         {
           "name": "Orange",
-          "codes": [
-            "033",
-            "012"
-          ],
-          "eans": [
-            "8594196450333",
-            "8594196450128"
-          ],
           "hex": "ff8c00"
         }
       ],
@@ -4889,14 +5049,6 @@
       "colors": [
         {
           "name": "Pastel BLUE",
-          "codes": [
-            "028",
-            "007"
-          ],
-          "eans": [
-            "8594196450289",
-            "8594196450074"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -4927,12 +5079,6 @@
       "colors": [
         {
           "name": "Pumkin ORANGE",
-          "codes": [
-            "533"
-          ],
-          "eans": [
-            "8594196455338"
-          ],
           "hex": "ff8c00"
         }
       ],
@@ -4963,14 +5109,6 @@
       "colors": [
         {
           "name": "Purple",
-          "codes": [
-            "043",
-            "004"
-          ],
-          "eans": [
-            "8594196450432",
-            "8594196450043"
-          ],
           "hex": "800080"
         }
       ],
@@ -5001,14 +5139,6 @@
       "colors": [
         {
           "name": "Rubin RED",
-          "codes": [
-            "032",
-            "011"
-          ],
-          "eans": [
-            "8594196450326",
-            "8594196450111"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -5039,12 +5169,6 @@
       "colors": [
         {
           "name": "SATIN PLA Princess PINK",
-          "codes": [
-            "057"
-          ],
-          "eans": [
-            "8594196450579"
-          ],
           "hex": "ff69b4"
         }
       ],
@@ -5075,14 +5199,6 @@
       "colors": [
         {
           "name": "SATIN PLA Sky BLUE",
-          "codes": [
-            "068",
-            "058"
-          ],
-          "eans": [
-            "8594196450685",
-            "8594196450586"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -5113,14 +5229,6 @@
       "colors": [
         {
           "name": "SATIN PLA Spring GREEN",
-          "codes": [
-            "069",
-            "059"
-          ],
-          "eans": [
-            "8594196450692",
-            "8594196450593"
-          ],
           "hex": "228b22"
         }
       ],
@@ -5151,14 +5259,6 @@
       "colors": [
         {
           "name": "SATIN PLA Violet",
-          "codes": [
-            "070",
-            "060"
-          ],
-          "eans": [
-            "8594196450708",
-            "8594196450609"
-          ],
           "hex": "8a2be2"
         }
       ],
@@ -5189,14 +5289,6 @@
       "colors": [
         {
           "name": "SATIN PLA Yellow",
-          "codes": [
-            "071",
-            "055"
-          ],
-          "eans": [
-            "8594196450715",
-            "8594196450555"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -5227,12 +5319,6 @@
       "colors": [
         {
           "name": "SILK PLA COPPER",
-          "codes": [
-            "592"
-          ],
-          "eans": [
-            "8594196455925"
-          ],
           "hex": "b87333"
         }
       ],
@@ -5263,12 +5349,6 @@
       "colors": [
         {
           "name": "SILK PLA OLD GOLD",
-          "codes": [
-            "582"
-          ],
-          "eans": [
-            "8594196455826"
-          ],
           "hex": "daa520"
         }
       ],
@@ -5299,14 +5379,6 @@
       "colors": [
         {
           "name": "Silver",
-          "codes": [
-            "038",
-            "024"
-          ],
-          "eans": [
-            "8594196450388",
-            "8594196450241"
-          ],
           "hex": "c0c0c0"
         }
       ],
@@ -5337,12 +5409,6 @@
       "colors": [
         {
           "name": "Sunset GOLD",
-          "codes": [
-            "048"
-          ],
-          "eans": [
-            "8594196450487"
-          ],
           "hex": "daa520"
         }
       ],
@@ -5373,12 +5439,6 @@
       "colors": [
         {
           "name": "THERM PLA RED",
-          "codes": [
-            "546"
-          ],
-          "eans": [
-            "8594196455468"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -5409,14 +5469,6 @@
       "colors": [
         {
           "name": "Turquoise BLUE",
-          "codes": [
-            "090",
-            "088"
-          ],
-          "eans": [
-            "8594196450906",
-            "8594196450883"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -5447,14 +5499,6 @@
       "colors": [
         {
           "name": "White",
-          "codes": [
-            "025",
-            "002"
-          ],
-          "eans": [
-            "8594196450258",
-            "8594196450029"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -5485,12 +5529,6 @@
       "colors": [
         {
           "name": "XXL BLACK",
-          "codes": [
-            "046"
-          ],
-          "eans": [
-            "8594196450463"
-          ],
           "hex": "000000"
         }
       ],
@@ -5521,12 +5559,6 @@
       "colors": [
         {
           "name": "XXL Just BLACK",
-          "codes": [
-            "540"
-          ],
-          "eans": [
-            "8594196455406"
-          ],
           "hex": "000000"
         }
       ],
@@ -5557,12 +5589,6 @@
       "colors": [
         {
           "name": "XXL Just WHITE",
-          "codes": [
-            "539"
-          ],
-          "eans": [
-            "8594196455390"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -5593,12 +5619,6 @@
       "colors": [
         {
           "name": "XXL WHITE",
-          "codes": [
-            "045"
-          ],
-          "eans": [
-            "8594196450456"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -5629,14 +5649,6 @@
       "colors": [
         {
           "name": "Yellow",
-          "codes": [
-            "030",
-            "009"
-          ],
-          "eans": [
-            "8594196450302",
-            "8594196450098"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -6213,15 +6225,7 @@
       "colors": [
         {
           "name": "SATIN Peach RED",
-          "hex": "FC496D",
-          "codes": [
-            "066",
-            "056"
-          ],
-          "eans": [
-            "8594196450661",
-            "8594196450562"
-          ]
+          "hex": "FC496D"
         }
       ],
       "finish": "glossy"
@@ -6251,13 +6255,7 @@
       "colors": [
         {
           "name": "THERM BLUE",
-          "hex": "DFDFD3",
-          "codes": [
-            "545"
-          ],
-          "eans": [
-            "8594196455451"
-          ]
+          "hex": "DFDFD3"
         }
       ],
       "finish": "glossy"
@@ -6348,12 +6346,6 @@
       "colors": [
         {
           "name": "5XL BLACK",
-          "codes": [
-            "065"
-          ],
-          "eans": [
-            "8594196450654"
-          ],
           "hex": "000000"
         }
       ],
@@ -6385,12 +6377,6 @@
       "colors": [
         {
           "name": "5XL WHITE",
-          "codes": [
-            "064"
-          ],
-          "eans": [
-            "8594196450647"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -6422,12 +6408,6 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SILVER",
-          "codes": [
-            "093"
-          ],
-          "eans": [
-            "8594196450937"
-          ],
           "hex": "c0c0c0"
         }
       ],
@@ -6459,12 +6439,6 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SPARKLE",
-          "codes": [
-            "092"
-          ],
-          "eans": [
-            "8594196450920"
-          ],
           "hex": "8a2be2"
         }
       ],
@@ -6497,11 +6471,9 @@
         {
           "name": "Black",
           "codes": [
-            "041",
             "005"
           ],
           "eans": [
-            "8594196450418",
             "8594196450050"
           ],
           "hex": "000000"
@@ -6536,11 +6508,9 @@
         {
           "name": "BLACK STAR",
           "codes": [
-            "063",
             "061"
           ],
           "eans": [
-            "8594196450630",
             "8594196450616"
           ],
           "hex": "000000"
@@ -6575,11 +6545,9 @@
         {
           "name": "Chocolade Shine",
           "codes": [
-            "042",
             "014"
           ],
           "eans": [
-            "8594196450425",
             "8594196450142"
           ],
           "hex": "808080"
@@ -6614,11 +6582,9 @@
         {
           "name": "Cloudy Grey",
           "codes": [
-            "021",
             "016"
           ],
           "eans": [
-            "8594196450210",
             "8594196450166"
           ],
           "hex": "808080"
@@ -6653,11 +6619,9 @@
         {
           "name": "Cobalt BLUE",
           "codes": [
-            "040",
             "006"
           ],
           "eans": [
-            "8594196450401",
             "8594196450067"
           ],
           "hex": "0066cc"
@@ -6692,11 +6656,9 @@
         {
           "name": "Copper BROWN",
           "codes": [
-            "050",
             "049"
           ],
           "eans": [
-            "8594196450500",
             "8594196450494"
           ],
           "hex": "8b4513"
@@ -6731,11 +6693,9 @@
         {
           "name": "Coral PINK",
           "codes": [
-            "031",
             "010"
           ],
           "eans": [
-            "8594196450319",
             "8594196450104"
           ],
           "hex": "ff69b4"
@@ -6770,11 +6730,9 @@
         {
           "name": "Creamy",
           "codes": [
-            "019",
             "091"
           ],
           "eans": [
-            "8594196450197",
             "8594196450913"
           ],
           "hex": "fffdd0"
@@ -6883,11 +6841,9 @@
         {
           "name": "Fresh MINT",
           "codes": [
-            "044",
             "015"
           ],
           "eans": [
-            "8594196450449",
             "8594196450159"
           ],
           "hex": "98ff98"
@@ -6921,12 +6877,6 @@
       "colors": [
         {
           "name": "GREEN",
-          "codes": [
-            "037"
-          ],
-          "eans": [
-            "8594196450371"
-          ],
           "hex": "228b22"
         }
       ],
@@ -6995,12 +6945,6 @@
       "colors": [
         {
           "name": "Grey",
-          "codes": [
-            "026"
-          ],
-          "eans": [
-            "8594196450265"
-          ],
           "hex": "808080"
         }
       ],
@@ -7218,11 +7162,9 @@
         {
           "name": "Lemon Drop",
           "codes": [
-            "029",
             "008"
           ],
           "eans": [
-            "8594196450296",
             "8594196450081"
           ],
           "hex": "808080"
@@ -7257,11 +7199,9 @@
         {
           "name": "Light GREEN",
           "codes": [
-            "035",
             "017"
           ],
           "eans": [
-            "8594196450357",
             "8594196450173"
           ],
           "hex": "90ee90"
@@ -7333,11 +7273,9 @@
         {
           "name": "MARBLE Bright",
           "codes": [
-            "054",
             "053"
           ],
           "eans": [
-            "8594196450548",
             "8594196450531"
           ],
           "hex": "f0f0f0"
@@ -7446,11 +7384,9 @@
         {
           "name": "Metallic BLUE",
           "codes": [
-            "089",
             "087"
           ],
           "eans": [
-            "8594196450890",
             "8594196450876"
           ],
           "hex": "0066cc"
@@ -7485,11 +7421,9 @@
         {
           "name": "Metallic GREEN",
           "codes": [
-            "052",
             "051"
           ],
           "eans": [
-            "8594196450524",
             "8594196450517"
           ],
           "hex": "228b22"
@@ -7561,11 +7495,9 @@
         {
           "name": "Orange",
           "codes": [
-            "033",
             "012"
           ],
           "eans": [
-            "8594196450333",
             "8594196450128"
           ],
           "hex": "ff8c00"
@@ -7600,11 +7532,9 @@
         {
           "name": "Pastel BLUE",
           "codes": [
-            "028",
             "007"
           ],
           "eans": [
-            "8594196450289",
             "8594196450074"
           ],
           "hex": "0066cc"
@@ -7676,11 +7606,9 @@
         {
           "name": "Purple",
           "codes": [
-            "043",
             "004"
           ],
           "eans": [
-            "8594196450432",
             "8594196450043"
           ],
           "hex": "800080"
@@ -7715,11 +7643,9 @@
         {
           "name": "Rubin RED",
           "codes": [
-            "032",
             "011"
           ],
           "eans": [
-            "8594196450326",
             "8594196450111"
           ],
           "hex": "cc0000"
@@ -7791,11 +7717,9 @@
         {
           "name": "SATIN PLA Sky BLUE",
           "codes": [
-            "068",
             "058"
           ],
           "eans": [
-            "8594196450685",
             "8594196450586"
           ],
           "hex": "0066cc"
@@ -7830,11 +7754,9 @@
         {
           "name": "SATIN PLA Spring GREEN",
           "codes": [
-            "069",
             "059"
           ],
           "eans": [
-            "8594196450692",
             "8594196450593"
           ],
           "hex": "228b22"
@@ -7869,11 +7791,9 @@
         {
           "name": "SATIN PLA Violet",
           "codes": [
-            "070",
             "060"
           ],
           "eans": [
-            "8594196450708",
             "8594196450609"
           ],
           "hex": "8a2be2"
@@ -7908,11 +7828,9 @@
         {
           "name": "SATIN PLA Yellow",
           "codes": [
-            "071",
             "055"
           ],
           "eans": [
-            "8594196450715",
             "8594196450555"
           ],
           "hex": "ffff00"
@@ -8021,11 +7939,9 @@
         {
           "name": "Silver",
           "codes": [
-            "038",
             "024"
           ],
           "eans": [
-            "8594196450388",
             "8594196450241"
           ],
           "hex": "c0c0c0"
@@ -8059,12 +7975,6 @@
       "colors": [
         {
           "name": "Sunset GOLD",
-          "codes": [
-            "048"
-          ],
-          "eans": [
-            "8594196450487"
-          ],
           "hex": "daa520"
         }
       ],
@@ -8096,12 +8006,6 @@
       "colors": [
         {
           "name": "THERM PLA RED",
-          "codes": [
-            "546"
-          ],
-          "eans": [
-            "8594196455468"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -8134,11 +8038,9 @@
         {
           "name": "Turquoise BLUE",
           "codes": [
-            "090",
             "088"
           ],
           "eans": [
-            "8594196450906",
             "8594196450883"
           ],
           "hex": "0066cc"
@@ -8173,11 +8075,9 @@
         {
           "name": "White",
           "codes": [
-            "025",
             "002"
           ],
           "eans": [
-            "8594196450258",
             "8594196450029"
           ],
           "hex": "ffffff"
@@ -8211,12 +8111,6 @@
       "colors": [
         {
           "name": "XXL BLACK",
-          "codes": [
-            "046"
-          ],
-          "eans": [
-            "8594196450463"
-          ],
           "hex": "000000"
         }
       ],
@@ -8248,12 +8142,6 @@
       "colors": [
         {
           "name": "XXL Just BLACK",
-          "codes": [
-            "540"
-          ],
-          "eans": [
-            "8594196455406"
-          ],
           "hex": "000000"
         }
       ],
@@ -8285,12 +8173,6 @@
       "colors": [
         {
           "name": "XXL Just WHITE",
-          "codes": [
-            "539"
-          ],
-          "eans": [
-            "8594196455390"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -8322,12 +8204,6 @@
       "colors": [
         {
           "name": "XXL WHITE",
-          "codes": [
-            "045"
-          ],
-          "eans": [
-            "8594196450456"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -8360,11 +8236,9 @@
         {
           "name": "Yellow",
           "codes": [
-            "030",
             "009"
           ],
           "eans": [
-            "8594196450302",
             "8594196450098"
           ],
           "hex": "ffff00"
@@ -8398,13 +8272,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC GREEN BROWN",
-          "hex": "BA8960",
-          "codes": [
-            "094"
-          ],
-          "eans": [
-            "8594196450944"
-          ]
+          "hex": "BA8960"
         }
       ],
       "finish": "glossy"
@@ -8964,11 +8832,9 @@
           "name": "SATIN Peach RED",
           "hex": "FC496D",
           "codes": [
-            "066",
             "056"
           ],
           "eans": [
-            "8594196450661",
             "8594196450562"
           ]
         }
@@ -9001,13 +8867,7 @@
       "colors": [
         {
           "name": "THERM BLUE",
-          "hex": "DFDFD3",
-          "codes": [
-            "545"
-          ],
-          "eans": [
-            "8594196455451"
-          ]
+          "hex": "DFDFD3"
         }
       ],
       "finish": "glossy"
@@ -9099,12 +8959,6 @@
       "colors": [
         {
           "name": "5XL BLACK",
-          "codes": [
-            "065"
-          ],
-          "eans": [
-            "8594196450654"
-          ],
           "hex": "000000"
         }
       ],
@@ -9135,12 +8989,6 @@
       "colors": [
         {
           "name": "5XL WHITE",
-          "codes": [
-            "064"
-          ],
-          "eans": [
-            "8594196450647"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -9171,12 +9019,6 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SILVER",
-          "codes": [
-            "093"
-          ],
-          "eans": [
-            "8594196450937"
-          ],
           "hex": "c0c0c0"
         }
       ],
@@ -9207,12 +9049,6 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SPARKLE",
-          "codes": [
-            "092"
-          ],
-          "eans": [
-            "8594196450920"
-          ],
           "hex": "8a2be2"
         }
       ],
@@ -9243,14 +9079,6 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
-            "041",
-            "005"
-          ],
-          "eans": [
-            "8594196450418",
-            "8594196450050"
-          ],
           "hex": "000000"
         }
       ],
@@ -9281,14 +9109,6 @@
       "colors": [
         {
           "name": "BLACK STAR",
-          "codes": [
-            "063",
-            "061"
-          ],
-          "eans": [
-            "8594196450630",
-            "8594196450616"
-          ],
           "hex": "000000"
         }
       ],
@@ -9319,14 +9139,6 @@
       "colors": [
         {
           "name": "Chocolade Shine",
-          "codes": [
-            "042",
-            "014"
-          ],
-          "eans": [
-            "8594196450425",
-            "8594196450142"
-          ],
           "hex": "808080"
         }
       ],
@@ -9357,14 +9169,6 @@
       "colors": [
         {
           "name": "Cloudy Grey",
-          "codes": [
-            "021",
-            "016"
-          ],
-          "eans": [
-            "8594196450210",
-            "8594196450166"
-          ],
           "hex": "808080"
         }
       ],
@@ -9395,14 +9199,6 @@
       "colors": [
         {
           "name": "Cobalt BLUE",
-          "codes": [
-            "040",
-            "006"
-          ],
-          "eans": [
-            "8594196450401",
-            "8594196450067"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -9433,14 +9229,6 @@
       "colors": [
         {
           "name": "Copper BROWN",
-          "codes": [
-            "050",
-            "049"
-          ],
-          "eans": [
-            "8594196450500",
-            "8594196450494"
-          ],
           "hex": "8b4513"
         }
       ],
@@ -9471,14 +9259,6 @@
       "colors": [
         {
           "name": "Coral PINK",
-          "codes": [
-            "031",
-            "010"
-          ],
-          "eans": [
-            "8594196450319",
-            "8594196450104"
-          ],
           "hex": "ff69b4"
         }
       ],
@@ -9509,14 +9289,6 @@
       "colors": [
         {
           "name": "Creamy",
-          "codes": [
-            "019",
-            "091"
-          ],
-          "eans": [
-            "8594196450197",
-            "8594196450913"
-          ],
           "hex": "fffdd0"
         }
       ],
@@ -9547,12 +9319,6 @@
       "colors": [
         {
           "name": "Dark GREEN",
-          "codes": [
-            "023"
-          ],
-          "eans": [
-            "8594196450234"
-          ],
           "hex": "006400"
         }
       ],
@@ -9583,12 +9349,6 @@
       "colors": [
         {
           "name": "Eco TYRKYS",
-          "codes": [
-            "528"
-          ],
-          "eans": [
-            "8594196455284"
-          ],
           "hex": "808080"
         }
       ],
@@ -9619,14 +9379,6 @@
       "colors": [
         {
           "name": "Fresh MINT",
-          "codes": [
-            "044",
-            "015"
-          ],
-          "eans": [
-            "8594196450449",
-            "8594196450159"
-          ],
           "hex": "98ff98"
         }
       ],
@@ -9657,12 +9409,6 @@
       "colors": [
         {
           "name": "GREEN",
-          "codes": [
-            "037"
-          ],
-          "eans": [
-            "8594196450371"
-          ],
           "hex": "228b22"
         }
       ],
@@ -9693,12 +9439,6 @@
       "colors": [
         {
           "name": "GREEN Apple",
-          "codes": [
-            "018"
-          ],
-          "eans": [
-            "8594196450180"
-          ],
           "hex": "228b22"
         }
       ],
@@ -9729,12 +9469,6 @@
       "colors": [
         {
           "name": "Grey",
-          "codes": [
-            "026"
-          ],
-          "eans": [
-            "8594196450265"
-          ],
           "hex": "808080"
         }
       ],
@@ -9765,12 +9499,6 @@
       "colors": [
         {
           "name": "Just BLUE",
-          "codes": [
-            "537"
-          ],
-          "eans": [
-            "8594196455376"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -9801,12 +9529,6 @@
       "colors": [
         {
           "name": "Just BROWN",
-          "codes": [
-            "588"
-          ],
-          "eans": [
-            "8594196455888"
-          ],
           "hex": "8b4513"
         }
       ],
@@ -9837,12 +9559,6 @@
       "colors": [
         {
           "name": "Just GREY",
-          "codes": [
-            "542"
-          ],
-          "eans": [
-            "8594196455420"
-          ],
           "hex": "808080"
         }
       ],
@@ -9873,12 +9589,6 @@
       "colors": [
         {
           "name": "Just RED",
-          "codes": [
-            "534"
-          ],
-          "eans": [
-            "8594196455345"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -9909,12 +9619,6 @@
       "colors": [
         {
           "name": "Just YELLOW",
-          "codes": [
-            "532"
-          ],
-          "eans": [
-            "8594196455321"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -9945,14 +9649,6 @@
       "colors": [
         {
           "name": "Lemon Drop",
-          "codes": [
-            "029",
-            "008"
-          ],
-          "eans": [
-            "8594196450296",
-            "8594196450081"
-          ],
           "hex": "808080"
         }
       ],
@@ -9983,14 +9679,6 @@
       "colors": [
         {
           "name": "Light GREEN",
-          "codes": [
-            "035",
-            "017"
-          ],
-          "eans": [
-            "8594196450357",
-            "8594196450173"
-          ],
           "hex": "90ee90"
         }
       ],
@@ -10021,12 +9709,6 @@
       "colors": [
         {
           "name": "Low GREY",
-          "codes": [
-            "587"
-          ],
-          "eans": [
-            "8594196455871"
-          ],
           "hex": "808080"
         }
       ],
@@ -10057,14 +9739,6 @@
       "colors": [
         {
           "name": "MARBLE Bright",
-          "codes": [
-            "054",
-            "053"
-          ],
-          "eans": [
-            "8594196450548",
-            "8594196450531"
-          ],
           "hex": "f0f0f0"
         }
       ],
@@ -10095,12 +9769,6 @@
       "colors": [
         {
           "name": "May GREEN",
-          "codes": [
-            "535"
-          ],
-          "eans": [
-            "8594196455352"
-          ],
           "hex": "228b22"
         }
       ],
@@ -10131,12 +9799,6 @@
       "colors": [
         {
           "name": "Maya BLUE",
-          "codes": [
-            "536"
-          ],
-          "eans": [
-            "8594196455369"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -10167,14 +9829,6 @@
       "colors": [
         {
           "name": "Metallic BLUE",
-          "codes": [
-            "089",
-            "087"
-          ],
-          "eans": [
-            "8594196450890",
-            "8594196450876"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -10205,14 +9859,6 @@
       "colors": [
         {
           "name": "Metallic GREEN",
-          "codes": [
-            "052",
-            "051"
-          ],
-          "eans": [
-            "8594196450524",
-            "8594196450517"
-          ],
           "hex": "228b22"
         }
       ],
@@ -10243,12 +9889,6 @@
       "colors": [
         {
           "name": "Natural",
-          "codes": [
-            "001"
-          ],
-          "eans": [
-            "8594196450012"
-          ],
           "hex": "f5e6c8"
         }
       ],
@@ -10279,14 +9919,6 @@
       "colors": [
         {
           "name": "Orange",
-          "codes": [
-            "033",
-            "012"
-          ],
-          "eans": [
-            "8594196450333",
-            "8594196450128"
-          ],
           "hex": "ff8c00"
         }
       ],
@@ -10317,14 +9949,6 @@
       "colors": [
         {
           "name": "Pastel BLUE",
-          "codes": [
-            "028",
-            "007"
-          ],
-          "eans": [
-            "8594196450289",
-            "8594196450074"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -10355,12 +9979,6 @@
       "colors": [
         {
           "name": "Pumkin ORANGE",
-          "codes": [
-            "533"
-          ],
-          "eans": [
-            "8594196455338"
-          ],
           "hex": "ff8c00"
         }
       ],
@@ -10391,14 +10009,6 @@
       "colors": [
         {
           "name": "Purple",
-          "codes": [
-            "043",
-            "004"
-          ],
-          "eans": [
-            "8594196450432",
-            "8594196450043"
-          ],
           "hex": "800080"
         }
       ],
@@ -10429,14 +10039,6 @@
       "colors": [
         {
           "name": "Rubin RED",
-          "codes": [
-            "032",
-            "011"
-          ],
-          "eans": [
-            "8594196450326",
-            "8594196450111"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -10467,12 +10069,6 @@
       "colors": [
         {
           "name": "SATIN PLA Princess PINK",
-          "codes": [
-            "057"
-          ],
-          "eans": [
-            "8594196450579"
-          ],
           "hex": "ff69b4"
         }
       ],
@@ -10503,14 +10099,6 @@
       "colors": [
         {
           "name": "SATIN PLA Sky BLUE",
-          "codes": [
-            "068",
-            "058"
-          ],
-          "eans": [
-            "8594196450685",
-            "8594196450586"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -10541,14 +10129,6 @@
       "colors": [
         {
           "name": "SATIN PLA Spring GREEN",
-          "codes": [
-            "069",
-            "059"
-          ],
-          "eans": [
-            "8594196450692",
-            "8594196450593"
-          ],
           "hex": "228b22"
         }
       ],
@@ -10579,14 +10159,6 @@
       "colors": [
         {
           "name": "SATIN PLA Violet",
-          "codes": [
-            "070",
-            "060"
-          ],
-          "eans": [
-            "8594196450708",
-            "8594196450609"
-          ],
           "hex": "8a2be2"
         }
       ],
@@ -10617,14 +10189,6 @@
       "colors": [
         {
           "name": "SATIN PLA Yellow",
-          "codes": [
-            "071",
-            "055"
-          ],
-          "eans": [
-            "8594196450715",
-            "8594196450555"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -10655,12 +10219,6 @@
       "colors": [
         {
           "name": "SILK PLA COPPER",
-          "codes": [
-            "592"
-          ],
-          "eans": [
-            "8594196455925"
-          ],
           "hex": "b87333"
         }
       ],
@@ -10691,12 +10249,6 @@
       "colors": [
         {
           "name": "SILK PLA OLD GOLD",
-          "codes": [
-            "582"
-          ],
-          "eans": [
-            "8594196455826"
-          ],
           "hex": "daa520"
         }
       ],
@@ -10727,14 +10279,6 @@
       "colors": [
         {
           "name": "Silver",
-          "codes": [
-            "038",
-            "024"
-          ],
-          "eans": [
-            "8594196450388",
-            "8594196450241"
-          ],
           "hex": "c0c0c0"
         }
       ],
@@ -10765,12 +10309,6 @@
       "colors": [
         {
           "name": "Sunset GOLD",
-          "codes": [
-            "048"
-          ],
-          "eans": [
-            "8594196450487"
-          ],
           "hex": "daa520"
         }
       ],
@@ -10801,12 +10339,6 @@
       "colors": [
         {
           "name": "THERM PLA RED",
-          "codes": [
-            "546"
-          ],
-          "eans": [
-            "8594196455468"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -10837,14 +10369,6 @@
       "colors": [
         {
           "name": "Turquoise BLUE",
-          "codes": [
-            "090",
-            "088"
-          ],
-          "eans": [
-            "8594196450906",
-            "8594196450883"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -10875,14 +10399,6 @@
       "colors": [
         {
           "name": "White",
-          "codes": [
-            "025",
-            "002"
-          ],
-          "eans": [
-            "8594196450258",
-            "8594196450029"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -10913,12 +10429,6 @@
       "colors": [
         {
           "name": "XXL BLACK",
-          "codes": [
-            "046"
-          ],
-          "eans": [
-            "8594196450463"
-          ],
           "hex": "000000"
         }
       ],
@@ -11021,12 +10531,6 @@
       "colors": [
         {
           "name": "XXL WHITE",
-          "codes": [
-            "045"
-          ],
-          "eans": [
-            "8594196450456"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -11057,14 +10561,6 @@
       "colors": [
         {
           "name": "Yellow",
-          "codes": [
-            "030",
-            "009"
-          ],
-          "eans": [
-            "8594196450302",
-            "8594196450098"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -11095,13 +10591,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC GREEN BROWN",
-          "hex": "BA8960",
-          "codes": [
-            "094"
-          ],
-          "eans": [
-            "8594196450944"
-          ]
+          "hex": "BA8960"
         }
       ],
       "finish": "glossy"
@@ -11641,15 +11131,7 @@
       "colors": [
         {
           "name": "SATIN Peach RED",
-          "hex": "FC496D",
-          "codes": [
-            "066",
-            "056"
-          ],
-          "eans": [
-            "8594196450661",
-            "8594196450562"
-          ]
+          "hex": "FC496D"
         }
       ],
       "finish": "glossy"
@@ -11679,13 +11161,7 @@
       "colors": [
         {
           "name": "THERM BLUE",
-          "hex": "DFDFD3",
-          "codes": [
-            "545"
-          ],
-          "eans": [
-            "8594196455451"
-          ]
+          "hex": "DFDFD3"
         }
       ],
       "finish": "glossy"
@@ -11775,12 +11251,6 @@
       "colors": [
         {
           "name": "5XL BLACK",
-          "codes": [
-            "065"
-          ],
-          "eans": [
-            "8594196450654"
-          ],
           "hex": "000000"
         }
       ],
@@ -11811,12 +11281,6 @@
       "colors": [
         {
           "name": "5XL WHITE",
-          "codes": [
-            "064"
-          ],
-          "eans": [
-            "8594196450647"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -11847,12 +11311,6 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SILVER",
-          "codes": [
-            "093"
-          ],
-          "eans": [
-            "8594196450937"
-          ],
           "hex": "c0c0c0"
         }
       ],
@@ -11883,12 +11341,6 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SPARKLE",
-          "codes": [
-            "092"
-          ],
-          "eans": [
-            "8594196450920"
-          ],
           "hex": "8a2be2"
         }
       ],
@@ -11919,14 +11371,6 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
-            "041",
-            "005"
-          ],
-          "eans": [
-            "8594196450418",
-            "8594196450050"
-          ],
           "hex": "000000"
         }
       ],
@@ -11957,14 +11401,6 @@
       "colors": [
         {
           "name": "BLACK STAR",
-          "codes": [
-            "063",
-            "061"
-          ],
-          "eans": [
-            "8594196450630",
-            "8594196450616"
-          ],
           "hex": "000000"
         }
       ],
@@ -11995,14 +11431,6 @@
       "colors": [
         {
           "name": "Chocolade Shine",
-          "codes": [
-            "042",
-            "014"
-          ],
-          "eans": [
-            "8594196450425",
-            "8594196450142"
-          ],
           "hex": "808080"
         }
       ],
@@ -12033,14 +11461,6 @@
       "colors": [
         {
           "name": "Cloudy Grey",
-          "codes": [
-            "021",
-            "016"
-          ],
-          "eans": [
-            "8594196450210",
-            "8594196450166"
-          ],
           "hex": "808080"
         }
       ],
@@ -12071,14 +11491,6 @@
       "colors": [
         {
           "name": "Cobalt BLUE",
-          "codes": [
-            "040",
-            "006"
-          ],
-          "eans": [
-            "8594196450401",
-            "8594196450067"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -12109,14 +11521,6 @@
       "colors": [
         {
           "name": "Copper BROWN",
-          "codes": [
-            "050",
-            "049"
-          ],
-          "eans": [
-            "8594196450500",
-            "8594196450494"
-          ],
           "hex": "8b4513"
         }
       ],
@@ -12147,14 +11551,6 @@
       "colors": [
         {
           "name": "Coral PINK",
-          "codes": [
-            "031",
-            "010"
-          ],
-          "eans": [
-            "8594196450319",
-            "8594196450104"
-          ],
           "hex": "ff69b4"
         }
       ],
@@ -12185,14 +11581,6 @@
       "colors": [
         {
           "name": "Creamy",
-          "codes": [
-            "019",
-            "091"
-          ],
-          "eans": [
-            "8594196450197",
-            "8594196450913"
-          ],
           "hex": "fffdd0"
         }
       ],
@@ -12223,12 +11611,6 @@
       "colors": [
         {
           "name": "Dark GREEN",
-          "codes": [
-            "023"
-          ],
-          "eans": [
-            "8594196450234"
-          ],
           "hex": "006400"
         }
       ],
@@ -12259,12 +11641,6 @@
       "colors": [
         {
           "name": "Eco TYRKYS",
-          "codes": [
-            "528"
-          ],
-          "eans": [
-            "8594196455284"
-          ],
           "hex": "808080"
         }
       ],
@@ -12295,14 +11671,6 @@
       "colors": [
         {
           "name": "Fresh MINT",
-          "codes": [
-            "044",
-            "015"
-          ],
-          "eans": [
-            "8594196450449",
-            "8594196450159"
-          ],
           "hex": "98ff98"
         }
       ],
@@ -12333,12 +11701,6 @@
       "colors": [
         {
           "name": "GREEN",
-          "codes": [
-            "037"
-          ],
-          "eans": [
-            "8594196450371"
-          ],
           "hex": "228b22"
         }
       ],
@@ -12369,12 +11731,6 @@
       "colors": [
         {
           "name": "GREEN Apple",
-          "codes": [
-            "018"
-          ],
-          "eans": [
-            "8594196450180"
-          ],
           "hex": "228b22"
         }
       ],
@@ -12405,12 +11761,6 @@
       "colors": [
         {
           "name": "Grey",
-          "codes": [
-            "026"
-          ],
-          "eans": [
-            "8594196450265"
-          ],
           "hex": "808080"
         }
       ],
@@ -12441,12 +11791,6 @@
       "colors": [
         {
           "name": "Just BLUE",
-          "codes": [
-            "537"
-          ],
-          "eans": [
-            "8594196455376"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -12477,12 +11821,6 @@
       "colors": [
         {
           "name": "Just BROWN",
-          "codes": [
-            "588"
-          ],
-          "eans": [
-            "8594196455888"
-          ],
           "hex": "8b4513"
         }
       ],
@@ -12513,12 +11851,6 @@
       "colors": [
         {
           "name": "Just GREY",
-          "codes": [
-            "542"
-          ],
-          "eans": [
-            "8594196455420"
-          ],
           "hex": "808080"
         }
       ],
@@ -12549,12 +11881,6 @@
       "colors": [
         {
           "name": "Just RED",
-          "codes": [
-            "534"
-          ],
-          "eans": [
-            "8594196455345"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -12585,12 +11911,6 @@
       "colors": [
         {
           "name": "Just YELLOW",
-          "codes": [
-            "532"
-          ],
-          "eans": [
-            "8594196455321"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -12621,14 +11941,6 @@
       "colors": [
         {
           "name": "Lemon Drop",
-          "codes": [
-            "029",
-            "008"
-          ],
-          "eans": [
-            "8594196450296",
-            "8594196450081"
-          ],
           "hex": "808080"
         }
       ],
@@ -12659,14 +11971,6 @@
       "colors": [
         {
           "name": "Light GREEN",
-          "codes": [
-            "035",
-            "017"
-          ],
-          "eans": [
-            "8594196450357",
-            "8594196450173"
-          ],
           "hex": "90ee90"
         }
       ],
@@ -12697,12 +12001,6 @@
       "colors": [
         {
           "name": "Low GREY",
-          "codes": [
-            "587"
-          ],
-          "eans": [
-            "8594196455871"
-          ],
           "hex": "808080"
         }
       ],
@@ -12733,14 +12031,6 @@
       "colors": [
         {
           "name": "MARBLE Bright",
-          "codes": [
-            "054",
-            "053"
-          ],
-          "eans": [
-            "8594196450548",
-            "8594196450531"
-          ],
           "hex": "f0f0f0"
         }
       ],
@@ -12771,12 +12061,6 @@
       "colors": [
         {
           "name": "May GREEN",
-          "codes": [
-            "535"
-          ],
-          "eans": [
-            "8594196455352"
-          ],
           "hex": "228b22"
         }
       ],
@@ -12807,12 +12091,6 @@
       "colors": [
         {
           "name": "Maya BLUE",
-          "codes": [
-            "536"
-          ],
-          "eans": [
-            "8594196455369"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -12843,14 +12121,6 @@
       "colors": [
         {
           "name": "Metallic BLUE",
-          "codes": [
-            "089",
-            "087"
-          ],
-          "eans": [
-            "8594196450890",
-            "8594196450876"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -12881,14 +12151,6 @@
       "colors": [
         {
           "name": "Metallic GREEN",
-          "codes": [
-            "052",
-            "051"
-          ],
-          "eans": [
-            "8594196450524",
-            "8594196450517"
-          ],
           "hex": "228b22"
         }
       ],
@@ -12919,12 +12181,6 @@
       "colors": [
         {
           "name": "Natural",
-          "codes": [
-            "001"
-          ],
-          "eans": [
-            "8594196450012"
-          ],
           "hex": "f5e6c8"
         }
       ],
@@ -12955,14 +12211,6 @@
       "colors": [
         {
           "name": "Orange",
-          "codes": [
-            "033",
-            "012"
-          ],
-          "eans": [
-            "8594196450333",
-            "8594196450128"
-          ],
           "hex": "ff8c00"
         }
       ],
@@ -12993,14 +12241,6 @@
       "colors": [
         {
           "name": "Pastel BLUE",
-          "codes": [
-            "028",
-            "007"
-          ],
-          "eans": [
-            "8594196450289",
-            "8594196450074"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -13031,12 +12271,6 @@
       "colors": [
         {
           "name": "Pumkin ORANGE",
-          "codes": [
-            "533"
-          ],
-          "eans": [
-            "8594196455338"
-          ],
           "hex": "ff8c00"
         }
       ],
@@ -13067,14 +12301,6 @@
       "colors": [
         {
           "name": "Purple",
-          "codes": [
-            "043",
-            "004"
-          ],
-          "eans": [
-            "8594196450432",
-            "8594196450043"
-          ],
           "hex": "800080"
         }
       ],
@@ -13105,14 +12331,6 @@
       "colors": [
         {
           "name": "Rubin RED",
-          "codes": [
-            "032",
-            "011"
-          ],
-          "eans": [
-            "8594196450326",
-            "8594196450111"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -13143,12 +12361,6 @@
       "colors": [
         {
           "name": "SATIN PLA Princess PINK",
-          "codes": [
-            "057"
-          ],
-          "eans": [
-            "8594196450579"
-          ],
           "hex": "ff69b4"
         }
       ],
@@ -13179,14 +12391,6 @@
       "colors": [
         {
           "name": "SATIN PLA Sky BLUE",
-          "codes": [
-            "068",
-            "058"
-          ],
-          "eans": [
-            "8594196450685",
-            "8594196450586"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -13217,14 +12421,6 @@
       "colors": [
         {
           "name": "SATIN PLA Spring GREEN",
-          "codes": [
-            "069",
-            "059"
-          ],
-          "eans": [
-            "8594196450692",
-            "8594196450593"
-          ],
           "hex": "228b22"
         }
       ],
@@ -13255,14 +12451,6 @@
       "colors": [
         {
           "name": "SATIN PLA Violet",
-          "codes": [
-            "070",
-            "060"
-          ],
-          "eans": [
-            "8594196450708",
-            "8594196450609"
-          ],
           "hex": "8a2be2"
         }
       ],
@@ -13293,14 +12481,6 @@
       "colors": [
         {
           "name": "SATIN PLA Yellow",
-          "codes": [
-            "071",
-            "055"
-          ],
-          "eans": [
-            "8594196450715",
-            "8594196450555"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -13331,12 +12511,6 @@
       "colors": [
         {
           "name": "SILK PLA COPPER",
-          "codes": [
-            "592"
-          ],
-          "eans": [
-            "8594196455925"
-          ],
           "hex": "b87333"
         }
       ],
@@ -13367,12 +12541,6 @@
       "colors": [
         {
           "name": "SILK PLA OLD GOLD",
-          "codes": [
-            "582"
-          ],
-          "eans": [
-            "8594196455826"
-          ],
           "hex": "daa520"
         }
       ],
@@ -13403,14 +12571,6 @@
       "colors": [
         {
           "name": "Silver",
-          "codes": [
-            "038",
-            "024"
-          ],
-          "eans": [
-            "8594196450388",
-            "8594196450241"
-          ],
           "hex": "c0c0c0"
         }
       ],
@@ -13441,12 +12601,6 @@
       "colors": [
         {
           "name": "Sunset GOLD",
-          "codes": [
-            "048"
-          ],
-          "eans": [
-            "8594196450487"
-          ],
           "hex": "daa520"
         }
       ],
@@ -13477,12 +12631,6 @@
       "colors": [
         {
           "name": "THERM PLA RED",
-          "codes": [
-            "546"
-          ],
-          "eans": [
-            "8594196455468"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -13513,14 +12661,6 @@
       "colors": [
         {
           "name": "Turquoise BLUE",
-          "codes": [
-            "090",
-            "088"
-          ],
-          "eans": [
-            "8594196450906",
-            "8594196450883"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -13551,14 +12691,6 @@
       "colors": [
         {
           "name": "White",
-          "codes": [
-            "025",
-            "002"
-          ],
-          "eans": [
-            "8594196450258",
-            "8594196450029"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -13625,12 +12757,6 @@
       "colors": [
         {
           "name": "XXL Just BLACK",
-          "codes": [
-            "540"
-          ],
-          "eans": [
-            "8594196455406"
-          ],
           "hex": "000000"
         }
       ],
@@ -13661,12 +12787,6 @@
       "colors": [
         {
           "name": "XXL Just WHITE",
-          "codes": [
-            "539"
-          ],
-          "eans": [
-            "8594196455390"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -13733,14 +12853,6 @@
       "colors": [
         {
           "name": "Yellow",
-          "codes": [
-            "030",
-            "009"
-          ],
-          "eans": [
-            "8594196450302",
-            "8594196450098"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -13771,13 +12883,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC GREEN BROWN",
-          "hex": "BA8960",
-          "codes": [
-            "094"
-          ],
-          "eans": [
-            "8594196450944"
-          ]
+          "hex": "BA8960"
         }
       ],
       "finish": "glossy"
@@ -14317,15 +13423,7 @@
       "colors": [
         {
           "name": "SATIN Peach RED",
-          "hex": "FC496D",
-          "codes": [
-            "066",
-            "056"
-          ],
-          "eans": [
-            "8594196450661",
-            "8594196450562"
-          ]
+          "hex": "FC496D"
         }
       ],
       "finish": "glossy"
@@ -14355,13 +13453,7 @@
       "colors": [
         {
           "name": "THERM BLUE",
-          "hex": "DFDFD3",
-          "codes": [
-            "545"
-          ],
-          "eans": [
-            "8594196455451"
-          ]
+          "hex": "DFDFD3"
         }
       ],
       "finish": "glossy"
@@ -14523,12 +13615,6 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SILVER",
-          "codes": [
-            "093"
-          ],
-          "eans": [
-            "8594196450937"
-          ],
           "hex": "c0c0c0"
         }
       ],
@@ -14559,12 +13645,6 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC PLA VIOLET SPARKLE",
-          "codes": [
-            "092"
-          ],
-          "eans": [
-            "8594196450920"
-          ],
           "hex": "8a2be2"
         }
       ],
@@ -14595,14 +13675,6 @@
       "colors": [
         {
           "name": "Black",
-          "codes": [
-            "041",
-            "005"
-          ],
-          "eans": [
-            "8594196450418",
-            "8594196450050"
-          ],
           "hex": "000000"
         }
       ],
@@ -14633,14 +13705,6 @@
       "colors": [
         {
           "name": "BLACK STAR",
-          "codes": [
-            "063",
-            "061"
-          ],
-          "eans": [
-            "8594196450630",
-            "8594196450616"
-          ],
           "hex": "000000"
         }
       ],
@@ -14671,14 +13735,6 @@
       "colors": [
         {
           "name": "Chocolade Shine",
-          "codes": [
-            "042",
-            "014"
-          ],
-          "eans": [
-            "8594196450425",
-            "8594196450142"
-          ],
           "hex": "808080"
         }
       ],
@@ -14709,14 +13765,6 @@
       "colors": [
         {
           "name": "Cloudy Grey",
-          "codes": [
-            "021",
-            "016"
-          ],
-          "eans": [
-            "8594196450210",
-            "8594196450166"
-          ],
           "hex": "808080"
         }
       ],
@@ -14747,14 +13795,6 @@
       "colors": [
         {
           "name": "Cobalt BLUE",
-          "codes": [
-            "040",
-            "006"
-          ],
-          "eans": [
-            "8594196450401",
-            "8594196450067"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -14785,14 +13825,6 @@
       "colors": [
         {
           "name": "Copper BROWN",
-          "codes": [
-            "050",
-            "049"
-          ],
-          "eans": [
-            "8594196450500",
-            "8594196450494"
-          ],
           "hex": "8b4513"
         }
       ],
@@ -14823,14 +13855,6 @@
       "colors": [
         {
           "name": "Coral PINK",
-          "codes": [
-            "031",
-            "010"
-          ],
-          "eans": [
-            "8594196450319",
-            "8594196450104"
-          ],
           "hex": "ff69b4"
         }
       ],
@@ -14861,14 +13885,6 @@
       "colors": [
         {
           "name": "Creamy",
-          "codes": [
-            "019",
-            "091"
-          ],
-          "eans": [
-            "8594196450197",
-            "8594196450913"
-          ],
           "hex": "fffdd0"
         }
       ],
@@ -14899,12 +13915,6 @@
       "colors": [
         {
           "name": "Dark GREEN",
-          "codes": [
-            "023"
-          ],
-          "eans": [
-            "8594196450234"
-          ],
           "hex": "006400"
         }
       ],
@@ -14935,12 +13945,6 @@
       "colors": [
         {
           "name": "Eco TYRKYS",
-          "codes": [
-            "528"
-          ],
-          "eans": [
-            "8594196455284"
-          ],
           "hex": "808080"
         }
       ],
@@ -14971,14 +13975,6 @@
       "colors": [
         {
           "name": "Fresh MINT",
-          "codes": [
-            "044",
-            "015"
-          ],
-          "eans": [
-            "8594196450449",
-            "8594196450159"
-          ],
           "hex": "98ff98"
         }
       ],
@@ -15009,12 +14005,6 @@
       "colors": [
         {
           "name": "GREEN",
-          "codes": [
-            "037"
-          ],
-          "eans": [
-            "8594196450371"
-          ],
           "hex": "228b22"
         }
       ],
@@ -15045,12 +14035,6 @@
       "colors": [
         {
           "name": "GREEN Apple",
-          "codes": [
-            "018"
-          ],
-          "eans": [
-            "8594196450180"
-          ],
           "hex": "228b22"
         }
       ],
@@ -15081,12 +14065,6 @@
       "colors": [
         {
           "name": "Grey",
-          "codes": [
-            "026"
-          ],
-          "eans": [
-            "8594196450265"
-          ],
           "hex": "808080"
         }
       ],
@@ -15117,12 +14095,6 @@
       "colors": [
         {
           "name": "Just BLUE",
-          "codes": [
-            "537"
-          ],
-          "eans": [
-            "8594196455376"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -15153,12 +14125,6 @@
       "colors": [
         {
           "name": "Just BROWN",
-          "codes": [
-            "588"
-          ],
-          "eans": [
-            "8594196455888"
-          ],
           "hex": "8b4513"
         }
       ],
@@ -15189,12 +14155,6 @@
       "colors": [
         {
           "name": "Just GREY",
-          "codes": [
-            "542"
-          ],
-          "eans": [
-            "8594196455420"
-          ],
           "hex": "808080"
         }
       ],
@@ -15225,12 +14185,6 @@
       "colors": [
         {
           "name": "Just RED",
-          "codes": [
-            "534"
-          ],
-          "eans": [
-            "8594196455345"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -15261,12 +14215,6 @@
       "colors": [
         {
           "name": "Just YELLOW",
-          "codes": [
-            "532"
-          ],
-          "eans": [
-            "8594196455321"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -15297,14 +14245,6 @@
       "colors": [
         {
           "name": "Lemon Drop",
-          "codes": [
-            "029",
-            "008"
-          ],
-          "eans": [
-            "8594196450296",
-            "8594196450081"
-          ],
           "hex": "808080"
         }
       ],
@@ -15335,14 +14275,6 @@
       "colors": [
         {
           "name": "Light GREEN",
-          "codes": [
-            "035",
-            "017"
-          ],
-          "eans": [
-            "8594196450357",
-            "8594196450173"
-          ],
           "hex": "90ee90"
         }
       ],
@@ -15373,12 +14305,6 @@
       "colors": [
         {
           "name": "Low GREY",
-          "codes": [
-            "587"
-          ],
-          "eans": [
-            "8594196455871"
-          ],
           "hex": "808080"
         }
       ],
@@ -15409,14 +14335,6 @@
       "colors": [
         {
           "name": "MARBLE Bright",
-          "codes": [
-            "054",
-            "053"
-          ],
-          "eans": [
-            "8594196450548",
-            "8594196450531"
-          ],
           "hex": "f0f0f0"
         }
       ],
@@ -15447,12 +14365,6 @@
       "colors": [
         {
           "name": "May GREEN",
-          "codes": [
-            "535"
-          ],
-          "eans": [
-            "8594196455352"
-          ],
           "hex": "228b22"
         }
       ],
@@ -15483,12 +14395,6 @@
       "colors": [
         {
           "name": "Maya BLUE",
-          "codes": [
-            "536"
-          ],
-          "eans": [
-            "8594196455369"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -15519,14 +14425,6 @@
       "colors": [
         {
           "name": "Metallic BLUE",
-          "codes": [
-            "089",
-            "087"
-          ],
-          "eans": [
-            "8594196450890",
-            "8594196450876"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -15557,14 +14455,6 @@
       "colors": [
         {
           "name": "Metallic GREEN",
-          "codes": [
-            "052",
-            "051"
-          ],
-          "eans": [
-            "8594196450524",
-            "8594196450517"
-          ],
           "hex": "228b22"
         }
       ],
@@ -15595,12 +14485,6 @@
       "colors": [
         {
           "name": "Natural",
-          "codes": [
-            "001"
-          ],
-          "eans": [
-            "8594196450012"
-          ],
           "hex": "f5e6c8"
         }
       ],
@@ -15631,14 +14515,6 @@
       "colors": [
         {
           "name": "Orange",
-          "codes": [
-            "033",
-            "012"
-          ],
-          "eans": [
-            "8594196450333",
-            "8594196450128"
-          ],
           "hex": "ff8c00"
         }
       ],
@@ -15669,14 +14545,6 @@
       "colors": [
         {
           "name": "Pastel BLUE",
-          "codes": [
-            "028",
-            "007"
-          ],
-          "eans": [
-            "8594196450289",
-            "8594196450074"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -15707,12 +14575,6 @@
       "colors": [
         {
           "name": "Pumkin ORANGE",
-          "codes": [
-            "533"
-          ],
-          "eans": [
-            "8594196455338"
-          ],
           "hex": "ff8c00"
         }
       ],
@@ -15743,14 +14605,6 @@
       "colors": [
         {
           "name": "Purple",
-          "codes": [
-            "043",
-            "004"
-          ],
-          "eans": [
-            "8594196450432",
-            "8594196450043"
-          ],
           "hex": "800080"
         }
       ],
@@ -15781,14 +14635,6 @@
       "colors": [
         {
           "name": "Rubin RED",
-          "codes": [
-            "032",
-            "011"
-          ],
-          "eans": [
-            "8594196450326",
-            "8594196450111"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -15819,12 +14665,6 @@
       "colors": [
         {
           "name": "SATIN PLA Princess PINK",
-          "codes": [
-            "057"
-          ],
-          "eans": [
-            "8594196450579"
-          ],
           "hex": "ff69b4"
         }
       ],
@@ -15855,14 +14695,6 @@
       "colors": [
         {
           "name": "SATIN PLA Sky BLUE",
-          "codes": [
-            "068",
-            "058"
-          ],
-          "eans": [
-            "8594196450685",
-            "8594196450586"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -15893,14 +14725,6 @@
       "colors": [
         {
           "name": "SATIN PLA Spring GREEN",
-          "codes": [
-            "069",
-            "059"
-          ],
-          "eans": [
-            "8594196450692",
-            "8594196450593"
-          ],
           "hex": "228b22"
         }
       ],
@@ -15931,14 +14755,6 @@
       "colors": [
         {
           "name": "SATIN PLA Violet",
-          "codes": [
-            "070",
-            "060"
-          ],
-          "eans": [
-            "8594196450708",
-            "8594196450609"
-          ],
           "hex": "8a2be2"
         }
       ],
@@ -15969,14 +14785,6 @@
       "colors": [
         {
           "name": "SATIN PLA Yellow",
-          "codes": [
-            "071",
-            "055"
-          ],
-          "eans": [
-            "8594196450715",
-            "8594196450555"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -16007,12 +14815,6 @@
       "colors": [
         {
           "name": "SILK PLA COPPER",
-          "codes": [
-            "592"
-          ],
-          "eans": [
-            "8594196455925"
-          ],
           "hex": "b87333"
         }
       ],
@@ -16043,12 +14845,6 @@
       "colors": [
         {
           "name": "SILK PLA OLD GOLD",
-          "codes": [
-            "582"
-          ],
-          "eans": [
-            "8594196455826"
-          ],
           "hex": "daa520"
         }
       ],
@@ -16079,14 +14875,6 @@
       "colors": [
         {
           "name": "Silver",
-          "codes": [
-            "038",
-            "024"
-          ],
-          "eans": [
-            "8594196450388",
-            "8594196450241"
-          ],
           "hex": "c0c0c0"
         }
       ],
@@ -16117,12 +14905,6 @@
       "colors": [
         {
           "name": "Sunset GOLD",
-          "codes": [
-            "048"
-          ],
-          "eans": [
-            "8594196450487"
-          ],
           "hex": "daa520"
         }
       ],
@@ -16153,12 +14935,6 @@
       "colors": [
         {
           "name": "THERM PLA RED",
-          "codes": [
-            "546"
-          ],
-          "eans": [
-            "8594196455468"
-          ],
           "hex": "cc0000"
         }
       ],
@@ -16189,14 +14965,6 @@
       "colors": [
         {
           "name": "Turquoise BLUE",
-          "codes": [
-            "090",
-            "088"
-          ],
-          "eans": [
-            "8594196450906",
-            "8594196450883"
-          ],
           "hex": "0066cc"
         }
       ],
@@ -16227,14 +14995,6 @@
       "colors": [
         {
           "name": "White",
-          "codes": [
-            "025",
-            "002"
-          ],
-          "eans": [
-            "8594196450258",
-            "8594196450029"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -16265,12 +15025,6 @@
       "colors": [
         {
           "name": "XXL BLACK",
-          "codes": [
-            "046"
-          ],
-          "eans": [
-            "8594196450463"
-          ],
           "hex": "000000"
         }
       ],
@@ -16301,12 +15055,6 @@
       "colors": [
         {
           "name": "XXL Just BLACK",
-          "codes": [
-            "540"
-          ],
-          "eans": [
-            "8594196455406"
-          ],
           "hex": "000000"
         }
       ],
@@ -16337,12 +15085,6 @@
       "colors": [
         {
           "name": "XXL Just WHITE",
-          "codes": [
-            "539"
-          ],
-          "eans": [
-            "8594196455390"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -16373,12 +15115,6 @@
       "colors": [
         {
           "name": "XXL WHITE",
-          "codes": [
-            "045"
-          ],
-          "eans": [
-            "8594196450456"
-          ],
           "hex": "ffffff"
         }
       ],
@@ -16409,14 +15145,6 @@
       "colors": [
         {
           "name": "Yellow",
-          "codes": [
-            "030",
-            "009"
-          ],
-          "eans": [
-            "8594196450302",
-            "8594196450098"
-          ],
           "hex": "ffff00"
         }
       ],
@@ -16447,13 +15175,7 @@
       "colors": [
         {
           "name": "BICOLOR METALLIC GREEN BROWN",
-          "hex": "BA8960",
-          "codes": [
-            "094"
-          ],
-          "eans": [
-            "8594196450944"
-          ]
+          "hex": "BA8960"
         }
       ],
       "finish": "glossy"
@@ -16993,15 +15715,7 @@
       "colors": [
         {
           "name": "SATIN Peach RED",
-          "hex": "FC496D",
-          "codes": [
-            "066",
-            "056"
-          ],
-          "eans": [
-            "8594196450661",
-            "8594196450562"
-          ]
+          "hex": "FC496D"
         }
       ],
       "finish": "glossy"
@@ -17031,13 +15745,7 @@
       "colors": [
         {
           "name": "THERM BLUE",
-          "hex": "DFDFD3",
-          "codes": [
-            "545"
-          ],
-          "eans": [
-            "8594196455451"
-          ]
+          "hex": "DFDFD3"
         }
       ],
       "finish": "glossy"
@@ -17193,32 +15901,14 @@
       "colors": [
         {
           "name": "BLACK Volkano",
-          "codes": [
-            "432"
-          ],
-          "eans": [
-            "8594196454324"
-          ],
           "hex": "000000"
         },
         {
           "name": "Dark GREY",
-          "codes": [
-            "433"
-          ],
-          "eans": [
-            "8594196454331"
-          ],
           "hex": "808080"
         },
         {
           "name": "WHITE",
-          "codes": [
-            "431"
-          ],
-          "eans": [
-            "8594196454317"
-          ],
           "hex": "ffffff"
         }
       ]
@@ -17627,6 +16317,63 @@
         70
       ],
       "country_of_origin": "CZ"
+    },
+    {
+      "name": "REFILL ASA {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 850,
+          "is_refill": true
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        80,
+        120
+      ],
+      "country_of_origin": "CZ",
+      "tds_url": "https://www.materialpro3d.sk/user/related_files/data_sheet_asa.pdf",
+      "sds_url": "https://www.materialpro3d.sk/user/related_files/sds_asa-6.pdf",
+      "colors": [
+        {
+          "name": "BLACK Volkano",
+          "codes": [
+            "432"
+          ],
+          "eans": [
+            "8594196454324"
+          ],
+          "hex": "000000"
+        },
+        {
+          "name": "Dark GREY",
+          "codes": [
+            "433"
+          ],
+          "eans": [
+            "8594196454331"
+          ],
+          "hex": "808080"
+        },
+        {
+          "name": "WHITE",
+          "codes": [
+            "431"
+          ],
+          "eans": [
+            "8594196454317"
+          ],
+          "hex": "ffffff"
+        }
+      ]
     }
   ]
 }
