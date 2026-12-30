@@ -377,6 +377,13 @@ def test_compiled_schema_refill_exceptions_are_limited_to_audited_ids():
     assert len(newly_verified) == 193
     assert not approved.intersection(newly_verified)
     approved.update(newly_verified)
+    with (root / "docs/audits/followup-2026-12-30-coils.csv").open(encoding="utf-8") as source:
+        coils = list(csv.DictReader(source))
+    ids = {entry["public_id"] for entry in coils}
+    assert len(ids) == len(coils) == 92
+    assert not approved.intersection(ids)
+    assert all(entry["source"].startswith("https://") and entry["reason"] for entry in coils)
+    approved.update(ids)
     assert set(rule["then"]["properties"]["id"]["anyOf"][1]["enum"]) == approved
     validate = jsonschema.Draft7Validator(rule).is_valid
     row = dict(is_refill=True, spool_type=None)
