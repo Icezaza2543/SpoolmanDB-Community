@@ -25,8 +25,8 @@ with its previous import and the current Community catalog. The initial checkpoi
 * Deletions, ID migrations, conflicting values and unsupported changes stay out of the patch.
   The job reports these under `held`. With only held changes the checkpoint stays put and no PR opens.
   A mixed batch publishes only safe rows. The merged [audit](audits/) records all decisions.
-  The [review queue](../contracts/donkie_pending.json) retains unresolved upstream IDs,
-  including the three holds from the December comparison. Subsequent changes to a held ID
+  The [review queue](../contracts/donkie_pending.json) retains unresolved upstream IDs.
+  See the [December decisions](audits/package-review-2026-12-30.md#donkie-review) for the initial three cases. Subsequent changes to a held ID
   require review. Resolve each entry in a reviewed PR by checking the source commit,
   documenting the decision and removing its key from `items`. Refresh the README snapshot.
   For an exclusively held batch, the unchanged checkpoint keeps it in the next comparison.

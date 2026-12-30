@@ -517,13 +517,62 @@
           "spool_weight": 155
         },
         {
+          "weight": 2000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        240,
+        270
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "HU",
+      "colors": [
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFFF00"
+        },
+        {
+          "name": "Green",
+          "hex": "008000"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        },
+        {
+          "name": "Blue",
+          "hex": "0000FF"
+        }
+      ]
+    },
+    {
+      "name": "Filatech ABS {color_name}",
+      "material": "ABS",
+      "density": 1.04,
+      "weights": [
+        {
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 225
-        },
-        {
-          "weight": 2000,
-          "spool_type": "plastic"
         }
       ],
       "diameters": [

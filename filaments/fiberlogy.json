@@ -1368,13 +1368,7 @@
       "colors": [
         {
           "name": "Beige",
-          "hex": "EADAC2",
-          "codes": [
-            "ABS-BEIGE-175-085"
-          ],
-          "eans": [
-            "5902560993820"
-          ]
+          "hex": "EADAC2"
         }
       ],
       "extruder_temp_range": [
@@ -1406,13 +1400,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "ABS-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560993837"
-          ]
+          "hex": "000000"
         }
       ],
       "extruder_temp_range": [
@@ -1444,13 +1432,7 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "0092BC",
-          "codes": [
-            "ABS-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560993844"
-          ]
+          "hex": "0092BC"
         }
       ],
       "extruder_temp_range": [
@@ -1482,13 +1464,7 @@
       "colors": [
         {
           "name": "Burgundy",
-          "hex": "AD0028",
-          "codes": [
-            "ABS-BURGUNDY-175-085"
-          ],
-          "eans": [
-            "5902560993899"
-          ]
+          "hex": "AD0028"
         }
       ],
       "extruder_temp_range": [
@@ -1750,13 +1726,7 @@
       "colors": [
         {
           "name": "Graphite",
-          "hex": "53565A",
-          "codes": [
-            "ABS-GRAPHITE-175-085"
-          ],
-          "eans": [
-            "5902560993882"
-          ]
+          "hex": "53565A"
         }
       ],
       "extruder_temp_range": [
@@ -1788,13 +1758,7 @@
       "colors": [
         {
           "name": "Gray",
-          "hex": "BBBCBC",
-          "codes": [
-            "ABS-GRAY-175-085"
-          ],
-          "eans": [
-            "5902560993813"
-          ]
+          "hex": "BBBCBC"
         }
       ],
       "extruder_temp_range": [
@@ -1826,13 +1790,7 @@
       "colors": [
         {
           "name": "Green",
-          "hex": "58C91B",
-          "codes": [
-            "ABS-GREEN-175-085"
-          ],
-          "eans": [
-            "5902560993912"
-          ]
+          "hex": "58C91B"
         }
       ],
       "extruder_temp_range": [
@@ -1864,13 +1822,7 @@
       "colors": [
         {
           "name": "Inox",
-          "hex": "969AA3",
-          "codes": [
-            "ABS-INOX-175-085"
-          ],
-          "eans": [
-            "5902560993974"
-          ]
+          "hex": "969AA3"
         }
       ],
       "extruder_temp_range": [
@@ -1934,13 +1886,7 @@
       "colors": [
         {
           "name": "Light Green",
-          "hex": "A7D500",
-          "codes": [
-            "ABS-LGREEN-175-085"
-          ],
-          "eans": [
-            "5902560993929"
-          ]
+          "hex": "A7D500"
         }
       ],
       "extruder_temp_range": [
@@ -1972,13 +1918,7 @@
       "colors": [
         {
           "name": "Navy Blue",
-          "hex": "0E21AE",
-          "codes": [
-            "ABS-NBLUE-175-085"
-          ],
-          "eans": [
-            "5902560993905"
-          ]
+          "hex": "0E21AE"
         }
       ],
       "extruder_temp_range": [
@@ -2010,13 +1950,7 @@
       "colors": [
         {
           "name": "Onyx",
-          "hex": "262626",
-          "codes": [
-            "ABS-ONYX-175-085"
-          ],
-          "eans": [
-            "5902560993981"
-          ]
+          "hex": "262626"
         }
       ],
       "extruder_temp_range": [
@@ -2048,13 +1982,7 @@
       "colors": [
         {
           "name": "Orange",
-          "hex": "F67405",
-          "codes": [
-            "ABS-ORANGE-175-085"
-          ],
-          "eans": [
-            "5902560993936"
-          ]
+          "hex": "F67405"
         }
       ],
       "extruder_temp_range": [
@@ -2150,13 +2078,7 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "FF0000",
-          "codes": [
-            "ABS-RED-175-085"
-          ],
-          "eans": [
-            "5902560993868"
-          ]
+          "hex": "FF0000"
         }
       ],
       "extruder_temp_range": [
@@ -2188,13 +2110,7 @@
       "colors": [
         {
           "name": "Vertigo",
-          "hex": "282828",
-          "codes": [
-            "ABS-VERTIGO-175-085"
-          ],
-          "eans": [
-            "5902560995206"
-          ]
+          "hex": "282828"
         }
       ],
       "extruder_temp_range": [
@@ -2226,13 +2142,7 @@
       "colors": [
         {
           "name": "White",
-          "hex": "FFFFFF",
-          "codes": [
-            "ABS-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560993806"
-          ]
+          "hex": "FFFFFF"
         }
       ],
       "extruder_temp_range": [
@@ -2264,13 +2174,7 @@
       "colors": [
         {
           "name": "Yellow",
-          "hex": "FFD700",
-          "codes": [
-            "ABS-YELLOW-175-085"
-          ],
-          "eans": [
-            "5902560993851"
-          ]
+          "hex": "FFD700"
         }
       ],
       "extruder_temp_range": [
@@ -2520,8 +2424,8 @@
       "weights": [
         {
           "weight": 850,
-          "spool_type": "plastic",
-          "spool_weight": 245
+          "legacy_id_spool_type": "plastic",
+          "is_refill": true
         }
       ],
       "diameters": [
@@ -2622,13 +2526,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "ASA-BLACK-175-075"
-          ],
-          "eans": [
-            "5902560991796"
-          ]
+          "hex": "000000"
         }
       ],
       "extruder_temp_range": [
@@ -2660,13 +2558,7 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "0092BC",
-          "codes": [
-            "ASA-BLUE-175-075"
-          ],
-          "eans": [
-            "5902560991833"
-          ]
+          "hex": "0092BC"
         }
       ],
       "extruder_temp_range": [
@@ -2698,13 +2590,7 @@
       "colors": [
         {
           "name": "Graphite",
-          "hex": "53565A",
-          "codes": [
-            "ASA-GRAPHITE-175-075"
-          ],
-          "eans": [
-            "5902560991826"
-          ]
+          "hex": "53565A"
         }
       ],
       "extruder_temp_range": [
@@ -2736,13 +2622,7 @@
       "colors": [
         {
           "name": "Gray",
-          "hex": "BBBCBC",
-          "codes": [
-            "ASA-GRAY-175-075"
-          ],
-          "eans": [
-            "5902560991871"
-          ]
+          "hex": "BBBCBC"
         }
       ],
       "extruder_temp_range": [
@@ -2774,13 +2654,7 @@
       "colors": [
         {
           "name": "Inox",
-          "hex": "969AA3",
-          "codes": [
-            "ASA-INOX-175-075"
-          ],
-          "eans": [
-            "5902560991765"
-          ]
+          "hex": "969AA3"
         }
       ],
       "extruder_temp_range": [
@@ -2812,13 +2686,7 @@
       "colors": [
         {
           "name": "Light Green",
-          "hex": "A7D500",
-          "codes": [
-            "ASA-LGREEN-175-075"
-          ],
-          "eans": [
-            "5902560991888"
-          ]
+          "hex": "A7D500"
         }
       ],
       "extruder_temp_range": [
@@ -2850,13 +2718,7 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "FAF8DF",
-          "codes": [
-            "ASA-NATURAL-175-075"
-          ],
-          "eans": [
-            "5902560991857"
-          ]
+          "hex": "FAF8DF"
         }
       ],
       "extruder_temp_range": [
@@ -2888,13 +2750,7 @@
       "colors": [
         {
           "name": "Olive Green",
-          "hex": "33401C",
-          "codes": [
-            "ASA-OLIVEGREEN-175-075"
-          ],
-          "eans": [
-            "5902560991741"
-          ]
+          "hex": "33401C"
         }
       ],
       "extruder_temp_range": [
@@ -2926,13 +2782,7 @@
       "colors": [
         {
           "name": "Onyx",
-          "hex": "262626",
-          "codes": [
-            "ASA-ONYX-175-075"
-          ],
-          "eans": [
-            "5902560991789"
-          ]
+          "hex": "262626"
         }
       ],
       "extruder_temp_range": [
@@ -2964,13 +2814,7 @@
       "colors": [
         {
           "name": "Orange",
-          "hex": "FF6900",
-          "codes": [
-            "ASA-ORANGE-175-075"
-          ],
-          "eans": [
-            "5902560991840"
-          ]
+          "hex": "FF6900"
         }
       ],
       "extruder_temp_range": [
@@ -3002,13 +2846,7 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "FF0000",
-          "codes": [
-            "ASA-RED-175-075"
-          ],
-          "eans": [
-            "5902560991758"
-          ]
+          "hex": "FF0000"
         }
       ],
       "extruder_temp_range": [
@@ -3040,13 +2878,7 @@
       "colors": [
         {
           "name": "Vertigo",
-          "hex": "282828",
-          "codes": [
-            "ASA-VERTIGO-175-075"
-          ],
-          "eans": [
-            "5902560991772"
-          ]
+          "hex": "282828"
         }
       ],
       "extruder_temp_range": [
@@ -3078,13 +2910,7 @@
       "colors": [
         {
           "name": "White",
-          "hex": "FFFFFF",
-          "codes": [
-            "ASA-WHITE-175-075"
-          ],
-          "eans": [
-            "5902560991864"
-          ]
+          "hex": "FFFFFF"
         }
       ],
       "extruder_temp_range": [
@@ -3116,13 +2942,7 @@
       "colors": [
         {
           "name": "Yellow",
-          "hex": "FFD700",
-          "codes": [
-            "ASA-YELLOW-175-075"
-          ],
-          "eans": [
-            "5902560991895"
-          ]
+          "hex": "FFD700"
         }
       ],
       "extruder_temp_range": [
@@ -4446,13 +4266,7 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "0092BC",
-          "codes": [
-            "PCTG-BLUE-175-075"
-          ],
-          "eans": [
-            "5902560996647"
-          ]
+          "hex": "0092BC"
         }
       ],
       "extruder_temp_range": [
@@ -4484,13 +4298,7 @@
       "colors": [
         {
           "name": "Burgundy Transparent",
-          "hex": "971B2F",
-          "codes": [
-            "PCTG-BURGUNDYTR-175-075"
-          ],
-          "eans": [
-            "5902560996814"
-          ]
+          "hex": "971B2F"
         }
       ],
       "extruder_temp_range": [
@@ -4560,13 +4368,7 @@
       "colors": [
         {
           "name": "Gray",
-          "hex": "BBBCBC",
-          "codes": [
-            "PCTG-GRAY-175-075"
-          ],
-          "eans": [
-            "5902560996678"
-          ]
+          "hex": "BBBCBC"
         }
       ],
       "extruder_temp_range": [
@@ -4598,13 +4400,7 @@
       "colors": [
         {
           "name": "Inox",
-          "hex": "969AA3",
-          "codes": [
-            "PCTG-INOX-175-075"
-          ],
-          "eans": [
-            "5902560996845"
-          ]
+          "hex": "969AA3"
         }
       ],
       "extruder_temp_range": [
@@ -4674,13 +4470,7 @@
       "colors": [
         {
           "name": "Navy Blue Transparent",
-          "hex": "10069F",
-          "codes": [
-            "PCTG-NBLUETR-175-075"
-          ],
-          "eans": [
-            "5902560996661"
-          ]
+          "hex": "10069F"
         }
       ],
       "extruder_temp_range": [
@@ -4712,13 +4502,7 @@
       "colors": [
         {
           "name": "Onyx",
-          "hex": "262626",
-          "codes": [
-            "PCTG-ONYX-175-075"
-          ],
-          "eans": [
-            "5902560996838"
-          ]
+          "hex": "262626"
         }
       ],
       "extruder_temp_range": [
@@ -4750,13 +4534,7 @@
       "colors": [
         {
           "name": "Orange",
-          "hex": "FF6900",
-          "codes": [
-            "PCTG-ORANGE-175-075"
-          ],
-          "eans": [
-            "5902560996654"
-          ]
+          "hex": "FF6900"
         }
       ],
       "extruder_temp_range": [
@@ -4788,13 +4566,7 @@
       "colors": [
         {
           "name": "Orange Transparent",
-          "hex": "FF6900",
-          "codes": [
-            "PCTG-ORANGETR-175-075"
-          ],
-          "eans": [
-            "5902560996807"
-          ]
+          "hex": "FF6900"
         }
       ],
       "extruder_temp_range": [
@@ -4826,13 +4598,7 @@
       "colors": [
         {
           "name": "Pure Transparent",
-          "hex": "F2F2F2",
-          "codes": [
-            "PCTG-PURETR-175-075"
-          ],
-          "eans": [
-            "5902560996609"
-          ]
+          "hex": "F2F2F2"
         }
       ],
       "extruder_temp_range": [
@@ -4864,13 +4630,7 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "FF0000",
-          "codes": [
-            "PCTG-RED-175-075"
-          ],
-          "eans": [
-            "5902560996685"
-          ]
+          "hex": "FF0000"
         }
       ],
       "extruder_temp_range": [
@@ -4902,13 +4662,7 @@
       "colors": [
         {
           "name": "Vertigo",
-          "hex": "282828",
-          "codes": [
-            "PCTG-VERTIGO-175-075"
-          ],
-          "eans": [
-            "5902560996821"
-          ]
+          "hex": "282828"
         }
       ],
       "extruder_temp_range": [
@@ -5684,8 +5438,8 @@
       "weights": [
         {
           "weight": 850,
-          "spool_type": "plastic",
-          "spool_weight": 245
+          "legacy_id_spool_type": "plastic",
+          "is_refill": true
         }
       ],
       "diameters": [
@@ -7238,13 +6992,7 @@
       "colors": [
         {
           "name": "Alien Green",
-          "hex": "1A564B",
-          "codes": [
-            "EASY-ALIENGREEN-175-085"
-          ],
-          "eans": [
-            "5902560997149"
-          ]
+          "hex": "1A564B"
         }
       ],
       "country_of_origin": "PL",
@@ -7270,13 +7018,7 @@
       "colors": [
         {
           "name": "Aurora",
-          "hex": "004149",
-          "codes": [
-            "EASY-AURORA-175-085"
-          ],
-          "eans": [
-            "5902560994780"
-          ]
+          "hex": "004149"
         }
       ],
       "country_of_origin": "PL",
@@ -7302,13 +7044,7 @@
       "colors": [
         {
           "name": "Beige",
-          "hex": "E0C6AD",
-          "codes": [
-            "EASY-BEIGE-175-085"
-          ],
-          "eans": [
-            "5902560994650"
-          ]
+          "hex": "E0C6AD"
         }
       ],
       "country_of_origin": "PL",
@@ -7334,13 +7070,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "EASY-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560994582"
-          ]
+          "hex": "000000"
         }
       ],
       "country_of_origin": "PL",
@@ -7366,13 +7096,7 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "0092BC",
-          "codes": [
-            "EASY-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560994612"
-          ]
+          "hex": "0092BC"
         }
       ],
       "country_of_origin": "PL",
@@ -7398,13 +7122,7 @@
       "colors": [
         {
           "name": "Brick",
-          "hex": "BF4427",
-          "codes": [
-            "EASY-BRICK-175-085"
-          ],
-          "eans": [
-            "5902560997286"
-          ]
+          "hex": "BF4427"
         }
       ],
       "country_of_origin": "PL",
@@ -7430,13 +7148,7 @@
       "colors": [
         {
           "name": "Brown",
-          "hex": "915905",
-          "codes": [
-            "EASY-BROWN-175-085"
-          ],
-          "eans": [
-            "5902560994537"
-          ]
+          "hex": "915905"
         }
       ],
       "country_of_origin": "PL",
@@ -7462,13 +7174,7 @@
       "colors": [
         {
           "name": "Burgundy",
-          "hex": "971B2F",
-          "codes": [
-            "EASY-BURGUNDY-175-085"
-          ],
-          "eans": [
-            "5902560994674"
-          ]
+          "hex": "971B2F"
         }
       ],
       "country_of_origin": "PL",
@@ -7494,13 +7200,7 @@
       "colors": [
         {
           "name": "Candy",
-          "hex": "ED1536",
-          "codes": [
-            "EASY-CANDY-175-085"
-          ],
-          "eans": [
-            "5902560997392"
-          ]
+          "hex": "ED1536"
         }
       ],
       "country_of_origin": "PL",
@@ -7526,13 +7226,7 @@
       "colors": [
         {
           "name": "Graphite",
-          "hex": "53565A",
-          "codes": [
-            "EASY-GRAPHITE-175-085"
-          ],
-          "eans": [
-            "5902560994605"
-          ]
+          "hex": "53565A"
         }
       ],
       "country_of_origin": "PL",
@@ -7558,13 +7252,7 @@
       "colors": [
         {
           "name": "Gray",
-          "hex": "BBBCBC",
-          "codes": [
-            "EASY-GRAY-175-085"
-          ],
-          "eans": [
-            "5902560994599"
-          ]
+          "hex": "BBBCBC"
         }
       ],
       "country_of_origin": "PL",
@@ -7590,13 +7278,7 @@
       "colors": [
         {
           "name": "Green",
-          "hex": "6CBC3A",
-          "codes": [
-            "EASY-GREEN-175-085"
-          ],
-          "eans": [
-            "5902560994520"
-          ]
+          "hex": "6CBC3A"
         }
       ],
       "country_of_origin": "PL",
@@ -7622,13 +7304,7 @@
       "colors": [
         {
           "name": "Inox",
-          "hex": "969AA3",
-          "codes": [
-            "EASY-INOX-175-085"
-          ],
-          "eans": [
-            "5902560994711"
-          ]
+          "hex": "969AA3"
         }
       ],
       "country_of_origin": "PL",
@@ -7680,13 +7356,7 @@
       "colors": [
         {
           "name": "Irish Green",
-          "hex": "0B6A2F",
-          "codes": [
-            "EASY-IRISHGREEN-175-085"
-          ],
-          "eans": [
-            "5902560994544"
-          ]
+          "hex": "0B6A2F"
         }
       ],
       "country_of_origin": "PL",
@@ -7712,13 +7382,7 @@
       "colors": [
         {
           "name": "Light Green",
-          "hex": "A7D500",
-          "codes": [
-            "EASY-LGREEN-175-085"
-          ],
-          "eans": [
-            "5902560994667"
-          ]
+          "hex": "A7D500"
         }
       ],
       "country_of_origin": "PL",
@@ -7744,13 +7408,7 @@
       "colors": [
         {
           "name": "Midnight Sky",
-          "hex": "212C78",
-          "codes": [
-            "EASY-MIDNIGHTSKY-175-085"
-          ],
-          "eans": [
-            "5902560997156"
-          ]
+          "hex": "212C78"
         }
       ],
       "country_of_origin": "PL",
@@ -7776,13 +7434,7 @@
       "colors": [
         {
           "name": "Navy Blue",
-          "hex": "10069F",
-          "codes": [
-            "EASY-NBLUE-175-085"
-          ],
-          "eans": [
-            "5902560994629"
-          ]
+          "hex": "10069F"
         }
       ],
       "country_of_origin": "PL",
@@ -7808,13 +7460,7 @@
       "colors": [
         {
           "name": "Neon Green",
-          "hex": "7CEF83",
-          "codes": [
-            "EASY-NNGREEN-175-085"
-          ],
-          "eans": [
-            "5902560997255"
-          ]
+          "hex": "7CEF83"
         }
       ],
       "country_of_origin": "PL",
@@ -7840,13 +7486,7 @@
       "colors": [
         {
           "name": "Neon Orange",
-          "hex": "F67405",
-          "codes": [
-            "EASY-NNORANGE-175-085"
-          ],
-          "eans": [
-            "5902560997248"
-          ]
+          "hex": "F67405"
         }
       ],
       "country_of_origin": "PL",
@@ -7872,13 +7512,7 @@
       "colors": [
         {
           "name": "Neon Yellow",
-          "hex": "EBFF57",
-          "codes": [
-            "EASY-NNYELLOW-175-085"
-          ],
-          "eans": [
-            "5902560997231"
-          ]
+          "hex": "EBFF57"
         }
       ],
       "country_of_origin": "PL",
@@ -7930,13 +7564,7 @@
       "colors": [
         {
           "name": "Onyx",
-          "hex": "262626",
-          "codes": [
-            "EASY-ONYX-175-085"
-          ],
-          "eans": [
-            "5902560994766"
-          ]
+          "hex": "262626"
         }
       ],
       "country_of_origin": "PL",
@@ -7962,13 +7590,7 @@
       "colors": [
         {
           "name": "Onyx Gold",
-          "hex": "6E5E2F",
-          "codes": [
-            "EASY-ONYXGOLD-175-085"
-          ],
-          "eans": [
-            "5902560997385"
-          ]
+          "hex": "6E5E2F"
         }
       ],
       "country_of_origin": "PL",
@@ -7994,13 +7616,7 @@
       "colors": [
         {
           "name": "Orange",
-          "hex": "FF6900",
-          "codes": [
-            "EASY-ORANGE-175-085"
-          ],
-          "eans": [
-            "5902560994636"
-          ]
+          "hex": "FF6900"
         }
       ],
       "country_of_origin": "PL",
@@ -8026,13 +7642,7 @@
       "colors": [
         {
           "name": "Pastel Blue",
-          "hex": "BED9EB",
-          "codes": [
-            "EASY-PLBLUE-175-085"
-          ],
-          "eans": [
-            "5902560997736"
-          ]
+          "hex": "BED9EB"
         }
       ],
       "country_of_origin": "PL",
@@ -8058,13 +7668,7 @@
       "colors": [
         {
           "name": "Pastel Lilac",
-          "hex": "D6ABFF",
-          "codes": [
-            "EASY-PLLILAC-175-085"
-          ],
-          "eans": [
-            "5902560997743"
-          ]
+          "hex": "D6ABFF"
         }
       ],
       "country_of_origin": "PL",
@@ -8090,13 +7694,7 @@
       "colors": [
         {
           "name": "Pastel Mint",
-          "hex": "ADEBB3",
-          "codes": [
-            "EASY-PLMINT-175-085"
-          ],
-          "eans": [
-            "5902560997712"
-          ]
+          "hex": "ADEBB3"
         }
       ],
       "country_of_origin": "PL",
@@ -8122,13 +7720,7 @@
       "colors": [
         {
           "name": "Pastel Pink",
-          "hex": "FFCCCD",
-          "codes": [
-            "EASY-PLPINK-175-085"
-          ],
-          "eans": [
-            "5902560997729"
-          ]
+          "hex": "FFCCCD"
         }
       ],
       "country_of_origin": "PL",
@@ -8154,13 +7746,7 @@
       "colors": [
         {
           "name": "Pastel Yellow",
-          "hex": "FCE575",
-          "codes": [
-            "EASY-PLYELLOW-175-085"
-          ],
-          "eans": [
-            "5902560997705"
-          ]
+          "hex": "FCE575"
         }
       ],
       "country_of_origin": "PL",
@@ -8186,13 +7772,7 @@
       "colors": [
         {
           "name": "Pink",
-          "hex": "E80BA2",
-          "codes": [
-            "EASY-PINK-175-085"
-          ],
-          "eans": [
-            "5902560994506"
-          ]
+          "hex": "E80BA2"
         }
       ],
       "country_of_origin": "PL",
@@ -8244,13 +7824,7 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "FF0000",
-          "codes": [
-            "EASY-RED-175-085"
-          ],
-          "eans": [
-            "5902560994568"
-          ]
+          "hex": "FF0000"
         }
       ],
       "country_of_origin": "PL",
@@ -8276,13 +7850,7 @@
       "colors": [
         {
           "name": "Red Orange",
-          "hex": "F83F28",
-          "codes": [
-            "EASY-REDORANGE-175-085"
-          ],
-          "eans": [
-            "5902560997170"
-          ]
+          "hex": "F83F28"
         }
       ],
       "country_of_origin": "PL",
@@ -8308,13 +7876,7 @@
       "colors": [
         {
           "name": "Ruby Red",
-          "hex": "950B27",
-          "codes": [
-            "EASY-RUBYRED-175-085"
-          ],
-          "eans": [
-            "5902560997132"
-          ]
+          "hex": "950B27"
         }
       ],
       "country_of_origin": "PL",
@@ -8340,13 +7902,7 @@
       "colors": [
         {
           "name": "Sandstone",
-          "hex": "E2C077",
-          "codes": [
-            "EASY-SANDSTONE-175-085"
-          ],
-          "eans": [
-            "5902560997262"
-          ]
+          "hex": "E2C077"
         }
       ],
       "country_of_origin": "PL",
@@ -8372,13 +7928,7 @@
       "colors": [
         {
           "name": "Skin",
-          "hex": "E5C7BB",
-          "codes": [
-            "EASY-SKIN1-175-085"
-          ],
-          "eans": [
-            "5902560998061"
-          ]
+          "hex": "E5C7BB"
         }
       ],
       "country_of_origin": "PL",
@@ -8404,13 +7954,7 @@
       "colors": [
         {
           "name": "Skin 2",
-          "hex": "E6BA83",
-          "codes": [
-            "EASY-SKIN2-175-085"
-          ],
-          "eans": [
-            "5902560998078"
-          ]
+          "hex": "E6BA83"
         }
       ],
       "country_of_origin": "PL",
@@ -8436,13 +7980,7 @@
       "colors": [
         {
           "name": "Skin 3",
-          "hex": "B58971",
-          "codes": [
-            "EASY-SKIN3-175-085"
-          ],
-          "eans": [
-            "5902560998085"
-          ]
+          "hex": "B58971"
         }
       ],
       "country_of_origin": "PL",
@@ -8468,13 +8006,7 @@
       "colors": [
         {
           "name": "Spectra Blue",
-          "hex": "2C4F66",
-          "codes": [
-            "EASY-SPECTRABLUE-175-085"
-          ],
-          "eans": [
-            "5902560997163"
-          ]
+          "hex": "2C4F66"
         }
       ],
       "country_of_origin": "PL",
@@ -8500,13 +8032,7 @@
       "colors": [
         {
           "name": "True Blue",
-          "hex": "016AAF",
-          "codes": [
-            "EASY-TRUEBLUE-175-085"
-          ],
-          "eans": [
-            "5902560997187"
-          ]
+          "hex": "016AAF"
         }
       ],
       "country_of_origin": "PL",
@@ -8532,13 +8058,7 @@
       "colors": [
         {
           "name": "True Gold",
-          "hex": "E5C100",
-          "codes": [
-            "EASY-TRUEGOLD-175-085"
-          ],
-          "eans": [
-            "5902560994797"
-          ]
+          "hex": "E5C100"
         }
       ],
       "country_of_origin": "PL",
@@ -8564,13 +8084,7 @@
       "colors": [
         {
           "name": "Vertigo",
-          "hex": "282828",
-          "codes": [
-            "EASY-VERTIGO-175-085"
-          ],
-          "eans": [
-            "5902560994759"
-          ]
+          "hex": "282828"
         }
       ],
       "country_of_origin": "PL",
@@ -8596,13 +8110,7 @@
       "colors": [
         {
           "name": "White",
-          "hex": "FFFFFF",
-          "codes": [
-            "EASY-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560994575"
-          ]
+          "hex": "FFFFFF"
         }
       ],
       "country_of_origin": "PL",
@@ -8628,13 +8136,7 @@
       "colors": [
         {
           "name": "Yellow",
-          "hex": "FFD700",
-          "codes": [
-            "EASY-YELLOW-175-085"
-          ],
-          "eans": [
-            "5902560994643"
-          ]
+          "hex": "FFD700"
         }
       ],
       "country_of_origin": "PL",
@@ -8650,11 +8152,6 @@
       "weights": [
         {
           "weight": 850,
-          "spool_type": "plastic",
-          "spool_weight": 245
-        },
-        {
-          "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 245
         }
@@ -8702,6 +8199,69 @@
           "eans": [
             "5902560996906"
           ]
+        },
+        {
+          "name": "Pink",
+          "hex": "E80BA2",
+          "codes": [
+            "SATIN-PINK-175-085"
+          ],
+          "eans": [
+            "5902560996913"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "country_of_origin": "PL",
+      "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERSATIN_SDS_EN.pdf"
+    },
+    {
+      "name": "PLA FiberSatin {color_name}",
+      "material": "PLA",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 245
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "SATIN-BLACK-175-085"
+          ],
+          "eans": [
+            "5902560996951"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "0092BC"
+        },
+        {
+          "name": "Green",
+          "hex": "6CBC3A"
+        },
+        {
+          "name": "Pearl",
+          "hex": "E6E0CA"
         },
         {
           "name": "Pink",
@@ -8970,11 +8530,6 @@
         {
           "weight": 750,
           "spool_type": "plastic"
-        },
-        {
-          "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 245
         }
       ],
       "diameters": [
@@ -9030,6 +8585,54 @@
           "eans": [
             "5902560994322"
           ]
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "country_of_origin": "PL",
+      "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERWOOD_TDS.pdf",
+      "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERWOOD_SDS_EN.pdf"
+    },
+    {
+      "name": "PLA FiberWood {color_name}",
+      "material": "PLA",
+      "density": 1.23,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 245
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Brown",
+          "hex": "915905"
+        },
+        {
+          "name": "Carmine",
+          "hex": "960018"
+        },
+        {
+          "name": "Natur",
+          "hex": "FAF8DF"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
         }
       ],
       "extruder_temp_range": [
@@ -9674,13 +9277,7 @@
       "colors": [
         {
           "name": "Army Green",
-          "hex": "404720",
-          "codes": [
-            "PLA-IM-ARMYGREEN-175-085"
-          ],
-          "eans": [
-            "5902560997095"
-          ]
+          "hex": "404720"
         }
       ],
       "country_of_origin": "PL",
@@ -9706,13 +9303,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "PLA-IM-BLACK-175-085"
-          ],
-          "eans": [
-            "5902560995138"
-          ]
+          "hex": "000000"
         }
       ],
       "country_of_origin": "PL",
@@ -9738,13 +9329,7 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "0092BC",
-          "codes": [
-            "PLA-IM-BLUE-175-085"
-          ],
-          "eans": [
-            "5902560995183"
-          ]
+          "hex": "0092BC"
         }
       ],
       "country_of_origin": "PL",
@@ -9770,13 +9355,7 @@
       "colors": [
         {
           "name": "Graphite",
-          "hex": "53565A",
-          "codes": [
-            "PLA-IM-GRAPHITE-175-085"
-          ],
-          "eans": [
-            "5902560995121"
-          ]
+          "hex": "53565A"
         }
       ],
       "country_of_origin": "PL",
@@ -9834,13 +9413,7 @@
       "colors": [
         {
           "name": "Khaki",
-          "hex": "6F673A",
-          "codes": [
-            "PLA-IM-KHAKI-175-085"
-          ],
-          "eans": [
-            "5902560997071"
-          ]
+          "hex": "6F673A"
         }
       ],
       "country_of_origin": "PL",
@@ -9866,13 +9439,7 @@
       "colors": [
         {
           "name": "Light Green",
-          "hex": "A7D500",
-          "codes": [
-            "PLA-IM-LGREEN-175-085"
-          ],
-          "eans": [
-            "5902560995145"
-          ]
+          "hex": "A7D500"
         }
       ],
       "country_of_origin": "PL",
@@ -9898,13 +9465,7 @@
       "colors": [
         {
           "name": "Olive Green",
-          "hex": "606935",
-          "codes": [
-            "PLA-IM-OLIVEGREEN-175-085"
-          ],
-          "eans": [
-            "5902560997088"
-          ]
+          "hex": "606935"
         }
       ],
       "country_of_origin": "PL",
@@ -9930,13 +9491,7 @@
       "colors": [
         {
           "name": "Onyx",
-          "hex": "262626",
-          "codes": [
-            "PLA-IM-ONYX-175-085"
-          ],
-          "eans": [
-            "5902560995084"
-          ]
+          "hex": "262626"
         }
       ],
       "country_of_origin": "PL",
@@ -9962,13 +9517,7 @@
       "colors": [
         {
           "name": "Orange",
-          "hex": "FF6900",
-          "codes": [
-            "PLA-IM-ORANGE-175-085"
-          ],
-          "eans": [
-            "5902560995176"
-          ]
+          "hex": "FF6900"
         }
       ],
       "country_of_origin": "PL",
@@ -9994,13 +9543,7 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "FF0000",
-          "codes": [
-            "PLA-IM-RED-175-085"
-          ],
-          "eans": [
-            "5902560995152"
-          ]
+          "hex": "FF0000"
         }
       ],
       "country_of_origin": "PL",
@@ -10026,13 +9569,7 @@
       "colors": [
         {
           "name": "Vertigo",
-          "hex": "282828",
-          "codes": [
-            "PLA-IM-VERTIGO-175-085"
-          ],
-          "eans": [
-            "5902560995091"
-          ]
+          "hex": "282828"
         }
       ],
       "country_of_origin": "PL",
@@ -10058,13 +9595,7 @@
       "colors": [
         {
           "name": "White",
-          "hex": "FFFFFF",
-          "codes": [
-            "PLA-IM-WHITE-175-085"
-          ],
-          "eans": [
-            "5902560995107"
-          ]
+          "hex": "FFFFFF"
         }
       ],
       "country_of_origin": "PL",
@@ -10090,13 +9621,7 @@
       "colors": [
         {
           "name": "Yellow",
-          "hex": "FFD700",
-          "codes": [
-            "PLA-IM-YELLOW-175-085"
-          ],
-          "eans": [
-            "5902560995169"
-          ]
+          "hex": "FFD700"
         }
       ],
       "country_of_origin": "PL",
@@ -10146,11 +9671,6 @@
       "weights": [
         {
           "weight": 850,
-          "spool_type": "plastic",
-          "spool_weight": 245
-        },
-        {
-          "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 245
         }
@@ -10203,6 +9723,46 @@
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PLAMINERAL_SDS_EN.pdf"
     },
     {
+      "name": "PLA Mineral {color_name}",
+      "material": "PLA",
+      "density": 1.38,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 245
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Marble",
+          "hex": "E0E0DC"
+        },
+        {
+          "name": "Natur",
+          "hex": "FAF8DF"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "country_of_origin": "PL",
+      "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PLAMINERAL_TDS.pdf",
+      "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_PLAMINERAL_SDS_EN.pdf"
+    },
+    {
       "name": "R PLA {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -10239,8 +9799,8 @@
       "weights": [
         {
           "weight": 850,
-          "spool_type": "plastic",
-          "spool_weight": 245
+          "legacy_id_spool_type": "plastic",
+          "is_refill": true
         }
       ],
       "diameters": [
@@ -10351,8 +9911,8 @@
       "weights": [
         {
           "weight": 850,
-          "spool_type": "plastic",
-          "spool_weight": 245
+          "legacy_id_spool_type": "plastic",
+          "is_refill": true
         }
       ],
       "diameters": [
@@ -10792,13 +10352,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "PP-BLACK-175-075"
-          ],
-          "eans": [
-            "5902560993431"
-          ]
+          "hex": "000000"
         }
       ],
       "extruder_temp_range": [
@@ -10830,13 +10384,7 @@
       "colors": [
         {
           "name": "Blue",
-          "hex": "0092BC",
-          "codes": [
-            "PP-BLUE-175-075"
-          ],
-          "eans": [
-            "5902560993448"
-          ]
+          "hex": "0092BC"
         }
       ],
       "extruder_temp_range": [
@@ -10906,13 +10454,7 @@
       "colors": [
         {
           "name": "Gray",
-          "hex": "BBBCBC",
-          "codes": [
-            "PP-GRAY-175-075"
-          ],
-          "eans": [
-            "5902560993424"
-          ]
+          "hex": "BBBCBC"
         }
       ],
       "extruder_temp_range": [
@@ -10944,13 +10486,7 @@
       "colors": [
         {
           "name": "Light Green",
-          "hex": "A7D500",
-          "codes": [
-            "PP-LGREEN-175-075"
-          ],
-          "eans": [
-            "5902560993455"
-          ]
+          "hex": "A7D500"
         }
       ],
       "extruder_temp_range": [
@@ -10982,13 +10518,7 @@
       "colors": [
         {
           "name": "Natural",
-          "hex": "FAF8DF",
-          "codes": [
-            "PP-NATURAL-175-075"
-          ],
-          "eans": [
-            "5902560993400"
-          ]
+          "hex": "FAF8DF"
         }
       ],
       "extruder_temp_range": [
@@ -11020,13 +10550,7 @@
       "colors": [
         {
           "name": "Orange",
-          "hex": "FF6900",
-          "codes": [
-            "PP-ORANGE-175-075"
-          ],
-          "eans": [
-            "5902560993486"
-          ]
+          "hex": "FF6900"
         }
       ],
       "extruder_temp_range": [
@@ -11090,13 +10614,7 @@
       "colors": [
         {
           "name": "Red",
-          "hex": "FF0000",
-          "codes": [
-            "PP-RED-175-075"
-          ],
-          "eans": [
-            "5902560993462"
-          ]
+          "hex": "FF0000"
         }
       ],
       "extruder_temp_range": [
@@ -11128,13 +10646,7 @@
       "colors": [
         {
           "name": "White",
-          "hex": "FFFFFF",
-          "codes": [
-            "PP-WHITE-175-075"
-          ],
-          "eans": [
-            "5902560993516"
-          ]
+          "hex": "FFFFFF"
         }
       ],
       "extruder_temp_range": [
@@ -11166,13 +10678,7 @@
       "colors": [
         {
           "name": "Yellow",
-          "hex": "FFD700",
-          "codes": [
-            "PP-YELLOW-175-075"
-          ],
-          "eans": [
-            "5902560993479"
-          ]
+          "hex": "FFD700"
         }
       ],
       "extruder_temp_range": [
@@ -11274,11 +10780,6 @@
       "weights": [
         {
           "weight": 850,
-          "spool_type": "plastic",
-          "spool_weight": 245
-        },
-        {
-          "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 245
         }
@@ -11411,17 +10912,84 @@
       "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERFLEX30D_SDS_EN.pdf"
     },
     {
+      "name": "TPU FiberFlex 30D {color_name}",
+      "material": "TPU",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 245
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Beige",
+          "hex": "E0C6AD"
+        },
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Blue",
+          "hex": "0092BC"
+        },
+        {
+          "name": "Graphite",
+          "hex": "53565A"
+        },
+        {
+          "name": "Gray",
+          "hex": "BBBCBC"
+        },
+        {
+          "name": "Light Green",
+          "hex": "A7D500"
+        },
+        {
+          "name": "Orange",
+          "hex": "FF6900"
+        },
+        {
+          "name": "Pink",
+          "hex": "E80BA2"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFD700"
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        60
+      ],
+      "country_of_origin": "PL",
+      "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERFLEX30D_TDS.pdf",
+      "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERFLEX30D_SDS_EN.pdf"
+    },
+    {
       "name": "TPU FiberFlex 40D {color_name}",
       "material": "TPU",
       "density": 1.16,
       "weights": [
         {
           "weight": 850,
-          "spool_type": "plastic",
-          "spool_weight": 245
-        },
-        {
-          "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 245
         }
@@ -11599,6 +11167,102 @@
           "eans": [
             "5902560991253"
           ]
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        60
+      ],
+      "country_of_origin": "PL",
+      "tds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERFLEX40D_TDS.pdf",
+      "sds_url": "https://fiberlogy.com/upload/techfiles/FIBERLOGY_FIBERFLEX40D_SDS_EN.pdf"
+    },
+    {
+      "name": "TPU FiberFlex 40D {color_name}",
+      "material": "TPU",
+      "density": 1.16,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 245
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Beige",
+          "hex": "E0C6AD"
+        },
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Blue",
+          "hex": "0092BC"
+        },
+        {
+          "name": "Brown",
+          "hex": "915905"
+        },
+        {
+          "name": "Burgundy",
+          "hex": "971B2F"
+        },
+        {
+          "name": "Graphite",
+          "hex": "53565A"
+        },
+        {
+          "name": "Gray",
+          "hex": "BBBCBC"
+        },
+        {
+          "name": "Green",
+          "hex": "6CBC3A"
+        },
+        {
+          "name": "Light Green",
+          "hex": "A7D500"
+        },
+        {
+          "name": "Navy Blue",
+          "hex": "10069F"
+        },
+        {
+          "name": "Orange",
+          "hex": "FF6900"
+        },
+        {
+          "name": "Pink",
+          "hex": "E80BA2"
+        },
+        {
+          "name": "Purple",
+          "hex": "6F1AAF"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        },
+        {
+          "name": "Vertigo",
+          "hex": "282828"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFD700"
         }
       ],
       "extruder_temp_range": [
