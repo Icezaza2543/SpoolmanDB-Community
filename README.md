@@ -40,7 +40,9 @@ Data completeness describes which fields are present. It does **not** certify a 
 
 The [30 December package review](docs/audits/package-review-2026-12-30.md) covers barcode corrections, verified refills and the three Donkie decisions. Print With Smile codes 431–433 identify **ASA** refills. The historical PLA IDs remain available without these codes.
 
-The [30 December spool weight review](docs/audits/spool-weights-2026-12-30.md) lists 153 additional weights by public ID and the outstanding packages for each brand. See also the [28 December evidence](docs/audits/spool-weights-2026-12-28.md) and [refill decisions](docs/audits/refill-2026-12-28.md). Check the reel design and package size before using a reference weight.
+The [spool weight and EAN follow-up](docs/audits/followup-2026-12-30.md) covers 593 additional weights, 92 products supplied without spools and all 86 remaining shared EANs. When a barcode matches several packages, Explorer flags the ambiguity. Check the net weight, diameter and reel on your own package.
+
+Earlier reports include the [first 30 December weight review](docs/audits/spool-weights-2026-12-30.md), [28 December evidence](docs/audits/spool-weights-2026-12-28.md) and [refill decisions](docs/audits/refill-2026-12-28.md).
 
 We prefer manufacturer product pages, technical documents and recorded measurements. Unknown density, colors, identifiers and spool tare must not be invented. A catalog entry is reference data; check the exact package and manufacturer's current guidance.
 
@@ -80,7 +82,7 @@ Last Donkie import on 2026-12-26 ([`cda62b99`](https://github.com/Donkie/Spoolma
 
 ### Empty spool weights
 
-33,507 of 51,175 non-refill variants have a recorded weight above zero. [Browse all brands](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=brands) or [view 17,668 missing weights](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?tare=missing) across 427 brands.
+34,100 of 51,083 non-refill variants have a recorded weight above zero. [Browse all brands](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=brands) or [view 16,983 missing weights](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?tare=missing) across 424 brands.
 
 | Brands with the most missing weights | Recorded | Missing |
 | --- | ---: | ---: |
@@ -96,14 +98,14 @@ Last Donkie import on 2026-12-26 ([`cda62b99`](https://github.com/Donkie/Spoolma
 | --- | ---: |
 | Manufacturer source files | 494 |
 | Material definitions | 157 |
-| Source filament objects | 12,687 |
-| Color entries | 38,550 |
+| Source filament objects | 12,708 |
+| Color entries | 38,686 |
 | Compiled filament variants | 52,428 |
-| Source filaments with country of origin | 9,977 |
-| Source filaments with TDS/product links | 5,834 |
+| Source filaments with country of origin | 9,996 |
+| Source filaments with TDS/product links | 5,845 |
 | Source filaments with SDS links | 1,909 |
-| Manufacturer product code/ID entries | 13,019 |
-| EAN/GTIN entries | 2,611 |
+| Manufacturer product code/ID entries | 12,939 |
+| EAN/GTIN entries | 2,413 |
 | ASEAN manufacturer coverage | 24 brands / 147 source filaments |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.
@@ -112,14 +114,14 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 9,813 |
-| `spool_type: cardboard` | 3,261 |
+| `spool_type: plastic` | 9,821 |
+| `spool_type: cardboard` | 3,260 |
 | `spool_type: metal` | 0 |
 | `spool_type: refill` (legacy) | 258 |
 | `spool_type: unknow` (legacy) | 26 |
 | `spool_type: null` | 0 |
-| `spool_type` omitted | 369 |
-| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 320 |
+| `spool_type` omitted | 379 |
+| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 328 |
 <!-- readme-snapshot:end -->
 
 Source counts include repeated entries when a group is split by package. These splits keep Community-only variants on their existing IDs. They add no new variants, product codes or EANs to the compiled records.
