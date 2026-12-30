@@ -412,7 +412,32 @@
         {
           "name": "Gradient Aged Brass",
           "hex": "606935"
-        },
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        30,
+        65
+      ]
+    },
+    {
+      "name": "Basic Silk PLA {color_name}",
+      "material": "PLA",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 190
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
         {
           "name": "White",
           "hex": "F5F5F5"
@@ -1106,10 +1131,6 @@
           "hex": "A048F2"
         },
         {
-          "name": "Navy Blue",
-          "hex": "003B80"
-        },
-        {
           "name": "Olive Green",
           "hex": "857C00"
         },
@@ -1134,20 +1155,12 @@
           "hex": "FFBADE"
         },
         {
-          "name": "Sand Beige",
-          "hex": "E0DABB"
-        },
-        {
           "name": "Sunny Orange",
           "hex": "FA7F1B"
         },
         {
           "name": "Sunset Rainbow",
           "hex": "FD9191"
-        },
-        {
-          "name": "Terracotta",
-          "hex": "B47D6C"
         },
         {
           "name": "Triple White Pink Purple",
@@ -1160,6 +1173,44 @@
         {
           "name": "Watermelon Red",
           "hex": "E0493E"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "finish": "matte"
+    },
+    {
+      "name": "Matte PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "legacy_id_spool_type": "plastic",
+          "spool_weight": 190
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Navy Blue",
+          "hex": "003B80"
+        },
+        {
+          "name": "Sand Beige",
+          "hex": "E0DABB"
+        },
+        {
+          "name": "Terracotta",
+          "hex": "B47D6C"
         }
       ],
       "extruder_temp_range": [
