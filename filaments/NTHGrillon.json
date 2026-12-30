@@ -9,7 +9,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 330
         }
       ],
       "diameters": [
@@ -28,10 +29,6 @@
         {
           "name": "Azul (PANTONE 286)",
           "hex": "0033ab"
-        },
-        {
-          "name": "Azul Prusia (PANTONE 3015)",
-          "hex": "00629b"
         },
         {
           "name": "Blanco",
@@ -58,10 +55,6 @@
           "hex": "e93cac"
         },
         {
-          "name": "Grís Espacial (PANTONE Cool Gray 3)",
-          "hex": "c8c9c7"
-        },
-        {
           "name": "Grís Plata (PANTONE Cool Gray 9)",
           "hex": "75787b"
         },
@@ -76,14 +69,6 @@
         {
           "name": "Negro (PANTONE Black)",
           "hex": "2d2926"
-        },
-        {
-          "name": "Piel 162 (PANTONE 162)",
-          "hex": "ffbe9f"
-        },
-        {
-          "name": "Piel 720 (PANTONE 720)",
-          "hex": "e7b78a"
         },
         {
           "name": "Rojo (PANTONE 485)",
@@ -112,6 +97,43 @@
         {
           "name": "Violeta (PANTONE 2603)",
           "hex": "702082"
+        }
+      ],
+      "country_of_origin": "FR",
+      "extruder_temp": 210,
+      "bed_temp": 60
+    },
+    {
+      "name": "grillon3 {color_name}",
+      "material": "PLA",
+      "tds_url": "https://www.nth.com.ar/documentos/grilon3_pla.pdf",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75,
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Azul Prusia (PANTONE 3015)",
+          "hex": "00629b"
+        },
+        {
+          "name": "Grís Espacial (PANTONE Cool Gray 3)",
+          "hex": "c8c9c7"
+        },
+        {
+          "name": "Piel 162 (PANTONE 162)",
+          "hex": "ffbe9f"
+        },
+        {
+          "name": "Piel 720 (PANTONE 720)",
+          "hex": "e7b78a"
         }
       ],
       "country_of_origin": "FR",
