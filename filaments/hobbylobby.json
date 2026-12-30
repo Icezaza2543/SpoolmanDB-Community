@@ -106,7 +106,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 172
         }
       ],
       "diameters": [
@@ -125,6 +126,35 @@
           "name": "Black",
           "hex": "000000"
         },
+        {
+          "name": "White",
+          "hex": "ffffff"
+        }
+      ],
+      "country_of_origin": "US"
+    },
+    {
+      "name": "PLA {color_name}",
+      "material": "PLA",
+      "density": 1.26,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        200,
+        220
+      ],
+      "bed_temp_range": [
+        35,
+        40
+      ],
+      "colors": [
         {
           "name": "Blue",
           "hex": "3c39c6"
@@ -148,10 +178,6 @@
         {
           "name": "Summer Reverie",
           "hex": "ffff00"
-        },
-        {
-          "name": "White",
-          "hex": "ffffff"
         }
       ],
       "country_of_origin": "US"
