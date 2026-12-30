@@ -1485,7 +1485,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -1517,7 +1518,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -1549,7 +1551,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -1581,7 +1584,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -1671,24 +1675,12 @@
           "hex": "503529"
         },
         {
-          "name": "Classic Lithophane White",
-          "hex": "FFFFFF"
-        },
-        {
-          "name": "Cool Lithophane Gray",
-          "hex": "EFEFEF"
-        },
-        {
           "name": "Coyote Brown",
           "hex": "C0894D"
         },
         {
           "name": "Coyote Tan",
           "hex": "E2C077"
-        },
-        {
-          "name": "Crisp Lithophane Gray",
-          "hex": "C5C5BF"
         },
         {
           "name": "Cyan",
@@ -1763,10 +1755,6 @@
           "hex": "771B6B"
         },
         {
-          "name": "Sepia Lithophane",
-          "hex": "D8BA64"
-        },
-        {
           "name": "Sky Blue",
           "hex": "0099E6"
         },
@@ -1775,12 +1763,54 @@
           "hex": "00B4BC"
         },
         {
-          "name": "Warm Lithophane White",
-          "hex": "E6DDDB"
-        },
-        {
           "name": "Yellow",
           "hex": "EEEA44"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "country_of_origin": "US"
+    },
+    {
+      "name": "PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 220
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Classic Lithophane White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Cool Lithophane Gray",
+          "hex": "EFEFEF"
+        },
+        {
+          "name": "Crisp Lithophane Gray",
+          "hex": "C5C5BF"
+        },
+        {
+          "name": "Sepia Lithophane",
+          "hex": "D8BA64"
+        },
+        {
+          "name": "Warm Lithophane White",
+          "hex": "E6DDDB"
         }
       ],
       "extruder_temp_range": [
@@ -1800,7 +1830,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -1832,7 +1863,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -1864,7 +1896,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -1896,7 +1929,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -1928,7 +1962,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -1960,7 +1995,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -1992,7 +2028,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -2024,7 +2061,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -2056,7 +2094,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -2088,7 +2127,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -2120,7 +2160,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -2152,7 +2193,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
@@ -2184,7 +2226,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 220
         }
       ],
       "diameters": [
