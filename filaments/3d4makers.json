@@ -227,6 +227,9 @@
           "hex": "1a1a1a",
           "codes": [
             "ABSES-BK-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632470000"
           ]
         },
         {
@@ -234,6 +237,9 @@
           "hex": "d4c4a8",
           "codes": [
             "ABSES-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632470048"
           ]
         }
       ],
@@ -297,6 +303,9 @@
           "hex": "d4c4a8",
           "codes": [
             "ASAXX-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632470345"
           ]
         },
         {
@@ -304,6 +313,9 @@
           "hex": "1a1a1a",
           "codes": [
             "ASAXX-9011-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632470383"
           ]
         }
       ],
@@ -336,6 +348,9 @@
           "hex": "d4c4a8",
           "codes": [
             "ASAXX-0000-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632470352"
           ]
         },
         {
@@ -343,6 +358,9 @@
           "hex": "1a1a1a",
           "codes": [
             "ASAXX-9011-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632470390"
           ]
         }
       ],
@@ -364,17 +382,110 @@
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Nt",
+          "hex": "f5f5f5",
+          "codes": [
+            "LPAHT-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632470925"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        260,
+        285
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PAHT 9825 NT Filament {color_name}",
+      "material": "PAHT",
+      "density": 1.15,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Nt",
+          "hex": "f5f5f5",
+          "codes": [
+            "LPAHT-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632470932"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        260,
+        285
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PAHT 9825 NT Filament {color_name}",
+      "material": "PAHT",
+      "density": 1.15,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 260
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Nt",
+          "hex": "f5f5f5",
+          "codes": [
+            "LPAHT-0000-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632470956"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        260,
+        285
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PAHT 9825 NT Filament {color_name}",
+      "material": "PAHT",
+      "density": 1.15,
+      "weights": [
         {
           "weight": 2300,
           "spool_type": "plastic"
@@ -389,10 +500,10 @@
           "name": "Nt",
           "hex": "f5f5f5",
           "codes": [
-            "LPAHT-0000-175-500-3D4M",
-            "LPAHT-0000-175-750-3D4M",
-            "LPAHT-0000-175-2300-3D4M",
-            "LPAHT-0000-175-1000-3D4M"
+            "LPAHT-0000-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632470949"
           ]
         }
       ],
@@ -414,12 +525,74 @@
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Bk",
+          "hex": "1a1a1a",
+          "codes": [
+            "LPAHT-9936-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471007"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        250,
+        280
+      ],
+      "bed_temp_range": [
+        70,
+        80
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PAHT 9936 BK Filament {color_name}",
+      "material": "PAHT",
+      "density": 1.15,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Bk",
+          "hex": "1a1a1a",
+          "codes": [
+            "LPAHT-9936-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471014"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        250,
+        280
+      ],
+      "bed_temp_range": [
+        70,
+        80
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PAHT 9936 BK Filament {color_name}",
+      "material": "PAHT",
+      "density": 1.15,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
@@ -435,9 +608,10 @@
           "name": "Bk",
           "hex": "1a1a1a",
           "codes": [
-            "LPAHT-9936-175-500-3D4M",
-            "LPAHT-9936-175-750-3D4M",
             "LPAHT-9936-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632471021"
           ]
         }
       ],
@@ -459,12 +633,74 @@
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Bk",
+          "hex": "1a1a1a",
+          "codes": [
+            "LPAFR-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471182"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        265,
+        290
+      ],
+      "bed_temp_range": [
+        80,
+        90
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PAHT KK 50056 BK FR Filament {color_name}",
+      "material": "PAHT",
+      "density": 1.15,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Bk",
+          "hex": "1a1a1a",
+          "codes": [
+            "LPAFR-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471199"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        265,
+        290
+      ],
+      "bed_temp_range": [
+        80,
+        90
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PAHT KK 50056 BK FR Filament {color_name}",
+      "material": "PAHT",
+      "density": 1.15,
+      "weights": [
         {
           "weight": 2300,
           "spool_type": "plastic"
@@ -479,9 +715,10 @@
           "name": "Bk",
           "hex": "1a1a1a",
           "codes": [
-            "LPAFR-0000-175-500-3D4M",
-            "LPAFR-0000-175-750-3D4M",
             "LPAFR-0000-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632471205"
           ]
         }
       ],
@@ -503,12 +740,78 @@
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Bk",
+          "hex": "1a1a1a",
+          "codes": [
+            "PAHTC-9742-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471069"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        260,
+        290
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "Luvocom® 3F PAHT CF 9742 BK Filament {color_name}",
+      "material": "PAHT-CF",
+      "density": 1.2,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Bk",
+          "hex": "1a1a1a",
+          "codes": [
+            "PAHTC-9742-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471076"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        260,
+        290
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "Luvocom® 3F PAHT CF 9742 BK Filament {color_name}",
+      "material": "PAHT-CF",
+      "density": 1.2,
+      "weights": [
         {
           "weight": 2300,
           "spool_type": "plastic"
@@ -523,9 +826,10 @@
           "name": "Bk",
           "hex": "1a1a1a",
           "codes": [
-            "PAHTC-9742-175-500-3D4M",
-            "PAHTC-9742-175-750-3D4M",
             "PAHTC-9742-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632471083"
           ]
         }
       ],
@@ -549,12 +853,78 @@
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Bk",
+          "hex": "1a1a1a",
+          "codes": [
+            "PAHTC-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471120"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        260,
+        290
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "Luvocom® 3F PAHT CF 9891 BK Filament {color_name}",
+      "material": "PAHT-CF",
+      "density": 1.2,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Bk",
+          "hex": "1a1a1a",
+          "codes": [
+            "PAHTC-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471137"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        260,
+        290
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "Luvocom® 3F PAHT CF 9891 BK Filament {color_name}",
+      "material": "PAHT-CF",
+      "density": 1.2,
+      "weights": [
         {
           "weight": 2300,
           "spool_type": "plastic"
@@ -569,9 +939,10 @@
           "name": "Bk",
           "hex": "1a1a1a",
           "codes": [
-            "PAHTC-0000-175-500-3D4M",
-            "PAHTC-0000-175-750-3D4M",
             "PAHTC-0000-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632471144"
           ]
         }
       ],
@@ -595,11 +966,173 @@
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "FC8XX-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632470420"
+          ]
         },
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "FC8XX-BLCK-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632470482"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "2e7d32",
+          "codes": [
+            "FC8XX-GREN-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632470543"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "c41e2a",
+          "codes": [
+            "FC8XX-RED-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632470604"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "1e3a8a",
+          "codes": [
+            "FC8XX-BLUE-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632470666"
+          ]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "808080",
+          "codes": [
+            "FC8XX-DAGR-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632470727"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ]
+    },
+    {
+      "name": "Facilan™ C8 Filament {color_name}",
+      "material": "PCL",
+      "density": 1.1,
+      "weights": [
         {
           "weight": 2300,
           "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "FC8XX-0000-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632470437"
+          ]
         },
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "FC8XX-BLCK-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632470499"
+          ]
+        },
+        {
+          "name": "Green",
+          "hex": "2e7d32",
+          "codes": [
+            "FC8XX-GREN-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632470550"
+          ]
+        },
+        {
+          "name": "Red",
+          "hex": "c41e2a",
+          "codes": [
+            "FC8XX-RED-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632470611"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "1e3a8a",
+          "codes": [
+            "FC8XX-BLUE-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632470673"
+          ]
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "808080",
+          "codes": [
+            "FC8XX-DAGR-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632470734"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ]
+    },
+    {
+      "name": "Facilan™ C8 Filament {color_name}",
+      "material": "PCL",
+      "density": 1.1,
+      "weights": [
         {
           "weight": 4500,
           "spool_type": "plastic"
@@ -614,54 +1147,60 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "FC8XX-0000-175-750-3D4M",
-            "FC8XX-0000-175-2300-3D4M",
             "FC8XX-0000-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632470444"
           ]
         },
         {
           "name": "Black",
           "hex": "1a1a1a",
           "codes": [
-            "FC8XX-BLCK-175-750-3D4M",
-            "FC8XX-BLCK-175-2300-3D4M",
             "FC8XX-BLCK-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632470505"
           ]
         },
         {
           "name": "Green",
           "hex": "2e7d32",
           "codes": [
-            "FC8XX-GREN-175-750-3D4M",
-            "FC8XX-GREN-175-2300-3D4M",
             "FC8XX-GREN-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632470567"
           ]
         },
         {
           "name": "Red",
           "hex": "c41e2a",
           "codes": [
-            "FC8XX-RED-175-750-3D4M",
-            "FC8XX-RED-175-2300-3D4M",
             "FC8XX-RED-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632470628"
           ]
         },
         {
           "name": "Blue",
           "hex": "1e3a8a",
           "codes": [
-            "FC8XX-BLUE-175-750-3D4M",
-            "FC8XX-BLUE-175-2300-3D4M",
             "FC8XX-BLUE-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632470680"
           ]
         },
         {
           "name": "Dark Grey",
           "hex": "808080",
           "codes": [
-            "FC8XX-DAGR-175-750-3D4M",
-            "FC8XX-DAGR-175-2300-3D4M",
             "FC8XX-DAGR-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632470741"
           ]
         }
       ],
@@ -695,6 +1234,9 @@
           "hex": "d4c4a8",
           "codes": [
             "FCHT-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632470789"
           ]
         }
       ],
@@ -716,12 +1258,74 @@
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "FORTO-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632470802"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        130,
+        170
+      ],
+      "bed_temp_range": [
+        30,
+        45
+      ]
+    },
+    {
+      "name": "Facilan™ Ortho Filament {color_name}",
+      "material": "PCL",
+      "density": 1.1,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "FORTO-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632470819"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        130,
+        170
+      ],
+      "bed_temp_range": [
+        30,
+        45
+      ]
+    },
+    {
+      "name": "Facilan™ Ortho Filament {color_name}",
+      "material": "PCL",
+      "density": 1.1,
+      "weights": [
         {
           "weight": 2300,
           "spool_type": "plastic"
@@ -736,9 +1340,10 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "FORTO-0000-175-500-3D4M",
-            "FORTO-0000-175-750-3D4M",
             "FORTO-0000-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632470826"
           ]
         }
       ],
@@ -760,7 +1365,38 @@
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "FPCL1-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632470864"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        130,
+        170
+      ],
+      "bed_temp_range": [
+        30,
+        45
+      ]
+    },
+    {
+      "name": "Facilan™ PCL 100 Filament {color_name}",
+      "material": "PCL",
+      "density": 1.1,
+      "weights": [
         {
           "weight": 2300,
           "spool_type": "plastic"
@@ -775,8 +1411,10 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "FPCL1-0000-175-750-3D4M",
             "FPCL1-0000-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632470871"
           ]
         }
       ],
@@ -797,22 +1435,146 @@
         {
           "weight": 200,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "LPEEK-0000-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632471267"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        390,
+        440
+      ],
+      "bed_temp_range": [
+        120,
+        120
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PEEK 9581 NT Filament {color_name}",
+      "material": "PEEK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "LPEEK-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471243"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        390,
+        440
+      ],
+      "bed_temp_range": [
+        120,
+        120
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PEEK 9581 NT Filament {color_name}",
+      "material": "PEEK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "LPEEK-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471250"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        390,
+        440
+      ],
+      "bed_temp_range": [
+        120,
+        120
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PEEK 9581 NT Filament {color_name}",
+      "material": "PEEK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 260
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "LPEEK-0000-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632471274"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        390,
+        440
+      ],
+      "bed_temp_range": [
+        120,
+        120
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PEEK 9581 NT Filament {color_name}",
+      "material": "PEEK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 2000,
           "spool_type": "plastic",
@@ -828,11 +1590,10 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "LPEEK-0000-175-500-3D4M",
-            "LPEEK-0000-175-750-3D4M",
-            "LPEEK-0000-175-200-3D4M",
-            "LPEEK-0000-175-1000-3D4M",
             "LPEEK-0000-175-2000-3D4M"
+          ],
+          "eans": [
+            "8721632471281"
           ]
         }
       ],
@@ -909,17 +1670,110 @@
         {
           "weight": 200,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEEKX-0000-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632471632"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        370,
+        420
+      ],
+      "bed_temp_range": [
+        120,
+        150
+      ]
+    },
+    {
+      "name": "PEEK Filament {color_name}",
+      "material": "PEEK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEEKX-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471618"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        370,
+        420
+      ],
+      "bed_temp_range": [
+        120,
+        150
+      ]
+    },
+    {
+      "name": "PEEK Filament {color_name}",
+      "material": "PEEK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEEKX-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471625"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        370,
+        420
+      ],
+      "bed_temp_range": [
+        120,
+        150
+      ]
+    },
+    {
+      "name": "PEEK Filament {color_name}",
+      "material": "PEEK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
@@ -935,10 +1789,10 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "PEEKX-0000-175-500-3D4M",
-            "PEEKX-0000-175-750-3D4M",
-            "PEEKX-0000-175-200-3D4M",
             "PEEKX-0000-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632471649"
           ]
         }
       ],
@@ -959,12 +1813,74 @@
         {
           "weight": 200,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "RPEEK-0000-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632473476"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        400,
+        450
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "R PEEK Filament {color_name}",
+      "material": "PEEK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "RPEEK-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632473452"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        400,
+        450
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "R PEEK Filament {color_name}",
+      "material": "PEEK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
@@ -980,9 +1896,10 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "RPEEK-0000-175-500-3D4M",
-            "RPEEK-0000-175-750-3D4M",
-            "RPEEK-0000-175-200-3D4M"
+            "RPEEK-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632473469"
           ]
         }
       ],
@@ -1003,17 +1920,116 @@
         {
           "weight": 200,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Bk",
+          "hex": "1a1a1a",
+          "codes": [
+            "PEEKC-0000-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632471335"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        400,
+        450
+      ],
+      "bed_temp_range": [
+        110,
+        150
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "Luvocom® 3F PEEK CF 9676 BK Filament {color_name}",
+      "material": "PEEK-CF",
+      "density": 1.35,
+      "weights": [
         {
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Bk",
+          "hex": "1a1a1a",
+          "codes": [
+            "PEEKC-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471342"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        400,
+        450
+      ],
+      "bed_temp_range": [
+        110,
+        150
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "Luvocom® 3F PEEK CF 9676 BK Filament {color_name}",
+      "material": "PEEK-CF",
+      "density": 1.35,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Bk",
+          "hex": "1a1a1a",
+          "codes": [
+            "PEEKC-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471359"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        400,
+        450
+      ],
+      "bed_temp_range": [
+        110,
+        150
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "Luvocom® 3F PEEK CF 9676 BK Filament {color_name}",
+      "material": "PEEK-CF",
+      "density": 1.35,
+      "weights": [
         {
           "weight": 2000,
           "spool_type": "plastic",
@@ -1029,10 +2045,10 @@
           "name": "Bk",
           "hex": "1a1a1a",
           "codes": [
-            "PEEKC-0000-175-200-3D4M",
-            "PEEKC-0000-175-500-3D4M",
-            "PEEKC-0000-175-750-3D4M",
             "PEEKC-0000-175-2000-3D4M"
+          ],
+          "eans": [
+            "8721632471366"
           ]
         }
       ],
@@ -1055,12 +2071,74 @@
         {
           "weight": 200,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Gy",
+          "hex": "808080",
+          "codes": [
+            "LPEI-0000-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632471397"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        400,
+        450
+      ],
+      "bed_temp_range": [
+        130,
+        150
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PEI 50236 GY Filament {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Gy",
+          "hex": "808080",
+          "codes": [
+            "LPEI-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471410"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        400,
+        450
+      ],
+      "bed_temp_range": [
+        130,
+        150
+      ]
+    },
+    {
+      "name": "Luvocom® 3F PEI 50236 GY Filament {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
@@ -1076,9 +2154,10 @@
           "name": "Gy",
           "hex": "808080",
           "codes": [
-            "LPEI-0000-175-200-3D4M",
-            "LPEI-0000-175-750-3D4M",
-            "LPEI-0000-175-500-3D4M"
+            "LPEI-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471403"
           ]
         }
       ],
@@ -1099,12 +2178,74 @@
         {
           "weight": 200,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEI10-0000-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632471762"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        355,
+        390
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "PEI Ultem 1000 Filament {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEI10-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471779"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        355,
+        390
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "PEI Ultem 1000 Filament {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
@@ -1120,9 +2261,10 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "PEI10-0000-175-750-3D4M",
-            "PEI10-0000-175-200-3D4M",
-            "PEI10-0000-175-500-3D4M"
+            "PEI10-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471755"
           ]
         }
       ],
@@ -1143,22 +2285,146 @@
         {
           "weight": 200,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEI11-0000-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632471694"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        360,
+        400
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "PEI Ultem 1010 Filament {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEI11-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471670"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        360,
+        400
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "PEI Ultem 1010 Filament {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEI11-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471687"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        360,
+        400
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "PEI Ultem 1010 Filament {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 260
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEI11-0000-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632471700"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        360,
+        400
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "PEI Ultem 1010 Filament {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 2000,
           "spool_type": "plastic",
@@ -1174,11 +2440,10 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "PEI11-0000-175-500-3D4M",
-            "PEI11-0000-175-750-3D4M",
-            "PEI11-0000-175-200-3D4M",
-            "PEI11-0000-175-1000-3D4M",
             "PEI11-0000-175-2000-3D4M"
+          ],
+          "eans": [
+            "8721632471717"
           ]
         }
       ],
@@ -1199,22 +2464,226 @@
         {
           "weight": 200,
           "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEI90-0000-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632471816"
+          ]
         },
+        {
+          "name": "Light grey",
+          "hex": "808080",
+          "codes": [
+            "PEI90-LGRY-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632471915"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "PEI90-BLCK-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632471991"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        350,
+        380
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "PEI Ultem 9085 Filament {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEI90-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471793"
+          ]
         },
+        {
+          "name": "Light grey",
+          "hex": "808080",
+          "codes": [
+            "PEI90-LGRY-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471892"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "PEI90-BLCK-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632471977"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        350,
+        380
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "PEI Ultem 9085 Filament {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEI90-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471809"
+          ]
         },
+        {
+          "name": "Light grey",
+          "hex": "808080",
+          "codes": [
+            "PEI90-LGRY-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471908"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "PEI90-BLCK-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632471984"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        350,
+        380
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "PEI Ultem 9085 Filament {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 260
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEI90-0000-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632471823"
+          ]
         },
+        {
+          "name": "Light grey",
+          "hex": "808080",
+          "codes": [
+            "PEI90-LGRY-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632471922"
+          ]
+        },
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "PEI90-BLCK-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632472004"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        350,
+        380
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "PEI Ultem 9085 Filament {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 2000,
           "spool_type": "plastic",
@@ -1230,33 +2699,30 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "PEI90-0000-175-500-3D4M",
-            "PEI90-0000-175-750-3D4M",
-            "PEI90-0000-175-200-3D4M",
-            "PEI90-0000-175-1000-3D4M",
             "PEI90-0000-175-2000-3D4M"
+          ],
+          "eans": [
+            "8721632471830"
           ]
         },
         {
           "name": "Light grey",
           "hex": "808080",
           "codes": [
-            "PEI90-LGRY-175-500-3D4M",
-            "PEI90-LGRY-175-750-3D4M",
-            "PEI90-LGRY-175-200-3D4M",
-            "PEI90-LGRY-175-1000-3D4M",
             "PEI90-LGRY-175-2000-3D4M"
+          ],
+          "eans": [
+            "8721632472066"
           ]
         },
         {
           "name": "Black",
           "hex": "1a1a1a",
           "codes": [
-            "PEI90-BLCK-175-500-3D4M",
-            "PEI90-BLCK-175-750-3D4M",
-            "PEI90-BLCK-175-200-3D4M",
-            "PEI90-BLCK-175-1000-3D4M",
             "PEI90-BLCK-175-2000-3D4M"
+          ],
+          "eans": [
+            "8721632472073"
           ]
         }
       ],
@@ -1277,22 +2743,146 @@
         {
           "weight": 200,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEKKA-0000-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632472097"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        340,
+        380
+      ],
+      "bed_temp_range": [
+        120,
+        150
+      ]
+    },
+    {
+      "name": "PEKK-A Filament {color_name}",
+      "material": "PEKK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEKKA-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632472080"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        340,
+        380
+      ],
+      "bed_temp_range": [
+        120,
+        150
+      ]
+    },
+    {
+      "name": "PEKK-A Filament {color_name}",
+      "material": "PEKK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEKKA-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472103"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        340,
+        380
+      ],
+      "bed_temp_range": [
+        120,
+        150
+      ]
+    },
+    {
+      "name": "PEKK-A Filament {color_name}",
+      "material": "PEKK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 260
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PEKKA-0000-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632472110"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        340,
+        380
+      ],
+      "bed_temp_range": [
+        120,
+        150
+      ]
+    },
+    {
+      "name": "PEKK-A Filament {color_name}",
+      "material": "PEKK",
+      "density": 1.3,
+      "weights": [
         {
           "weight": 2000,
           "spool_type": "plastic",
@@ -1308,11 +2898,10 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "PEKKA-0000-175-500-3D4M",
-            "PEKKA-0000-175-200-3D4M",
-            "PEKKA-0000-175-750-3D4M",
-            "PEKKA-0000-175-1000-3D4M",
             "PEKKA-0000-175-2000-3D4M"
+          ],
+          "eans": [
+            "8721632472127"
           ]
         }
       ],
@@ -1334,16 +2923,247 @@
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Titanium",
+          "hex": "808080",
+          "codes": [
+            "PETGX-TITA-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472325"
+          ]
         },
+        {
+          "name": "Orange (RAL2008)",
+          "hex": "808080",
+          "codes": [
+            "PETGX-2008-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472356"
+          ]
+        },
+        {
+          "name": "Transparent",
+          "hex": "ffffff",
+          "codes": [
+            "PETGX-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472370"
+          ]
+        },
+        {
+          "name": "Green (RAL6029)",
+          "hex": "2e7d32",
+          "codes": [
+            "PETGX-6029-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472394"
+          ]
+        },
+        {
+          "name": "Blue (RAL5002)",
+          "hex": "1e3a8a",
+          "codes": [
+            "PETGX-5002-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472424"
+          ]
+        },
+        {
+          "name": "Red (RAL3020)",
+          "hex": "c41e2a",
+          "codes": [
+            "PETGX-3020-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472448"
+          ]
+        },
+        {
+          "name": "White (RAL9003)",
+          "hex": "f5f5f5",
+          "codes": [
+            "PETGX-9003-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472486"
+          ]
+        },
+        {
+          "name": "Black (RAL9011)",
+          "hex": "1a1a1a",
+          "codes": [
+            "PETGX-9011-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472523"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ]
+    },
+    {
+      "name": "PETG Filament {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 260
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Titanium",
+          "hex": "808080"
         },
+        {
+          "name": "Orange (RAL2008)",
+          "hex": "808080"
+        },
+        {
+          "name": "Transparent",
+          "hex": "ffffff"
+        },
+        {
+          "name": "Green (RAL6029)",
+          "hex": "2e7d32"
+        },
+        {
+          "name": "Blue (RAL5002)",
+          "hex": "1e3a8a"
+        },
+        {
+          "name": "Red (RAL3020)",
+          "hex": "c41e2a"
+        },
+        {
+          "name": "White (RAL9003)",
+          "hex": "f5f5f5"
+        },
+        {
+          "name": "Black (RAL9011)",
+          "hex": "1a1a1a",
+          "codes": [
+            "PETGX-9011-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632472530"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ]
+    },
+    {
+      "name": "PETG Filament {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 2300,
           "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Titanium",
+          "hex": "808080"
         },
+        {
+          "name": "Orange (RAL2008)",
+          "hex": "808080"
+        },
+        {
+          "name": "Transparent",
+          "hex": "ffffff"
+        },
+        {
+          "name": "Green (RAL6029)",
+          "hex": "2e7d32"
+        },
+        {
+          "name": "Blue (RAL5002)",
+          "hex": "1e3a8a"
+        },
+        {
+          "name": "Red (RAL3020)",
+          "hex": "c41e2a",
+          "codes": [
+            "PETGX-3020-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632472455"
+          ]
+        },
+        {
+          "name": "White (RAL9003)",
+          "hex": "f5f5f5",
+          "codes": [
+            "PETGX-9003-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632472493"
+          ]
+        },
+        {
+          "name": "Black (RAL9011)",
+          "hex": "1a1a1a",
+          "codes": [
+            "PETGX-9011-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632472547"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ]
+    },
+    {
+      "name": "PETG Filament {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
         {
           "weight": 4500,
           "spool_type": "plastic"
@@ -1358,65 +3178,62 @@
           "name": "Titanium",
           "hex": "808080",
           "codes": [
-            "PETGX-TITA-175-750-3D4M",
             "PETGX-TITA-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632472332"
           ]
         },
         {
           "name": "Orange (RAL2008)",
-          "hex": "808080",
-          "codes": [
-            "PETGX-2008-175-750-3D4M"
-          ]
+          "hex": "808080"
         },
         {
           "name": "Transparent",
-          "hex": "ffffff",
-          "codes": [
-            "PETGX-0000-175-750-3D4M"
-          ]
+          "hex": "ffffff"
         },
         {
           "name": "Green (RAL6029)",
           "hex": "2e7d32",
           "codes": [
-            "PETGX-6029-175-750-3D4M",
             "PETGX-6029-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632472400"
           ]
         },
         {
           "name": "Blue (RAL5002)",
-          "hex": "1e3a8a",
-          "codes": [
-            "PETGX-5002-175-750-3D4M"
-          ]
+          "hex": "1e3a8a"
         },
         {
           "name": "Red (RAL3020)",
           "hex": "c41e2a",
           "codes": [
-            "PETGX-3020-175-750-3D4M",
-            "PETGX-3020-175-2300-3D4M",
             "PETGX-3020-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632472462"
           ]
         },
         {
           "name": "White (RAL9003)",
           "hex": "f5f5f5",
           "codes": [
-            "PETGX-9003-175-750-3D4M",
-            "PETGX-9003-175-2300-3D4M",
             "PETGX-9003-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632472509"
           ]
         },
         {
           "name": "Black (RAL9011)",
           "hex": "1a1a1a",
           "codes": [
-            "PETGX-9011-175-750-3D4M",
-            "PETGX-9011-175-1000-3D4M",
-            "PETGX-9011-175-2300-3D4M",
             "PETGX-9011-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632472554"
           ]
         }
       ],
@@ -1438,29 +3255,227 @@
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "PETCF-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632472189"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        240,
+        260
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "PETG Carbon Filament {color_name}",
+      "material": "PETG-CF",
+      "density": 1.35,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "PETCF-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472196"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        240,
+        260
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "PETG Carbon Filament {color_name}",
+      "material": "PETG-CF",
+      "density": 1.35,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 260
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "PETCF-0000-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632472202"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        240,
+        260
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "PETG Carbon Filament {color_name}",
+      "material": "PETG-CF",
+      "density": 1.35,
+      "weights": [
         {
           "weight": 2300,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "PETCF-0000-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632472219"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        240,
+        260
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "PETG Carbon Filament {color_name}",
+      "material": "PETG-CF",
+      "density": 1.35,
+      "weights": [
         {
           "weight": 3000,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "PETCF-0000-175-3000-3D4M"
+          ],
+          "eans": [
+            "8721632472240"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        240,
+        260
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "PETG Carbon Filament {color_name}",
+      "material": "PETG-CF",
+      "density": 1.35,
+      "weights": [
         {
           "weight": 4500,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "PETCF-0000-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632472226"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        240,
+        260
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ],
+      "fill": "carbon fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "PETG Carbon Filament {color_name}",
+      "material": "PETG-CF",
+      "density": 1.35,
+      "weights": [
         {
           "weight": 8000,
           "spool_type": "plastic"
@@ -1475,13 +3490,10 @@
           "name": "Black",
           "hex": "1a1a1a",
           "codes": [
-            "PETCF-0000-175-500-3D4M",
-            "PETCF-0000-175-750-3D4M",
-            "PETCF-0000-175-1000-3D4M",
-            "PETCF-0000-175-2300-3D4M",
-            "PETCF-0000-175-4500-3D4M",
-            "PETCF-0000-175-8000-3D4M",
-            "PETCF-0000-175-3000-3D4M"
+            "PETCF-0000-175-8000-3D4M"
+          ],
+          "eans": [
+            "8721632472233"
           ]
         }
       ],
@@ -1504,12 +3516,94 @@
         {
           "weight": 200,
           "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PIZ2Z-NT-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632472615"
+          ]
         },
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "PIZ2Z-BK-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632472677"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        390,
+        410
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "PI Z2 Filament {color_name}",
+      "material": "PI",
+      "density": 1.38,
+      "weights": [
         {
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PIZ2Z-NT-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632472608"
+          ]
         },
+        {
+          "name": "Black",
+          "hex": "1a1a1a",
+          "codes": [
+            "PIZ2Z-BK-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632472660"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        390,
+        410
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ]
+    },
+    {
+      "name": "PI Z2 Filament {color_name}",
+      "material": "PI",
+      "density": 1.38,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
@@ -1525,18 +3619,20 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "PIZ2Z-NT-175-750-3D4M",
-            "PIZ2Z-NT-175-500-3D4M",
-            "PIZ2Z-NT-175-200-3D4M"
+            "PIZ2Z-NT-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472592"
           ]
         },
         {
           "name": "Black",
           "hex": "1a1a1a",
           "codes": [
-            "PIZ2Z-BK-175-750-3D4M",
-            "PIZ2Z-BK-175-500-3D4M",
-            "PIZ2Z-BK-175-200-3D4M"
+            "PIZ2Z-BK-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472653"
           ]
         }
       ],
@@ -1609,22 +3705,264 @@
           "weight": 750,
           "spool_type": "plastic",
           "spool_weight": 220
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Orange (RAL 2008)",
+          "hex": "808080",
+          "codes": [
+            "PLAXX-2008-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472714"
+          ]
         },
+        {
+          "name": "Blue (RAL 5002)",
+          "hex": "1e3a8a",
+          "codes": [
+            "PLAXX-5002-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472752"
+          ]
+        },
+        {
+          "name": "Red (RAL 3020)",
+          "hex": "c41e2a",
+          "codes": [
+            "PLAXX-3020-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472790"
+          ]
+        },
+        {
+          "name": "Green (RAL 6029)",
+          "hex": "2e7d32",
+          "codes": [
+            "PLAXX-6029-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472844"
+          ]
+        },
+        {
+          "name": "Black (RAL 9011)",
+          "hex": "1a1a1a",
+          "codes": [
+            "PLAXX-9011-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472899"
+          ]
+        },
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PLAXX-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632472967"
+          ]
+        },
+        {
+          "name": "White (RAL 9003)",
+          "hex": "f5f5f5",
+          "codes": [
+            "PLAXX-9003-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632473001"
+          ]
+        },
+        {
+          "name": "Yellow (RAL 1023)",
+          "hex": "808080",
+          "codes": [
+            "PLAXX-1023-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632473063"
+          ]
+        },
+        {
+          "name": "Apple Green (RAL 6018)",
+          "hex": "2e7d32",
+          "codes": [
+            "PLAXX-6018-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632473100"
+          ]
+        },
+        {
+          "name": "Sky Blue (RAL 5015)",
+          "hex": "1e3a8a",
+          "codes": [
+            "PLAXX-5015-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632473155"
+          ]
+        },
+        {
+          "name": "Light Grey (RAL 7035)",
+          "hex": "808080",
+          "codes": [
+            "PLAXX-7035-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632473193"
+          ]
+        },
+        {
+          "name": "Silver (RAL 9006)",
+          "hex": "808080",
+          "codes": [
+            "PLAXX-9006-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632473254"
+          ]
+        },
+        {
+          "name": "Gold (RAL 1036)",
+          "hex": "808080",
+          "codes": [
+            "PLAXX-1036-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632473308"
+          ]
+        },
+        {
+          "name": "Iron Grey (RAL 7011)",
+          "hex": "808080",
+          "codes": [
+            "PLAXX-7011-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632473346"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        180,
+        220
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ]
+    },
+    {
+      "name": "PLA Filament {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 260
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Orange (RAL 2008)",
+          "hex": "808080"
         },
+        {
+          "name": "Blue (RAL 5002)",
+          "hex": "1e3a8a"
+        },
+        {
+          "name": "Red (RAL 3020)",
+          "hex": "c41e2a"
+        },
+        {
+          "name": "Green (RAL 6029)",
+          "hex": "2e7d32"
+        },
+        {
+          "name": "Black (RAL 9011)",
+          "hex": "1a1a1a"
+        },
+        {
+          "name": "Natural",
+          "hex": "d4c4a8"
+        },
+        {
+          "name": "White (RAL 9003)",
+          "hex": "f5f5f5"
+        },
+        {
+          "name": "Yellow (RAL 1023)",
+          "hex": "808080"
+        },
+        {
+          "name": "Apple Green (RAL 6018)",
+          "hex": "2e7d32",
+          "codes": [
+            "PLAXX-6018-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632473117"
+          ]
+        },
+        {
+          "name": "Sky Blue (RAL 5015)",
+          "hex": "1e3a8a"
+        },
+        {
+          "name": "Light Grey (RAL 7035)",
+          "hex": "808080"
+        },
+        {
+          "name": "Silver (RAL 9006)",
+          "hex": "808080"
+        },
+        {
+          "name": "Gold (RAL 1036)",
+          "hex": "808080"
+        },
+        {
+          "name": "Iron Grey (RAL 7011)",
+          "hex": "808080",
+          "codes": [
+            "PLAXX-7011-175-1000-3D4M"
+          ],
+          "eans": [
+            "8721632473353"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        180,
+        220
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ]
+    },
+    {
+      "name": "PLA Filament {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
         {
           "weight": 2300,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 4500,
-          "spool_type": "plastic"
-        },
-        {
-          "weight": 8000,
           "spool_type": "plastic"
         }
       ],
@@ -1637,123 +3975,351 @@
           "name": "Orange (RAL 2008)",
           "hex": "808080",
           "codes": [
-            "PLAXX-2008-175-750-3D4M",
             "PLAXX-2008-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632472721"
           ]
         },
         {
           "name": "Blue (RAL 5002)",
           "hex": "1e3a8a",
           "codes": [
-            "PLAXX-5002-175-750-3D4M",
             "PLAXX-5002-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632472769"
           ]
         },
         {
           "name": "Red (RAL 3020)",
           "hex": "c41e2a",
           "codes": [
-            "PLAXX-3020-175-750-3D4M",
-            "PLAXX-3020-175-2300-3D4M",
-            "PLAXX-3020-175-4500-3D4M"
+            "PLAXX-3020-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632472806"
           ]
         },
         {
           "name": "Green (RAL 6029)",
           "hex": "2e7d32",
           "codes": [
-            "PLAXX-6029-175-750-3D4M",
-            "PLAXX-6029-175-2300-3D4M",
-            "PLAXX-6029-175-4500-3D4M"
+            "PLAXX-6029-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632472851"
           ]
         },
         {
           "name": "Black (RAL 9011)",
           "hex": "1a1a1a",
           "codes": [
-            "PLAXX-9011-175-750-3D4M",
-            "PLAXX-9011-175-2300-3D4M",
-            "PLAXX-9011-175-4500-3D4M",
-            "PLAXX-9011-175-8000-3D4M"
+            "PLAXX-9011-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632472905"
           ]
         },
         {
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "PLAXX-0000-175-750-3D4M",
             "PLAXX-0000-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632472974"
           ]
         },
         {
           "name": "White (RAL 9003)",
           "hex": "f5f5f5",
           "codes": [
-            "PLAXX-9003-175-750-3D4M",
-            "PLAXX-9003-175-2300-3D4M",
-            "PLAXX-9003-175-4500-3D4M",
-            "PLAXX-9003-175-8000-3D4M"
+            "PLAXX-9003-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632473018"
           ]
         },
         {
           "name": "Yellow (RAL 1023)",
           "hex": "808080",
           "codes": [
-            "PLAXX-1023-175-750-3D4M",
             "PLAXX-1023-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632473070"
           ]
         },
         {
           "name": "Apple Green (RAL 6018)",
           "hex": "2e7d32",
           "codes": [
-            "PLAXX-6018-175-750-3D4M",
-            "PLAXX-6018-175-1000-3D4M",
             "PLAXX-6018-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632473124"
           ]
         },
         {
           "name": "Sky Blue (RAL 5015)",
           "hex": "1e3a8a",
           "codes": [
-            "PLAXX-5015-175-750-3D4M",
             "PLAXX-5015-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632473162"
           ]
         },
         {
           "name": "Light Grey (RAL 7035)",
           "hex": "808080",
           "codes": [
-            "PLAXX-7035-175-750-3D4M",
-            "PLAXX-7035-175-2300-3D4M",
-            "PLAXX-7035-175-8000-3D4M"
+            "PLAXX-7035-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632473209"
           ]
         },
         {
           "name": "Silver (RAL 9006)",
           "hex": "808080",
           "codes": [
-            "PLAXX-9006-175-750-3D4M",
-            "PLAXX-9006-175-2300-3D4M",
-            "PLAXX-9006-175-8000-3D4M"
+            "PLAXX-9006-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632473261"
           ]
         },
         {
           "name": "Gold (RAL 1036)",
           "hex": "808080",
           "codes": [
-            "PLAXX-1036-175-750-3D4M",
             "PLAXX-1036-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632473315"
           ]
         },
         {
           "name": "Iron Grey (RAL 7011)",
           "hex": "808080",
           "codes": [
-            "PLAXX-7011-175-750-3D4M",
-            "PLAXX-7011-175-1000-3D4M",
             "PLAXX-7011-175-2300-3D4M"
+          ],
+          "eans": [
+            "8721632473360"
           ]
+        }
+      ],
+      "extruder_temp_range": [
+        180,
+        220
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ]
+    },
+    {
+      "name": "PLA Filament {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 4500,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Orange (RAL 2008)",
+          "hex": "808080"
+        },
+        {
+          "name": "Blue (RAL 5002)",
+          "hex": "1e3a8a"
+        },
+        {
+          "name": "Red (RAL 3020)",
+          "hex": "c41e2a",
+          "codes": [
+            "PLAXX-3020-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632472813"
+          ]
+        },
+        {
+          "name": "Green (RAL 6029)",
+          "hex": "2e7d32",
+          "codes": [
+            "PLAXX-6029-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632472868"
+          ]
+        },
+        {
+          "name": "Black (RAL 9011)",
+          "hex": "1a1a1a",
+          "codes": [
+            "PLAXX-9011-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632472912"
+          ]
+        },
+        {
+          "name": "Natural",
+          "hex": "d4c4a8"
+        },
+        {
+          "name": "White (RAL 9003)",
+          "hex": "f5f5f5",
+          "codes": [
+            "PLAXX-9003-175-4500-3D4M"
+          ],
+          "eans": [
+            "8721632473025"
+          ]
+        },
+        {
+          "name": "Yellow (RAL 1023)",
+          "hex": "808080"
+        },
+        {
+          "name": "Apple Green (RAL 6018)",
+          "hex": "2e7d32"
+        },
+        {
+          "name": "Sky Blue (RAL 5015)",
+          "hex": "1e3a8a"
+        },
+        {
+          "name": "Light Grey (RAL 7035)",
+          "hex": "808080"
+        },
+        {
+          "name": "Silver (RAL 9006)",
+          "hex": "808080"
+        },
+        {
+          "name": "Gold (RAL 1036)",
+          "hex": "808080"
+        },
+        {
+          "name": "Iron Grey (RAL 7011)",
+          "hex": "808080"
+        }
+      ],
+      "extruder_temp_range": [
+        180,
+        220
+      ],
+      "bed_temp_range": [
+        20,
+        60
+      ]
+    },
+    {
+      "name": "PLA Filament {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 8000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Orange (RAL 2008)",
+          "hex": "808080"
+        },
+        {
+          "name": "Blue (RAL 5002)",
+          "hex": "1e3a8a"
+        },
+        {
+          "name": "Red (RAL 3020)",
+          "hex": "c41e2a"
+        },
+        {
+          "name": "Green (RAL 6029)",
+          "hex": "2e7d32"
+        },
+        {
+          "name": "Black (RAL 9011)",
+          "hex": "1a1a1a",
+          "codes": [
+            "PLAXX-9011-175-8000-3D4M"
+          ],
+          "eans": [
+            "8721632472929"
+          ]
+        },
+        {
+          "name": "Natural",
+          "hex": "d4c4a8"
+        },
+        {
+          "name": "White (RAL 9003)",
+          "hex": "f5f5f5",
+          "codes": [
+            "PLAXX-9003-175-8000-3D4M"
+          ],
+          "eans": [
+            "8721632473032"
+          ]
+        },
+        {
+          "name": "Yellow (RAL 1023)",
+          "hex": "808080"
+        },
+        {
+          "name": "Apple Green (RAL 6018)",
+          "hex": "2e7d32"
+        },
+        {
+          "name": "Sky Blue (RAL 5015)",
+          "hex": "1e3a8a"
+        },
+        {
+          "name": "Light Grey (RAL 7035)",
+          "hex": "808080",
+          "codes": [
+            "PLAXX-7035-175-8000-3D4M"
+          ],
+          "eans": [
+            "8721632473216"
+          ]
+        },
+        {
+          "name": "Silver (RAL 9006)",
+          "hex": "808080",
+          "codes": [
+            "PLAXX-9006-175-8000-3D4M"
+          ],
+          "eans": [
+            "8721632473278"
+          ]
+        },
+        {
+          "name": "Gold (RAL 1036)",
+          "hex": "808080"
+        },
+        {
+          "name": "Iron Grey (RAL 7011)",
+          "hex": "808080"
         }
       ],
       "extruder_temp_range": [
@@ -1786,6 +4352,9 @@
           "hex": "d4c4a8",
           "codes": [
             "PLLAX-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632473391"
           ]
         }
       ],
@@ -1806,12 +4375,78 @@
         {
           "weight": 700,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PPGF-0000-175-700-3D4M"
+          ],
+          "eans": [
+            "8721632473513"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "fill": "glass fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "r-UltraMarathon PP GF {color_name}",
+      "material": "PP-GF",
+      "density": 1.12,
+      "weights": [
         {
           "weight": 2000,
           "spool_type": "plastic",
           "spool_weight": 480
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PPGF-0000-175-2000-3D4M"
+          ],
+          "eans": [
+            "8721632473520"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "fill": "glass fiber",
+      "finish": "matte"
+    },
+    {
+      "name": "r-UltraMarathon PP GF {color_name}",
+      "material": "PP-GF",
+      "density": 1.12,
+      "weights": [
         {
           "weight": 4000,
           "spool_type": "plastic"
@@ -1826,9 +4461,10 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "PPGF-0000-175-700-3D4M",
-            "PPGF-0000-175-2000-3D4M",
             "PPGF-0000-175-4000-3D4M"
+          ],
+          "eans": [
+            "8721632473537"
           ]
         }
       ],
@@ -1851,12 +4487,74 @@
         {
           "weight": 200,
           "spool_type": "plastic"
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PPSUX-0000-175-200-3D4M"
+          ],
+          "eans": [
+            "8721632473438"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        390,
+        410
+      ],
+      "bed_temp_range": [
+        120,
+        220
+      ]
+    },
+    {
+      "name": "PPSU Filament {color_name}",
+      "material": "PPSU",
+      "density": 1.29,
+      "weights": [
         {
           "weight": 500,
           "spool_type": "plastic",
           "spool_weight": 200
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "country_of_origin": "NL",
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "d4c4a8",
+          "codes": [
+            "PPSUX-0000-175-500-3D4M"
+          ],
+          "eans": [
+            "8721632473414"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        390,
+        410
+      ],
+      "bed_temp_range": [
+        120,
+        220
+      ]
+    },
+    {
+      "name": "PPSU Filament {color_name}",
+      "material": "PPSU",
+      "density": 1.29,
+      "weights": [
         {
           "weight": 750,
           "spool_type": "plastic",
@@ -1872,9 +4570,10 @@
           "name": "Natural",
           "hex": "d4c4a8",
           "codes": [
-            "PPSUX-0000-175-500-3D4M",
-            "PPSUX-0000-175-750-3D4M",
-            "PPSUX-0000-175-200-3D4M"
+            "PPSUX-0000-175-750-3D4M"
+          ],
+          "eans": [
+            "8721632473421"
           ]
         }
       ],
