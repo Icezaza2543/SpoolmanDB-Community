@@ -39,13 +39,6 @@
           ]
         },
         {
-          "name": "Dark Brown",
-          "hex": "5c4033",
-          "codes": [
-            "ABS175XBRN"
-          ]
-        },
-        {
           "name": "Fire Red",
           "hex": "cc0000",
           "codes": [
@@ -159,13 +152,48 @@
       "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_ABS_Datenblatt.pdf"
     },
     {
+      "name": "ABS {color_name}",
+      "material": "ABS",
+      "density": 1.04,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 215
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        220,
+        240
+      ],
+      "bed_temp_range": [
+        90,
+        100
+      ],
+      "country_of_origin": "DE",
+      "colors": [
+        {
+          "name": "Dark Brown",
+          "hex": "5c4033",
+          "codes": [
+            "ABS175XBRN"
+          ]
+        }
+      ],
+      "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_ABS_Datenblatt.pdf"
+    },
+    {
       "name": "Matte PLA {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 215
         }
       ],
       "diameters": [
@@ -1434,7 +1462,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 230
         }
       ],
       "diameters": [
@@ -1536,7 +1565,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 215
         }
       ],
       "diameters": [
@@ -1706,7 +1736,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 215
         }
       ],
       "diameters": [
@@ -1772,7 +1803,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 215
         }
       ],
       "diameters": [
@@ -1805,7 +1837,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 215
         }
       ],
       "diameters": [
@@ -2006,7 +2039,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 215
         }
       ],
       "diameters": [
@@ -2039,7 +2073,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 230
         }
       ],
       "diameters": [
@@ -2102,7 +2137,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 215
         }
       ],
       "diameters": [
@@ -2132,7 +2168,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 230
         }
       ],
       "diameters": [
@@ -2162,7 +2199,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 230
         }
       ],
       "diameters": [
@@ -2192,7 +2230,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 215
         }
       ],
       "diameters": [
@@ -2492,7 +2531,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 215
         }
       ],
       "diameters": [
@@ -2777,6 +2817,47 @@
           ]
         },
         {
+          "name": "Natural",
+          "hex": "d8d0c0",
+          "codes": [
+            "PLAPLU175XTRA"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "codes": [
+            "PLAPLU175XWHT"
+          ]
+        }
+      ],
+      "tds_url": "https://filamentworld.de/fact-sheets/Filamentworld_PLA_Datenblatt.pdf"
+    },
+    {
+      "name": "PLA Plus {color_name}",
+      "material": "PLA+",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 260
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        190,
+        230
+      ],
+      "bed_temp_range": [
+        1,
+        75
+      ],
+      "country_of_origin": "DE",
+      "colors": [
+        {
           "name": "Blue",
           "hex": "0066cc",
           "codes": [
@@ -2798,24 +2879,10 @@
           ]
         },
         {
-          "name": "Natural",
-          "hex": "d8d0c0",
-          "codes": [
-            "PLAPLU175XTRA"
-          ]
-        },
-        {
           "name": "Red",
           "hex": "ff0000",
           "codes": [
             "PLAPLU175XRED"
-          ]
-        },
-        {
-          "name": "White",
-          "hex": "ffffff",
-          "codes": [
-            "PLAPLU175XWHT"
           ]
         }
       ],
