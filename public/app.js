@@ -1252,9 +1252,28 @@
         }
     }
 
+    function barcodeNotice(text, filaments) {
+        if (!/^(?:\d{8}|\d{12,14})$/.test(text)) return "";
+        // Check the entire catalog even when filters hide the other package.
+        const owners = filaments.filter(item =>
+            item.eans?.includes(text) || item.eans_refill?.includes(text));
+        if (owners.length < 2) return "";
+        const first = owners[0];
+        if (owners.some(item => item.weight !== first.weight || item.diameter !== first.diameter)) {
+            return "This barcode appears on multiple sizes. Check the net weight and filament diameter on the label.";
+        }
+        if (owners.some(item => item.spool_type !== first.spool_type || item.is_refill !== first.is_refill)) {
+            return "This barcode matches more than one package. Check the spool material and refill status.";
+        }
+        return "This barcode matches multiple products. Check the product name and color on the label.";
+    }
+
     function renderFilteredResults(syncUrl = true) {
         const query = catalogQuery(elements.search.value);
         showIdLookup(query);
+        const notice = document.querySelector("#barcode-notice");
+        notice.textContent = barcodeNotice(query.text, state.filaments);
+        notice.hidden = !notice.textContent;
         populateFilters(query);
 
         const material = elements.material.value;
@@ -1384,6 +1403,13 @@
     ]);
 
     function appendPackageNotice(parent, item) {
+        if (item.is_refill && ((item.manufacturer === "Filanora" && item.weight === 50)
+                || (item.manufacturer === "Protopasta" && item.weight === 100))) {
+            const note = document.createElement("p");
+            note.textContent = "This sample comes as a loose coil without a spool.";
+            parent.append(note);
+            return;
+        }
         const barcode = disputedPLA.get(item.id);
         if (!barcode) return;
         const note = document.createElement("p");

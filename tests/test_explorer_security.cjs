@@ -10,7 +10,7 @@ const context = {
     }, URL, URLSearchParams,
 };
 vm.runInNewContext(source.replace(/\}\)\(\);\s*$/, `globalThis.testApi = {
-    appendPackageNotice, documentLink, renderKnowledgeGraphChart, state, catalogQuery, matchesCatalog,
+    appendPackageNotice, barcodeNotice, documentLink, renderKnowledgeGraphChart, state, catalogQuery, matchesCatalog,
     spoolCoverage, spoolWeightLabel, catalogLink, elements, restoreCatalogFilters, loadDonkieSummary
 };
 })();`), context);
@@ -24,6 +24,17 @@ context.testApi.appendPackageNotice(notice, { id: "printwithsmile_asa_refillasaw
 assert.equal(notice.children, undefined);
 context.testApi.appendPackageNotice(notice, { id: "printwithsmile_pla_refillplawhite_850_175_c" });
 assert.equal(notice.children[0].children[1].href, "#explorer?q=8594196454317");
+context.testApi.appendPackageNotice(notice, { manufacturer: "Filanora", weight: 50, is_refill: true });
+assert.match(notice.children[0].textContent, /loose coil/);
+const barcode = "6938936706939";
+const pack = { eans: [barcode], weight: 1000, diameter: 1.75, spool_type: "plastic" };
+const { barcodeNotice } = context.testApi;
+assert.equal(barcodeNotice(barcode, [pack]), "");
+assert.equal(barcodeNotice("69389367", [pack, pack]), "");
+assert.match(barcodeNotice(barcode, [pack, { ...pack, diameter: 2.85 }]), /multiple sizes/);
+assert.match(barcodeNotice(barcode, [pack, { ...pack, spool_type: "cardboard" }]), /spool material/);
+assert.match(barcodeNotice(barcode, [pack, { ...pack, eans: null, eans_refill: [barcode], is_refill: true }]), /refill/);
+assert.match(barcodeNotice(barcode, [pack, pack]), /multiple products/);
 let option;
 context.testApi.renderKnowledgeGraphChart({ setOption: value => { option = value; } }, { graph: { nodes: [], links: [] } });
 assert.equal(option.tooltip.renderMode, 'richText', 'Untrusted chart labels must not become HTML');
