@@ -10,7 +10,7 @@ const context = {
     }, URL, URLSearchParams,
 };
 vm.runInNewContext(source.replace(/\}\)\(\);\s*$/, `globalThis.testApi = {
-    documentLink, renderKnowledgeGraphChart, state, catalogQuery, matchesCatalog,
+    appendPackageNotice, documentLink, renderKnowledgeGraphChart, state, catalogQuery, matchesCatalog,
     spoolCoverage, spoolWeightLabel, catalogLink, elements, restoreCatalogFilters, loadDonkieSummary
 };
 })();`), context);
@@ -19,6 +19,11 @@ for (const url of ['javascript:alert(1)', 'data:text/html,<script>alert(1)</scri
     assert.equal(link.href, undefined, url + ' must not be navigable');
 }
 assert.equal(context.testApi.documentLink('TDS', 'https://example.com/tds.pdf').href, 'https://example.com/tds.pdf');
+const notice = context.document.createElement("div");
+context.testApi.appendPackageNotice(notice, { id: "printwithsmile_asa_refillasawhite_850_175_r" });
+assert.equal(notice.children, undefined);
+context.testApi.appendPackageNotice(notice, { id: "printwithsmile_pla_refillplawhite_850_175_c" });
+assert.equal(notice.children[0].children[1].href, "#explorer?q=8594196454317");
 let option;
 context.testApi.renderKnowledgeGraphChart({ setOption: value => { option = value; } }, { graph: { nodes: [], links: [] } });
 assert.equal(option.tooltip.renderMode, 'richText', 'Untrusted chart labels must not become HTML');

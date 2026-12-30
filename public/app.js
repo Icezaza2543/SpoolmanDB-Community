@@ -1376,6 +1376,24 @@
         });
     }
 
+    // These historical IDs must remain addressable even after the ASA correction.
+    const disputedPLA = new Map([
+        ["printwithsmile_pla_refillplawhite_850_175_c", "8594196454317"],
+        ["printwithsmile_pla_refillplablackvolkano_850_175_c", "8594196454324"],
+        ["printwithsmile_pla_refillpladarkgrey_850_175_c", "8594196454331"],
+    ]);
+
+    function appendPackageNotice(parent, item) {
+        const barcode = disputedPLA.get(item.id);
+        if (!barcode) return;
+        const note = document.createElement("p");
+        const link = document.createElement("a");
+        link.href = "#explorer?q=" + barcode;
+        link.textContent = "View ASA refill " + barcode;
+        note.append("Unverified PLA package. The original barcode identifies ASA. ", link);
+        parent.append(note);
+    }
+
     function renderFilamentCard(item) {
         const card = document.createElement("article");
         card.className = "filament-card";
@@ -1431,7 +1449,9 @@
         note.className = "muted";
         note.textContent = "Field presence is not verification. Check the exact product and package against the linked evidence.";
         details.append(summary, list, links, note);
-        content.append(brand, title, specs, quality, details);
+        content.append(brand, title, specs, quality);
+        appendPackageNotice(content, item);
+        content.append(details);
         card.append(swatch, content);
         return card;
     }
@@ -1453,6 +1473,7 @@
         id.className = "muted";
         id.textContent = item.id || "";
         nameCell.append(name, id);
+        appendPackageNotice(nameCell, item);
         row.appendChild(nameCell);
 
         row.appendChild(textCell(item.material));

@@ -38,6 +38,8 @@ Data completeness describes which fields are present. It does **not** certify a 
 
 [Daily sync](docs/donkie-sync.md) compares merged Donkie data with Community. Each import goes through a pull request and CI. The [latest import report](docs/audits/upstream-2026-12-26.md) lists changes and items held for review. <!-- donkie-audit -->
 
+The [30 December package review](docs/audits/package-review-2026-12-30.md) covers barcode corrections, verified refills and the three Donkie decisions. Print With Smile codes 431–433 identify **ASA** refills. The historical PLA IDs remain available without these codes.
+
 Review the [empty spool weights and evidence](docs/audits/spool-weights-2026-12-28.md) and [refill decisions](docs/audits/refill-2026-12-28.md) by public ID. Check the reel design and package size before using a reference weight.
 
 We prefer manufacturer product pages, technical documents and recorded measurements. Unknown density, colors, identifiers and spool tare must not be invented. A catalog entry is reference data; check the exact package and manufacturer's current guidance.
@@ -71,18 +73,18 @@ The Explorer home page shows live tare coverage excluding refills. Catalog weigh
 
 ## Current snapshot
 
-* **Published records**: 52,420
+* **Published records**: 52,428
 
 <!-- readme-snapshot:start -->
-Last Donkie import on 2026-12-26 ([`cda62b99`](https://github.com/Donkie/SpoolmanDB/commit/cda62b99cfb0879a21124ab6219365f3e8677879)) · [Pending reviews (3)](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=reviews)
+Last Donkie import on 2026-12-26 ([`cda62b99`](https://github.com/Donkie/SpoolmanDB/commit/cda62b99cfb0879a21124ab6219365f3e8677879)) · [Pending reviews (0)](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=reviews)
 
 ### Empty spool weights
 
-33,546 of 51,368 non-refill variants have a recorded weight above zero. [Browse all brands](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=brands) or [view 17,822 missing weights](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?tare=missing) across 427 brands.
+33,354 of 51,175 non-refill variants have a recorded weight above zero. [Browse all brands](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=brands) or [view 17,821 missing weights](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?tare=missing) across 427 brands.
 
 | Brands with the most missing weights | Recorded | Missing |
 | --- | ---: | ---: |
-| [Formfutura](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Formfutura&tare=missing) | 1,824 | 665 |
+| [Formfutura](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Formfutura&tare=missing) | 1,809 | 665 |
 | [Print With Smile](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Print%20With%20Smile&tare=missing) | 247 | 444 |
 | [FiloAlfa](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=FiloAlfa&tare=missing) | 483 | 323 |
 | [Arianeplast](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Arianeplast&tare=missing) | 0 | 314 |
@@ -94,14 +96,14 @@ Last Donkie import on 2026-12-26 ([`cda62b99`](https://github.com/Donkie/Spoolma
 | --- | ---: |
 | Manufacturer source files | 494 |
 | Material definitions | 157 |
-| Source filament objects | 12,457 |
-| Color entries | 36,004 |
-| Compiled filament variants | 52,420 |
-| Source filaments with country of origin | 9,752 |
-| Source filaments with TDS/product links | 5,720 |
-| Source filaments with SDS links | 1,851 |
-| Manufacturer product code/ID entries | 12,961 |
-| EAN/GTIN entries | 2,784 |
+| Source filament objects | 12,680 |
+| Color entries | 38,550 |
+| Compiled filament variants | 52,428 |
+| Source filaments with country of origin | 9,974 |
+| Source filaments with TDS/product links | 5,833 |
+| Source filaments with SDS links | 1,909 |
+| Manufacturer product code/ID entries | 13,019 |
+| EAN/GTIN entries | 2,611 |
 | ASEAN manufacturer coverage | 24 brands / 147 source filaments |
 
 Counts in this block are generated from the current repository state. Run `python scripts/readme_snapshot.py --write` after source-data changes. The compiled variant count expands source data across color, diameter, weight, and spool combinations.
@@ -110,14 +112,14 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 9,809 |
-| `spool_type: cardboard` | 3,168 |
+| `spool_type: plastic` | 9,810 |
+| `spool_type: cardboard` | 3,261 |
 | `spool_type: metal` | 0 |
-| `spool_type: refill` (legacy) | 256 |
+| `spool_type: refill` (legacy) | 258 |
 | `spool_type: unknow` (legacy) | 26 |
 | `spool_type: null` | 0 |
-| `spool_type` omitted | 334 |
-| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 287 |
+| `spool_type` omitted | 365 |
+| Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 320 |
 <!-- readme-snapshot:end -->
 
 Source counts include repeated entries when a group is split by package. These splits keep Community-only variants on their existing IDs. They add no new variants, product codes or EANs to the compiled records.
