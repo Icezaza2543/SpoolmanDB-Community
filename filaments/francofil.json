@@ -19022,7 +19022,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 246
         }
       ],
       "diameters": [
@@ -19038,12 +19039,37 @@
           "hex": "6F727E"
         },
         {
-          "name": "Rose FME PMUC",
-          "hex": "E80078"
-        },
-        {
           "name": "Rouge",
           "hex": "E72F1D"
+        }
+      ],
+      "extruder_temp_range": [
+        235,
+        260
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "FR"
+    },
+    {
+      "name": "ASA {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Rose FME PMUC",
+          "hex": "E80078"
         }
       ],
       "extruder_temp_range": [
@@ -19063,7 +19089,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 246
         }
       ],
       "diameters": [
@@ -19093,7 +19120,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic"
+          "spool_type": "plastic",
+          "spool_weight": 246
         }
       ],
       "diameters": [
