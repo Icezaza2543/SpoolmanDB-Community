@@ -183,6 +183,16 @@ def main():
     if not report_display_name_warnings(filaments_dir, strict=args.strict_display_names):
         success = False
 
+    from scripts.package_identifiers import conflicts, regressions
+
+    if success:
+        current = conflicts(ROOT)
+        print(f"Cross-size package identifiers: {len(current)} (GTIN and manufacturer codes).")
+        if args.base_ref:
+            for error in regressions(conflicts(ROOT, args.base_ref), current):
+                print(f"ERROR package identifiers: {error}", file=sys.stderr)
+                success = False
+
     from scripts.duplicate_guard import check_duplicate_candidates
 
     print("\nChecking duplicate-candidate review guard...")
