@@ -8,8 +8,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 540
+          "legacy_id_spool_type": "plastic",
+          "is_refill": true
         }
       ],
       "diameters": [
@@ -96,11 +96,6 @@
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 540
-        },
-        {
-          "weight": 3000,
-          "spool_type": "plastic",
-          "spool_weight": 1400
         }
       ],
       "diameters": [
@@ -269,6 +264,92 @@
       ]
     },
     {
+      "name": "Budget PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_type": "plastic",
+          "spool_weight": 1400
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Coffee",
+          "hex": "8b4513"
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "00008b"
+        },
+        {
+          "name": "Green",
+          "hex": "008000"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080"
+        },
+        {
+          "name": "Latte",
+          "hex": "8b4513"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Mint",
+          "hex": "008000"
+        },
+        {
+          "name": "Olive Green",
+          "hex": "008000"
+        },
+        {
+          "name": "Orange",
+          "hex": "ffa500"
+        },
+        {
+          "name": "Pink",
+          "hex": "ff69b4"
+        },
+        {
+          "name": "Purple",
+          "hex": "800080"
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff"
+        },
+        {
+          "name": "Yellow",
+          "hex": "ffff00"
+        }
+      ],
+      "country_of_origin": "CA",
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        0,
+        60
+      ]
+    },
+    {
       "name": "CanadianMade PLA {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -378,8 +459,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 540
+          "legacy_id_spool_type": "plastic",
+          "is_refill": true
         }
       ],
       "diameters": [
@@ -808,21 +889,6 @@
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 624
-        },
-        {
-          "weight": 2000,
-          "spool_type": "plastic",
-          "spool_weight": 1080
-        },
-        {
-          "weight": 5000,
-          "spool_type": "plastic",
-          "spool_weight": 1804
-        },
-        {
-          "weight": 10000,
-          "spool_type": "plastic",
-          "spool_weight": 5400
         }
       ],
       "diameters": [
@@ -831,10 +897,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "STDPLABLK10K"
-          ]
+          "hex": "000000"
         },
         {
           "name": "Blue/White Jelly Gradient",
@@ -881,10 +944,7 @@
         },
         {
           "name": "Grey",
-          "hex": "808080",
-          "codes": [
-            "STDPLAGRY10K"
-          ]
+          "hex": "808080"
         },
         {
           "name": "Matte Black",
@@ -984,10 +1044,7 @@
         {
           "name": "Natural Transparent",
           "hex": "e8e0d0",
-          "translucent": true,
-          "codes": [
-            "STDPLANTRN10K"
-          ]
+          "translucent": true
         },
         {
           "name": "Rainbow Candy",
@@ -1036,6 +1093,346 @@
         },
         {
           "name": "White",
+          "hex": "ffffff"
+        }
+      ],
+      "country_of_origin": "CA",
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        0,
+        60
+      ]
+    },
+    {
+      "name": "Standard PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_type": "plastic",
+          "spool_weight": 1080
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 1804
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Blue/White Jelly Gradient",
+          "hexes": [
+            "0000ff",
+            "ffffff"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Crystal Gradient Cyan",
+          "hexes": [
+            "ff0000",
+            "ff7f00",
+            "ffff00",
+            "00ff00",
+            "00ffff",
+            "0000ff",
+            "8b00ff"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Dream Crystal",
+          "hex": "b8e0f0"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080"
+        },
+        {
+          "name": "Matte Black",
+          "hex": "000000",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte Blue",
+          "hex": "0000ff",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte Green",
+          "hex": "008000",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte Grey",
+          "hex": "808080",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte Rainbow Macarons",
+          "hexes": [
+            "ff0000",
+            "ff7f00",
+            "ffff00",
+            "00ff00",
+            "00ffff",
+            "0000ff",
+            "8b00ff"
+          ],
+          "multi_color_direction": "longitudinal",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte Rainbow Spring Tea",
+          "hexes": [
+            "ff0000",
+            "ff7f00",
+            "ffff00",
+            "00ff00",
+            "00ffff",
+            "0000ff",
+            "8b00ff"
+          ],
+          "multi_color_direction": "longitudinal",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte Red",
+          "hex": "ff0000",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte White",
+          "hex": "ffffff",
+          "finish": "matte",
+          "codes": [
+            "67bbc6e35dd2c"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "008000"
+        },
+        {
+          "name": "Natural Transparent",
+          "hex": "e8e0d0",
+          "translucent": true
+        },
+        {
+          "name": "Rainbow Candy",
+          "hexes": [
+            "ff0000",
+            "ff7f00",
+            "ffff00",
+            "00ff00",
+            "00ffff",
+            "0000ff",
+            "8b00ff"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Rainbow Jade",
+          "hexes": [
+            "ff0000",
+            "ff7f00",
+            "ffff00",
+            "00ff00",
+            "00ffff",
+            "0000ff",
+            "8b00ff"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Warm White",
+          "hex": "ffffff"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff"
+        }
+      ],
+      "country_of_origin": "CA",
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        0,
+        60
+      ]
+    },
+    {
+      "name": "Standard PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 10000,
+          "spool_type": "plastic",
+          "spool_weight": 5400
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "STDPLABLK10K"
+          ]
+        },
+        {
+          "name": "Blue/White Jelly Gradient",
+          "hexes": [
+            "0000ff",
+            "ffffff"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Crystal Gradient Cyan",
+          "hexes": [
+            "ff0000",
+            "ff7f00",
+            "ffff00",
+            "00ff00",
+            "00ffff",
+            "0000ff",
+            "8b00ff"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Dream Crystal",
+          "hex": "b8e0f0"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "STDPLAGRY10K"
+          ]
+        },
+        {
+          "name": "Matte Black",
+          "hex": "000000",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte Blue",
+          "hex": "0000ff",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte Green",
+          "hex": "008000",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte Grey",
+          "hex": "808080",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte Rainbow Macarons",
+          "hexes": [
+            "ff0000",
+            "ff7f00",
+            "ffff00",
+            "00ff00",
+            "00ffff",
+            "0000ff",
+            "8b00ff"
+          ],
+          "multi_color_direction": "longitudinal",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte Rainbow Spring Tea",
+          "hexes": [
+            "ff0000",
+            "ff7f00",
+            "ffff00",
+            "00ff00",
+            "00ffff",
+            "0000ff",
+            "8b00ff"
+          ],
+          "multi_color_direction": "longitudinal",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte Red",
+          "hex": "ff0000",
+          "finish": "matte"
+        },
+        {
+          "name": "Matte White",
+          "hex": "ffffff",
+          "finish": "matte",
+          "codes": [
+            "67bbc6e35dd2c"
+          ]
+        },
+        {
+          "name": "Military Green",
+          "hex": "008000"
+        },
+        {
+          "name": "Natural Transparent",
+          "hex": "e8e0d0",
+          "translucent": true,
+          "codes": [
+            "STDPLANTRN10K"
+          ]
+        },
+        {
+          "name": "Rainbow Candy",
+          "hexes": [
+            "ff0000",
+            "ff7f00",
+            "ffff00",
+            "00ff00",
+            "00ffff",
+            "0000ff",
+            "8b00ff"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Rainbow Jade",
+          "hexes": [
+            "ff0000",
+            "ff7f00",
+            "ffff00",
+            "00ff00",
+            "00ffff",
+            "0000ff",
+            "8b00ff"
+          ],
+          "multi_color_direction": "longitudinal"
+        },
+        {
+          "name": "Warm White",
+          "hex": "ffffff"
+        },
+        {
+          "name": "White",
           "hex": "ffffff",
           "codes": [
             "STDPLAWHT10K"
@@ -1061,16 +1458,10 @@
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 540
-        },
-        {
-          "weight": 5000,
-          "spool_type": "plastic",
-          "spool_weight": 3250
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "colors": [
         {
@@ -1253,6 +1644,327 @@
       ]
     },
     {
+      "name": "CanadianMade PLA+ {color_name}",
+      "material": "PLA+",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 3250
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "finish": "matte",
+          "codes": [
+            "67bbc4e0d8a40"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "0000ff",
+          "finish": "matte",
+          "codes": [
+            "2027BLUE"
+          ]
+        },
+        {
+          "name": "Brown",
+          "hex": "8b4513"
+        },
+        {
+          "name": "Cayman Blue",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Dark Green",
+          "hex": "006400",
+          "finish": "matte",
+          "codes": [
+            "2027DKGREEN"
+          ]
+        },
+        {
+          "name": "Driftwood",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Evergreen",
+          "hex": "008000"
+        },
+        {
+          "name": "Fighter Jet Blue",
+          "hex": "0000ff",
+          "codes": [
+            "68fe8dca3c2dd-1"
+          ]
+        },
+        {
+          "name": "Fuchsia",
+          "hex": "808080",
+          "codes": [
+            "2020Fuchsia"
+          ]
+        },
+        {
+          "name": "Grass Green",
+          "hex": "008000",
+          "codes": [
+            "68fe8dc970b6b-1"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "6983c5d8e1c6d"
+          ]
+        },
+        {
+          "name": "Gun Metal Grey",
+          "hex": "808080",
+          "finish": "matte",
+          "codes": [
+            "2027GUNGREY"
+          ]
+        },
+        {
+          "name": "Industrial Blue",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Medium Grey",
+          "hex": "808080",
+          "finish": "matte",
+          "codes": [
+            "2027MEDGREY"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Ocean Blue",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Orange",
+          "hex": "ffa500"
+        },
+        {
+          "name": "Peach",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000",
+          "finish": "matte",
+          "codes": [
+            "2027RED-1"
+          ]
+        },
+        {
+          "name": "Royal Purple",
+          "hex": "800080"
+        },
+        {
+          "name": "Sandstone",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Teal",
+          "hex": "008080"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "finish": "matte",
+          "codes": [
+            "2027WHITE-1"
+          ]
+        }
+      ],
+      "country_of_origin": "CA",
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        75
+      ]
+    },
+    {
+      "name": "CanadianMade PLA+ {color_name}",
+      "material": "PLA+",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 540
+        },
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 3250
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "finish": "matte",
+          "codes": [
+            "67bbc4e0d8a40"
+          ]
+        },
+        {
+          "name": "Blue",
+          "hex": "0000ff",
+          "finish": "matte",
+          "codes": [
+            "2027BLUE"
+          ]
+        },
+        {
+          "name": "Brown",
+          "hex": "8b4513"
+        },
+        {
+          "name": "Cayman Blue",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Dark Green",
+          "hex": "006400",
+          "finish": "matte",
+          "codes": [
+            "2027DKGREEN"
+          ]
+        },
+        {
+          "name": "Driftwood",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Evergreen",
+          "hex": "008000"
+        },
+        {
+          "name": "Fighter Jet Blue",
+          "hex": "0000ff",
+          "codes": [
+            "68fe8dca3c2dd-1"
+          ]
+        },
+        {
+          "name": "Fuchsia",
+          "hex": "808080",
+          "codes": [
+            "2020Fuchsia"
+          ]
+        },
+        {
+          "name": "Grass Green",
+          "hex": "008000",
+          "codes": [
+            "68fe8dc970b6b-1"
+          ]
+        },
+        {
+          "name": "Grey",
+          "hex": "808080",
+          "codes": [
+            "6983c5d8e1c6d"
+          ]
+        },
+        {
+          "name": "Gun Metal Grey",
+          "hex": "808080",
+          "finish": "matte",
+          "codes": [
+            "2027GUNGREY"
+          ]
+        },
+        {
+          "name": "Industrial Blue",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Medium Grey",
+          "hex": "808080",
+          "finish": "matte",
+          "codes": [
+            "2027MEDGREY"
+          ]
+        },
+        {
+          "name": "Mocha",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Ocean Blue",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Orange",
+          "hex": "ffa500"
+        },
+        {
+          "name": "Peach",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000",
+          "finish": "matte",
+          "codes": [
+            "2027RED-1"
+          ]
+        },
+        {
+          "name": "Royal Purple",
+          "hex": "800080"
+        },
+        {
+          "name": "Sandstone",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Teal",
+          "hex": "008080"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff",
+          "finish": "matte",
+          "codes": [
+            "2027WHITE-1"
+          ]
+        }
+      ],
+      "country_of_origin": "CA",
+      "extruder_temp_range": [
+        190,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        75
+      ]
+    },
+    {
       "name": "Budget PETG {color_name}",
       "material": "PETG",
       "density": 1.27,
@@ -1261,11 +1973,6 @@
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 650
-        },
-        {
-          "weight": 3000,
-          "spool_type": "plastic",
-          "spool_weight": 1000
         }
       ],
       "diameters": [
@@ -1362,6 +2069,69 @@
           "eans": [
             "8770620000675"
           ]
+        }
+      ],
+      "country_of_origin": "CA",
+      "extruder_temp_range": [
+        230,
+        250
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ]
+    },
+    {
+      "name": "Budget PETG {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 3000,
+          "spool_type": "plastic",
+          "spool_weight": 1000
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Blue",
+          "hex": "0000ff"
+        },
+        {
+          "name": "Dark Green",
+          "hex": "006400"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080"
+        },
+        {
+          "name": "Orange",
+          "hex": "ffa500"
+        },
+        {
+          "name": "Pink",
+          "hex": "ff0000"
+        },
+        {
+          "name": "Red",
+          "hex": "ff0000"
+        },
+        {
+          "name": "Transparent",
+          "hex": "eaeaea",
+          "translucent": true
+        },
+        {
+          "name": "White",
+          "hex": "ffffff"
         }
       ],
       "country_of_origin": "CA",
@@ -1497,8 +2267,8 @@
       "weights": [
         {
           "weight": 1000,
-          "spool_type": "plastic",
-          "spool_weight": 746
+          "legacy_id_spool_type": "plastic",
+          "is_refill": true
         }
       ],
       "diameters": [
@@ -1586,6 +2356,98 @@
           "weight": 1000,
           "spool_type": "plastic",
           "spool_weight": 694
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080"
+        },
+        {
+          "name": "Military Green",
+          "hex": "008000",
+          "codes": [
+            "67bbc6d23273c"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "ffffff"
+        }
+      ],
+      "country_of_origin": "CA",
+      "extruder_temp_range": [
+        220,
+        235
+      ],
+      "bed_temp_range": [
+        70,
+        70
+      ]
+    },
+    {
+      "name": "Standard PETG {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 5000,
+          "spool_type": "plastic",
+          "spool_weight": 1804
+        },
+        {
+          "weight": 10000,
+          "spool_type": "plastic",
+          "spool_weight": 5400
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Grey",
+          "hex": "808080"
+        },
+        {
+          "name": "Military Green",
+          "hex": "008000"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff"
+        }
+      ],
+      "country_of_origin": "CA",
+      "extruder_temp_range": [
+        220,
+        235
+      ],
+      "bed_temp_range": [
+        70,
+        70
+      ]
+    },
+    {
+      "name": "Standard PETG {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "plastic",
+          "spool_weight": 694
         },
         {
           "weight": 5000,
@@ -1599,46 +2461,24 @@
         }
       ],
       "diameters": [
-        1.75,
         2.85
       ],
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "68fe8db278333"
-          ],
-          "eans": [
-            "8770620000842"
-          ]
+          "hex": "000000"
         },
         {
           "name": "Grey",
-          "hex": "808080",
-          "codes": [
-            "68fe8db376a05"
-          ],
-          "eans": [
-            "8770620000866"
-          ]
+          "hex": "808080"
         },
         {
           "name": "Military Green",
-          "hex": "008000",
-          "codes": [
-            "67bbc6d23273c"
-          ]
+          "hex": "008000"
         },
         {
           "name": "White",
-          "hex": "ffffff",
-          "codes": [
-            "8770620000859"
-          ],
-          "eans": [
-            "8770620000859"
-          ]
+          "hex": "ffffff"
         }
       ],
       "country_of_origin": "CA",
