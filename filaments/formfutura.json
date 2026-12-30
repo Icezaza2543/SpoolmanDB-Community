@@ -12,11 +12,6 @@
           "spool_weight": 130.0
         },
         {
-          "weight": 750.0,
-          "spool_type": "cardboard",
-          "spool_weight": 160.0
-        },
-        {
           "weight": 2300.0,
           "spool_type": "cardboard",
           "spool_weight": 265.0
@@ -43,8 +38,135 @@
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
+      ],
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "0f0f0f"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff"
+        },
+        {
+          "name": "Natural",
+          "hex": "e9eacc"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "e8e8e8"
+        },
+        {
+          "name": "Grey",
+          "hex": "999999"
+        },
+        {
+          "name": "Bronze",
+          "hex": "c49207"
+        },
+        {
+          "name": "Brown",
+          "hex": "a36025"
+        },
+        {
+          "name": "Celeste Green",
+          "hex": "28c973"
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "1936aa"
+        },
+        {
+          "name": "Dark Green",
+          "hex": "1b6b30"
+        },
+        {
+          "name": "Gold",
+          "hex": "d6c11d"
+        },
+        {
+          "name": "Lavender",
+          "hex": "b17fea"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "308cc1"
+        },
+        {
+          "name": "Light Green",
+          "hex": "81d742"
+        },
+        {
+          "name": "Luminous Yellow",
+          "hex": "f7ff23"
+        },
+        {
+          "name": "Magenta",
+          "hex": "d32189"
+        },
+        {
+          "name": "Middle Blue",
+          "hex": "5482bf"
+        },
+        {
+          "name": "Orange",
+          "hex": "f28900"
+        },
+        {
+          "name": "Pastel Blue",
+          "hex": "15b8d8"
+        },
+        {
+          "name": "Pastel Green",
+          "hex": "a9f2bb"
+        },
+        {
+          "name": "Pastel Pink",
+          "hex": "ff4f89"
+        },
+        {
+          "name": "Red",
+          "hex": "dd3333"
+        },
+        {
+          "name": "Sapphire Grey",
+          "hex": "769cbf"
+        },
+        {
+          "name": "Silver",
+          "hex": "cccccc"
+        },
+        {
+          "name": "Yellow",
+          "hex": "f9f922"
+        }
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256515?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256514?download=true"
+    },
+    {
+      "name": "EasyFil {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 750.0,
+          "spool_type": "cardboard",
+          "spool_weight": 160.0
+        }
+      ],
+      "diameters": [
+        1.75
       ],
       "extruder_temp_range": [
         200,
@@ -167,6 +289,591 @@
       "sds_url": "https://www.formfutura.com/web/content/256514?download=true"
     },
     {
+      "name": "EasyFil {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 250.0,
+          "spool_type": "cardboard",
+          "spool_weight": 130.0
+        },
+        {
+          "weight": 750.0,
+          "spool_type": "cardboard",
+          "spool_weight": 160.0
+        },
+        {
+          "weight": 2300.0,
+          "spool_type": "cardboard",
+          "spool_weight": 265.0
+        },
+        {
+          "weight": 2300.0,
+          "spool_type": "plastic",
+          "spool_weight": 600.0
+        },
+        {
+          "weight": 4500.0,
+          "spool_type": "cardboard",
+          "spool_weight": 330.0
+        },
+        {
+          "weight": 4500.0,
+          "spool_type": "plastic",
+          "spool_weight": 815.0
+        },
+        {
+          "weight": 8000.0,
+          "spool_type": "plastic",
+          "spool_weight": 1040.0
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "0f0f0f"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff"
+        },
+        {
+          "name": "Natural",
+          "hex": "e9eacc"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "e8e8e8"
+        },
+        {
+          "name": "Grey",
+          "hex": "999999"
+        },
+        {
+          "name": "Bronze",
+          "hex": "c49207"
+        },
+        {
+          "name": "Brown",
+          "hex": "a36025"
+        },
+        {
+          "name": "Celeste Green",
+          "hex": "28c973"
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "1936aa"
+        },
+        {
+          "name": "Dark Green",
+          "hex": "1b6b30"
+        },
+        {
+          "name": "Gold",
+          "hex": "d6c11d"
+        },
+        {
+          "name": "Lavender",
+          "hex": "b17fea"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "308cc1"
+        },
+        {
+          "name": "Light Green",
+          "hex": "81d742"
+        },
+        {
+          "name": "Luminous Yellow",
+          "hex": "f7ff23"
+        },
+        {
+          "name": "Magenta",
+          "hex": "d32189"
+        },
+        {
+          "name": "Middle Blue",
+          "hex": "5482bf"
+        },
+        {
+          "name": "Orange",
+          "hex": "f28900"
+        },
+        {
+          "name": "Pastel Blue",
+          "hex": "15b8d8"
+        },
+        {
+          "name": "Pastel Green",
+          "hex": "a9f2bb"
+        },
+        {
+          "name": "Pastel Pink",
+          "hex": "ff4f89"
+        },
+        {
+          "name": "Red",
+          "hex": "dd3333"
+        },
+        {
+          "name": "Sapphire Grey",
+          "hex": "769cbf"
+        },
+        {
+          "name": "Silver",
+          "hex": "cccccc"
+        },
+        {
+          "name": "Yellow",
+          "hex": "f9f922"
+        }
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256515?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256514?download=true"
+    },
+    {
+      "name": "EasyFil ePLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 250.0,
+          "spool_type": "cardboard",
+          "spool_weight": 130.0
+        },
+        {
+          "weight": 2300.0,
+          "spool_type": "cardboard",
+          "spool_weight": 265.0
+        },
+        {
+          "weight": 2300.0,
+          "spool_type": "plastic",
+          "spool_weight": 600.0
+        },
+        {
+          "weight": 4500.0,
+          "spool_type": "cardboard",
+          "spool_weight": 330.0
+        },
+        {
+          "weight": 4500.0,
+          "spool_type": "plastic",
+          "spool_weight": 815.0
+        },
+        {
+          "weight": 8000.0,
+          "spool_type": "plastic",
+          "spool_weight": 1040.0
+        },
+        {
+          "weight": 1000,
+          "spool_type": "refill"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        200,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Traffic Black",
+          "hex": "0f0f0f"
+        },
+        {
+          "name": "Matt Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Snow White",
+          "hex": "ffffff"
+        },
+        {
+          "name": "Matt White",
+          "hex": "f7f7f7"
+        },
+        {
+          "name": "Matt Vanilla White",
+          "hex": "fff8e8"
+        },
+        {
+          "name": "Signal White",
+          "hex": "ffffff"
+        },
+        {
+          "name": "Matt Light Grey",
+          "hex": "e2e2e2"
+        },
+        {
+          "name": "Natural",
+          "hex": "e9eacc"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "e8e8e8"
+        },
+        {
+          "name": "Iron Grey",
+          "hex": "7f7f7f"
+        },
+        {
+          "name": "Squirrel Grey",
+          "hex": "6e7c7f"
+        },
+        {
+          "name": "Anthracite Grey",
+          "hex": "424242"
+        },
+        {
+          "name": "Matt Mauve",
+          "hex": "e7aaff"
+        },
+        {
+          "name": "Matt Apricot",
+          "hex": "ffa3a3"
+        },
+        {
+          "name": "Matt Polar Blue",
+          "hex": "89c1dd"
+        },
+        {
+          "name": "Matt Water Blue",
+          "hex": "16cccc"
+        },
+        {
+          "name": "Matt Mint Green",
+          "hex": "80fcd7"
+        },
+        {
+          "name": "Matt Soft Blue",
+          "hex": "94a3ef"
+        },
+        {
+          "name": "Matt Lemon Cream",
+          "hex": "f2e591"
+        },
+        {
+          "name": "Beige Brown",
+          "hex": "a88e5a"
+        },
+        {
+          "name": "Blue Lilac",
+          "hex": "9b5bef"
+        },
+        {
+          "name": "Grey Aluminium",
+          "hex": "adadad"
+        },
+        {
+          "name": "Heather Violet",
+          "hex": "ff28c2"
+        },
+        {
+          "name": "Khaki Grey",
+          "hex": "997b5d"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "308cc1"
+        },
+        {
+          "name": "Light Green",
+          "hex": "81d742"
+        },
+        {
+          "name": "Light Ivory",
+          "hex": "d8c05f"
+        },
+        {
+          "name": "Luminous Bright Orange",
+          "hex": "f78300"
+        },
+        {
+          "name": "Luminous Green",
+          "hex": "86ff4f"
+        },
+        {
+          "name": "Luminous Yellow",
+          "hex": "f7ff23"
+        },
+        {
+          "name": "Pearl Bronze",
+          "hex": "d3be69"
+        },
+        {
+          "name": "Pearl Gold",
+          "hex": "dda033"
+        },
+        {
+          "name": "Pure Orange",
+          "hex": "ff823a"
+        },
+        {
+          "name": "Signal Yellow",
+          "hex": "ffd713"
+        },
+        {
+          "name": "Traffic Green",
+          "hex": "2d9155"
+        },
+        {
+          "name": "Traffic Red",
+          "hex": "e03333"
+        },
+        {
+          "name": "Traffic Yellow",
+          "hex": "ffdd23"
+        },
+        {
+          "name": "Turquoise Blue",
+          "hex": "1e8fbf"
+        },
+        {
+          "name": "Ultramarine Blue",
+          "hex": "001b89"
+        },
+        {
+          "name": "White Aluminium",
+          "hex": "efefef"
+        },
+        {
+          "name": "Yellow Green",
+          "hex": "a5f221"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff"
+        }
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256521?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256520?download=true"
+    },
+    {
+      "name": "EasyFil ePLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 1000.0,
+          "spool_type": "cardboard",
+          "spool_weight": 210.0
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "extruder_temp_range": [
+        200,
+        220
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "colors": [
+        {
+          "name": "Traffic Black",
+          "hex": "0f0f0f",
+          "codes": [
+            "PLAE-175TBLK-01000"
+          ],
+          "eans": [
+            "8720847051073"
+          ]
+        },
+        {
+          "name": "Matt Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Snow White",
+          "hex": "ffffff"
+        },
+        {
+          "name": "Matt White",
+          "hex": "f7f7f7"
+        },
+        {
+          "name": "Matt Vanilla White",
+          "hex": "fff8e8"
+        },
+        {
+          "name": "Signal White",
+          "hex": "ffffff"
+        },
+        {
+          "name": "Matt Light Grey",
+          "hex": "e2e2e2"
+        },
+        {
+          "name": "Natural",
+          "hex": "e9eacc"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "e8e8e8"
+        },
+        {
+          "name": "Iron Grey",
+          "hex": "7f7f7f"
+        },
+        {
+          "name": "Squirrel Grey",
+          "hex": "6e7c7f"
+        },
+        {
+          "name": "Anthracite Grey",
+          "hex": "424242"
+        },
+        {
+          "name": "Matt Mauve",
+          "hex": "e7aaff"
+        },
+        {
+          "name": "Matt Apricot",
+          "hex": "ffa3a3"
+        },
+        {
+          "name": "Matt Polar Blue",
+          "hex": "89c1dd"
+        },
+        {
+          "name": "Matt Water Blue",
+          "hex": "16cccc"
+        },
+        {
+          "name": "Matt Mint Green",
+          "hex": "80fcd7"
+        },
+        {
+          "name": "Matt Soft Blue",
+          "hex": "94a3ef"
+        },
+        {
+          "name": "Matt Lemon Cream",
+          "hex": "f2e591"
+        },
+        {
+          "name": "Beige Brown",
+          "hex": "a88e5a"
+        },
+        {
+          "name": "Blue Lilac",
+          "hex": "9b5bef"
+        },
+        {
+          "name": "Grey Aluminium",
+          "hex": "adadad"
+        },
+        {
+          "name": "Heather Violet",
+          "hex": "ff28c2"
+        },
+        {
+          "name": "Khaki Grey",
+          "hex": "997b5d"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "308cc1"
+        },
+        {
+          "name": "Light Green",
+          "hex": "81d742"
+        },
+        {
+          "name": "Light Ivory",
+          "hex": "d8c05f"
+        },
+        {
+          "name": "Luminous Bright Orange",
+          "hex": "f78300"
+        },
+        {
+          "name": "Luminous Green",
+          "hex": "86ff4f"
+        },
+        {
+          "name": "Luminous Yellow",
+          "hex": "f7ff23"
+        },
+        {
+          "name": "Pearl Bronze",
+          "hex": "d3be69"
+        },
+        {
+          "name": "Pearl Gold",
+          "hex": "dda033"
+        },
+        {
+          "name": "Pure Orange",
+          "hex": "ff823a"
+        },
+        {
+          "name": "Signal Yellow",
+          "hex": "ffd713"
+        },
+        {
+          "name": "Traffic Green",
+          "hex": "2d9155"
+        },
+        {
+          "name": "Traffic Red",
+          "hex": "e03333"
+        },
+        {
+          "name": "Traffic Yellow",
+          "hex": "ffdd23"
+        },
+        {
+          "name": "Turquoise Blue",
+          "hex": "1e8fbf"
+        },
+        {
+          "name": "Ultramarine Blue",
+          "hex": "001b89"
+        },
+        {
+          "name": "White Aluminium",
+          "hex": "efefef"
+        },
+        {
+          "name": "Yellow Green",
+          "hex": "a5f221"
+        },
+        {
+          "name": "White",
+          "hex": "ffffff"
+        }
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256521?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256520?download=true"
+    },
+    {
       "name": "EasyFil ePLA {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -212,7 +919,6 @@
         }
       ],
       "diameters": [
-        1.75,
         2.85
       ],
       "extruder_temp_range": [
@@ -226,13 +932,7 @@
       "colors": [
         {
           "name": "Traffic Black",
-          "hex": "0f0f0f",
-          "codes": [
-            "PLAE-175TBLK-01000"
-          ],
-          "eans": [
-            "8720847051073"
-          ]
+          "hex": "0f0f0f"
         },
         {
           "name": "Matt Black",
@@ -510,15 +1210,10 @@
           "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 155
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "colors": [
         {
@@ -549,6 +1244,81 @@
       "sds_url": "https://www.formfutura.com/web/content/254658?download=true"
     },
     {
+      "name": "ABSpro {color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        255
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/254657?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/254658?download=true"
+    },
+    {
+      "name": "ABSpro {color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        255
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/254657?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/254658?download=true"
+    },
+    {
       "name": "EasyFil ABS {color_name}",
       "material": "ABS",
       "density": 1.05,
@@ -560,8 +1330,7 @@
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "colors": [
         {
@@ -640,6 +1409,171 @@
       "sds_url": "https://www.formfutura.com/web/content/256507?download=true"
     },
     {
+      "name": "EasyFil ABS {color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard",
+          "spool_weight": 160
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Bronze",
+          "hex": "A18D5A"
+        },
+        {
+          "name": "Brown",
+          "hex": "694D3F"
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0353BA"
+        },
+        {
+          "name": "Dark Green",
+          "hex": "008059"
+        },
+        {
+          "name": "Grey",
+          "hex": "8C9099"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "39B9DB"
+        },
+        {
+          "name": "Light Green",
+          "hex": "9AED51"
+        },
+        {
+          "name": "Magenta",
+          "hex": "C80181"
+        },
+        {
+          "name": "Orange",
+          "hex": "FF9C66"
+        },
+        {
+          "name": "Red",
+          "hex": "E31A1F"
+        },
+        {
+          "name": "Silver",
+          "hex": "ABACB0"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Yellow",
+          "hex": "FBE200"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        260
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256508?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256507?download=true"
+    },
+    {
+      "name": "ABSpro Flame Retardant {color_name}",
+      "material": "ABS",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "APFR-175BLCK-00500"
+          ],
+          "eans": [
+            "8718924475539"
+          ]
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        240,
+        265
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/254655?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/254656?download=true"
+    },
+    {
+      "name": "ABSpro Flame Retardant {color_name}",
+      "material": "ABS",
+      "density": 1.17,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        240,
+        265
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/254655?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/254656?download=true"
+    },
+    {
       "name": "ABSpro Flame Retardant {color_name}",
       "material": "ABS",
       "density": 1.17,
@@ -659,19 +1593,12 @@
         }
       ],
       "diameters": [
-        1.75,
         2.85
       ],
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "APFR-175BLCK-00500"
-          ],
-          "eans": [
-            "8718924475539"
-          ]
+          "hex": "000000"
         },
         {
           "name": "White",
@@ -770,26 +1697,10 @@
           "weight": 1000,
           "spool_type": "cardboard",
           "spool_weight": 185
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard",
-          "spool_weight": 265
-        },
-        {
-          "weight": 3500,
-          "spool_type": "cardboard",
-          "spool_weight": 305
-        },
-        {
-          "weight": 4500,
-          "spool_type": "cardboard",
-          "spool_weight": 330
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "colors": [
         {
@@ -824,6 +1735,236 @@
       "sds_url": "https://www.formfutura.com/web/content/256634?download=true"
     },
     {
+      "name": "ReForm - rTitan {color_name}",
+      "material": "ABS",
+      "density": 1.1,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard",
+          "spool_weight": 265
+        },
+        {
+          "weight": 3500,
+          "spool_type": "cardboard",
+          "spool_weight": 305
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard",
+          "spool_weight": 330
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Anthracite Grey",
+          "hex": "3F4647"
+        },
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "White",
+          "hex": "F5F5F4"
+        }
+      ],
+      "extruder_temp_range": [
+        245,
+        265
+      ],
+      "bed_temp_range": [
+        80,
+        90
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256633?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256634?download=true"
+    },
+    {
+      "name": "ReForm - rTitan {color_name}",
+      "material": "ABS",
+      "density": 1.1,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 185
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard",
+          "spool_weight": 265
+        },
+        {
+          "weight": 3500,
+          "spool_type": "cardboard",
+          "spool_weight": 305
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard",
+          "spool_weight": 330
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Anthracite Grey",
+          "hex": "3F4647"
+        },
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "White",
+          "hex": "F5F5F4"
+        }
+      ],
+      "extruder_temp_range": [
+        245,
+        265
+      ],
+      "bed_temp_range": [
+        80,
+        90
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256633?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256634?download=true"
+    },
+    {
+      "name": "TitanX {color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard",
+          "spool_weight": 160
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "TITX-175BLCK-00750"
+          ],
+          "eans": [
+            "8718924476130"
+          ]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0E21AE"
+        },
+        {
+          "name": "Grey",
+          "hex": "727376"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "C3CCD5"
+        },
+        {
+          "name": "Natural",
+          "hex": "DFDFD3"
+        },
+        {
+          "name": "Red",
+          "hex": "F00C00"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        245,
+        270
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256648?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256647?download=true"
+    },
+    {
+      "name": "TitanX {color_name}",
+      "material": "ABS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 8000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0E21AE"
+        },
+        {
+          "name": "Grey",
+          "hex": "727376"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "C3CCD5"
+        },
+        {
+          "name": "Natural",
+          "hex": "DFDFD3"
+        },
+        {
+          "name": "Red",
+          "hex": "F00C00"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        245,
+        270
+      ],
+      "bed_temp_range": [
+        100,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256648?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256647?download=true"
+    },
+    {
       "name": "TitanX {color_name}",
       "material": "ABS",
       "density": 1.05,
@@ -847,19 +1988,12 @@
         }
       ],
       "diameters": [
-        1.75,
         2.85
       ],
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "TITX-175BLCK-00750"
-          ],
-          "eans": [
-            "8718924476130"
-          ]
+          "hex": "000000"
         },
         {
           "name": "Dark Blue",
@@ -946,9 +2080,74 @@
       "weights": [
         {
           "weight": 500,
+          "legacy_id_spool_type": "cardboard",
+          "is_refill": true
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "AXFO-175BLCK-B0500"
+          ],
+          "eans": [
+            "8720847069955"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        220,
+        285
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/266229?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/266235?download=true"
+    },
+    {
+      "name": "ASA ApolloX Foaming {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
+        {
+          "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 155
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        220,
+        285
+      ],
+      "bed_temp_range": [
+        60,
+        90
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/266229?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/266235?download=true"
+    },
+    {
+      "name": "ASA ApolloX Foaming {color_name}",
+      "material": "ASA",
+      "density": 1.07,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "cardboard",
@@ -965,13 +2164,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "AXFO-175BLCK-B0500"
-          ],
-          "eans": [
-            "8720847069955"
-          ]
+          "hex": "000000"
         },
         {
           "name": "White",
@@ -999,18 +2192,6 @@
           "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 155
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 4500,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 8000,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -1044,20 +2225,10 @@
       "tds_url": "https://www.formfutura.com/web/content/256474?download=true"
     },
     {
-      "name": "ASA ApolloX {color_name}",
+      "name": "ASA ApolloX Kevlar {color_name}",
       "material": "ASA",
-      "density": 1.11,
+      "density": 1.07,
       "weights": [
-        {
-          "weight": 750,
-          "spool_type": "cardboard",
-          "spool_weight": 160
-        },
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 185
-        },
         {
           "weight": 2300,
           "spool_type": "cardboard"
@@ -1072,8 +2243,42 @@
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Natural",
+          "hex": "EBEFCC"
+        }
+      ],
+      "extruder_temp_range": [
+        255,
+        265
+      ],
+      "bed_temp_range": [
+        85,
+        95
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256474?download=true"
+    },
+    {
+      "name": "ASA ApolloX {color_name}",
+      "material": "ASA",
+      "density": 1.11,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard",
+          "spool_weight": 160
+        }
+      ],
+      "diameters": [
+        1.75
       ],
       "colors": [
         {
@@ -1148,14 +2353,106 @@
       "sds_url": "https://www.formfutura.com/web/content/256141?download=true"
     },
     {
-      "name": "ASA ApolloX CF10 {color_name}",
+      "name": "ASA ApolloX {color_name}",
       "material": "ASA",
-      "density": 1.1,
+      "density": 1.11,
       "weights": [
         {
-          "weight": 500,
+          "weight": 1000,
           "spool_type": "cardboard",
-          "spool_weight": 155
+          "spool_weight": 185
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 8000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0266BB"
+        },
+        {
+          "name": "Grey",
+          "hex": "727376"
+        },
+        {
+          "name": "ApolloX Kevlar",
+          "hex": "000000"
+        },
+        {
+          "name": "ApolloX Kevlar Natural",
+          "hex": "DFDFD3"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "C3CCD5"
+        },
+        {
+          "name": "Natural",
+          "hex": "F2EFE9"
+        },
+        {
+          "name": "Red",
+          "hex": "D33D3D"
+        },
+        {
+          "name": "Traffic Yellow",
+          "hex": "FBE200"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "ReForm – rApollo Black",
+          "hex": "000000"
+        },
+        {
+          "name": "ReForm – rApollo Charcoal Grey",
+          "hex": "45444A"
+        },
+        {
+          "name": "ReForm – rApollo White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        280
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256142?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256141?download=true"
+    },
+    {
+      "name": "ASA ApolloX {color_name}",
+      "material": "ASA",
+      "density": 1.11,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard",
+          "spool_weight": 160
         },
         {
           "weight": 1000,
@@ -1173,6 +2470,86 @@
         {
           "weight": 8000,
           "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0266BB"
+        },
+        {
+          "name": "Grey",
+          "hex": "727376"
+        },
+        {
+          "name": "ApolloX Kevlar",
+          "hex": "000000"
+        },
+        {
+          "name": "ApolloX Kevlar Natural",
+          "hex": "DFDFD3"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "C3CCD5"
+        },
+        {
+          "name": "Natural",
+          "hex": "F2EFE9"
+        },
+        {
+          "name": "Red",
+          "hex": "D33D3D"
+        },
+        {
+          "name": "Traffic Yellow",
+          "hex": "FBE200"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "ReForm – rApollo Black",
+          "hex": "000000"
+        },
+        {
+          "name": "ReForm – rApollo Charcoal Grey",
+          "hex": "45444A"
+        },
+        {
+          "name": "ReForm – rApollo White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        280
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256142?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256141?download=true"
+    },
+    {
+      "name": "ASA ApolloX CF10 {color_name}",
+      "material": "ASA",
+      "density": 1.1,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
         }
       ],
       "diameters": [
@@ -1204,9 +2581,9 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "ASA ReForm – rApollo {color_name}",
+      "name": "ASA ApolloX CF10 {color_name}",
       "material": "ASA",
-      "density": 1.11,
+      "density": 1.1,
       "weights": [
         {
           "weight": 1000,
@@ -1215,23 +2592,52 @@
         },
         {
           "weight": 2300,
-          "spool_type": "cardboard",
-          "spool_weight": 265
-        },
-        {
-          "weight": 3500,
-          "spool_type": "cardboard",
-          "spool_weight": 305
+          "spool_type": "cardboard"
         },
         {
           "weight": 4500,
-          "spool_type": "cardboard",
-          "spool_weight": 330
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 8000,
+          "spool_type": "cardboard"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        240,
+        265
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256467?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256465?download=true",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "ASA ReForm – rApollo {color_name}",
+      "material": "ASA",
+      "density": 1.11,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 185
+        }
+      ],
+      "diameters": [
+        1.75
       ],
       "colors": [
         {
@@ -1264,6 +2670,107 @@
       "country_of_origin": "NL"
     },
     {
+      "name": "ASA ReForm – rApollo {color_name}",
+      "material": "ASA",
+      "density": 1.11,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard",
+          "spool_weight": 265
+        },
+        {
+          "weight": 3500,
+          "spool_type": "cardboard",
+          "spool_weight": 305
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard",
+          "spool_weight": 330
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Charcoal Grey",
+          "hex": "666666"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        270
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "country_of_origin": "NL"
+    },
+    {
+      "name": "ASA ReForm – rApollo {color_name}",
+      "material": "ASA",
+      "density": 1.11,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 185
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard",
+          "spool_weight": 265
+        },
+        {
+          "weight": 3500,
+          "spool_type": "cardboard",
+          "spool_weight": 305
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard",
+          "spool_weight": 330
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Charcoal Grey",
+          "hex": "666666"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        270
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "country_of_origin": "NL"
+    },
+    {
       "name": "BVOH {color_name}",
       "material": "BVOH",
       "density": 1.14,
@@ -1272,20 +2779,10 @@
           "weight": 300,
           "spool_type": "cardboard",
           "spool_weight": 120
-        },
-        {
-          "weight": 750,
-          "spool_type": "cardboard",
-          "spool_weight": 160
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "colors": [
         {
@@ -1312,6 +2809,192 @@
       "sds_url": "https://www.formfutura.com/web/content/256488?download=true"
     },
     {
+      "name": "BVOH {color_name}",
+      "material": "BVOH",
+      "density": 1.14,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard",
+          "spool_weight": 160
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "EADAC2"
+        }
+      ],
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        65,
+        75
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256487?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256488?download=true"
+    },
+    {
+      "name": "BVOH {color_name}",
+      "material": "BVOH",
+      "density": 1.14,
+      "weights": [
+        {
+          "weight": 300,
+          "spool_type": "cardboard",
+          "spool_weight": 120
+        },
+        {
+          "weight": 750,
+          "spool_type": "cardboard",
+          "spool_weight": 160
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "EADAC2"
+        }
+      ],
+      "extruder_temp_range": [
+        200,
+        230
+      ],
+      "bed_temp_range": [
+        65,
+        75
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256487?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256488?download=true"
+    },
+    {
+      "name": "EasyFil HIPS {color_name}",
+      "material": "HIPS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard",
+          "spool_weight": 160
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "EHPS-175BLCK-00750"
+          ],
+          "eans": [
+            "8718924471685"
+          ]
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0E21AE"
+        },
+        {
+          "name": "Grey",
+          "hex": "727376"
+        },
+        {
+          "name": "Natural",
+          "hex": "D9D8DE"
+        },
+        {
+          "name": "Red",
+          "hex": "D33D3D"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        245
+      ],
+      "bed_temp_range": [
+        80,
+        100
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256512?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256511?download=true"
+    },
+    {
+      "name": "EasyFil HIPS {color_name}",
+      "material": "HIPS",
+      "density": 1.05,
+      "weights": [
+        {
+          "weight": 2000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Dark Blue",
+          "hex": "0E21AE"
+        },
+        {
+          "name": "Grey",
+          "hex": "727376"
+        },
+        {
+          "name": "Natural",
+          "hex": "D9D8DE"
+        },
+        {
+          "name": "Red",
+          "hex": "D33D3D"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        245
+      ],
+      "bed_temp_range": [
+        80,
+        100
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256512?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256511?download=true"
+    },
+    {
       "name": "EasyFil HIPS {color_name}",
       "material": "HIPS",
       "density": 1.05,
@@ -1327,19 +3010,12 @@
         }
       ],
       "diameters": [
-        1.75,
         2.85
       ],
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "EHPS-175BLCK-00750"
-          ],
-          "eans": [
-            "8718924471685"
-          ]
+          "hex": "000000"
         },
         {
           "name": "Dark Blue",
@@ -1421,8 +3097,7 @@
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "colors": [
         {
@@ -1449,6 +3124,38 @@
       "sds_url": "https://www.formfutura.com/web/content/256550?download=true"
     },
     {
+      "name": "LUVOCOM 3F PAHT 9825 {color_name}",
+      "material": "PA6",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "FFFBE5"
+        }
+      ],
+      "extruder_temp_range": [
+        255,
+        275
+      ],
+      "bed_temp_range": [
+        60,
+        70
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256549?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256550?download=true"
+    },
+    {
       "name": "LUVOCOM 3F PAHT 9936 {color_name}",
       "material": "PA6",
       "density": 1.25,
@@ -1457,7 +3164,34 @@
           "weight": 200,
           "spool_type": "cardboard",
           "spool_weight": 100
-        },
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        255,
+        275
+      ],
+      "bed_temp_range": [
+        60,
+        70
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256551?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256552?download=true"
+    },
+    {
+      "name": "LUVOCOM 3F PAHT 9936 {color_name}",
+      "material": "PA6",
+      "density": 1.25,
+      "weights": [
         {
           "weight": 500,
           "spool_type": "cardboard",
@@ -1465,8 +3199,7 @@
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "colors": [
         {
@@ -1493,6 +3226,43 @@
       "sds_url": "https://www.formfutura.com/web/content/256552?download=true"
     },
     {
+      "name": "LUVOCOM 3F PAHT 9936 {color_name}",
+      "material": "PA6",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 200,
+          "spool_type": "cardboard",
+          "spool_weight": 100
+        },
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        255,
+        275
+      ],
+      "bed_temp_range": [
+        60,
+        70
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256551?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256552?download=true"
+    },
+    {
       "name": "LUVOCOM 3F PAHT CF 9742 {color_name}",
       "material": "PA6",
       "density": 1.25,
@@ -1501,10 +3271,6 @@
           "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 155
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -1536,6 +3302,38 @@
       "fill": "carbon fiber"
     },
     {
+      "name": "LUVOCOM 3F PAHT CF 9742 {color_name}",
+      "material": "PA6",
+      "density": 1.25,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        260,
+        290
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256553?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256554?download=true",
+      "fill": "carbon fiber"
+    },
+    {
       "name": "LUVOCOM 3F PAHT CF 9891 {color_name}",
       "material": "PA6",
       "density": 1.24,
@@ -1544,11 +3342,6 @@
           "weight": 200,
           "spool_type": "cardboard",
           "spool_weight": 100
-        },
-        {
-          "weight": 500,
-          "spool_type": "cardboard",
-          "spool_weight": 155
         },
         {
           "weight": 1000,
@@ -1561,8 +3354,40 @@
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        260,
+        270
+      ],
+      "bed_temp_range": [
+        70,
+        80
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256555?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256556?download=true",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "LUVOCOM 3F PAHT CF 9891 {color_name}",
+      "material": "PA6",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
+        }
+      ],
+      "diameters": [
+        1.75
       ],
       "colors": [
         {
@@ -1590,6 +3415,53 @@
       "fill": "carbon fiber"
     },
     {
+      "name": "LUVOCOM 3F PAHT CF 9891 {color_name}",
+      "material": "PA6",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 200,
+          "spool_type": "cardboard",
+          "spool_weight": 100
+        },
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
+        },
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 185
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        260,
+        270
+      ],
+      "bed_temp_range": [
+        70,
+        80
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256555?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256556?download=true",
+      "fill": "carbon fiber"
+    },
+    {
       "name": "LUVOCOM 3F PAHT KK 50056 FR {color_name}",
       "material": "PA6",
       "density": 1.49,
@@ -1598,10 +3470,6 @@
           "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 155
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -1632,6 +3500,37 @@
       "sds_url": "https://www.formfutura.com/web/content/256576?download=true"
     },
     {
+      "name": "LUVOCOM 3F PAHT KK 50056 FR {color_name}",
+      "material": "PA6",
+      "density": 1.49,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        270,
+        300
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256575?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256576?download=true"
+    },
+    {
       "name": "STYX PA6 {color_name}",
       "material": "PA6",
       "density": 1.15,
@@ -1640,19 +3539,6 @@
           "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 155
-        },
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 185
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 4500,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -1703,15 +3589,10 @@
       "sds_url": "https://www.formfutura.com/web/content/281453?download=true"
     },
     {
-      "name": "STYX PA6-CF15 {color_name}",
+      "name": "STYX PA6 {color_name}",
       "material": "PA6",
-      "density": 1.18,
+      "density": 1.15,
       "weights": [
-        {
-          "weight": 500,
-          "spool_type": "cardboard",
-          "spool_weight": 155
-        },
         {
           "weight": 1000,
           "spool_type": "cardboard",
@@ -1724,10 +3605,58 @@
         {
           "weight": 4500,
           "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "LUVOCOM 3F PAHT 9825 Natural",
+          "hex": "D9D8DE"
         },
         {
-          "weight": 8000,
-          "spool_type": "cardboard"
+          "name": "LUVOCOM 3F PAHT 9936 Black",
+          "hex": "000000"
+        },
+        {
+          "name": "LUVOCOM 3F PAHT KK 50056 FR Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Natural",
+          "hex": "D9D8DE"
+        },
+        {
+          "name": "Signal White",
+          "hex": "E6EAEF"
+        },
+        {
+          "name": "Traffic Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        255,
+        285
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/281451?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/281453?download=true"
+    },
+    {
+      "name": "STYX PA6-CF15 {color_name}",
+      "material": "PA6",
+      "density": 1.18,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
         }
       ],
       "diameters": [
@@ -1763,14 +3692,14 @@
       "fill": "carbon fiber"
     },
     {
-      "name": "Styx PA6-GF30 {color_name}",
+      "name": "STYX PA6-CF15 {color_name}",
       "material": "PA6",
-      "density": 1.34,
+      "density": 1.18,
       "weights": [
         {
-          "weight": 500,
+          "weight": 1000,
           "spool_type": "cardboard",
-          "spool_weight": 155
+          "spool_weight": 185
         },
         {
           "weight": 2300,
@@ -1790,6 +3719,43 @@
       ],
       "colors": [
         {
+          "name": "LUVOCOM 3F PAHT CF 9891 Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        255,
+        295
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256638?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/290165?download=true",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "Styx PA6-GF30 {color_name}",
+      "material": "PA6",
+      "density": 1.34,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
           "name": "Black",
           "hex": "000000",
           "codes": [
@@ -1798,6 +3764,50 @@
           "eans": [
             "8720629064161"
           ]
+        },
+        {
+          "name": "Natural",
+          "hex": "DFDFD3"
+        }
+      ],
+      "extruder_temp_range": [
+        255,
+        295
+      ],
+      "bed_temp_range": [
+        90,
+        110
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256639?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/290166?download=true",
+      "fill": "glass fiber"
+    },
+    {
+      "name": "Styx PA6-GF30 {color_name}",
+      "material": "PA6",
+      "density": 1.34,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 8000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
         },
         {
           "name": "Natural",
@@ -1857,10 +3867,6 @@
           "weight": 750,
           "spool_type": "cardboard",
           "spool_weight": 160
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -1903,6 +3909,49 @@
       "sds_url": "https://www.formfutura.com/web/content/256574?download=true"
     },
     {
+      "name": "Kratos PC {color_name}",
+      "material": "PC",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Traffic Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Clear",
+          "hex": "E4E7E5"
+        },
+        {
+          "name": "Iron Grey",
+          "hex": "4C5051"
+        },
+        {
+          "name": "Traffic White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        290,
+        320
+      ],
+      "bed_temp_range": [
+        100,
+        130
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256573?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256574?download=true"
+    },
+    {
       "name": "Kratos PC CF10 {color_name}",
       "material": "PC",
       "density": 1.2,
@@ -1911,23 +3960,6 @@
           "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 155
-        },
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 185
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 4500,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 8000,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -1959,6 +3991,88 @@
       "fill": "carbon fiber"
     },
     {
+      "name": "Kratos PC CF10 {color_name}",
+      "material": "PC",
+      "density": 1.2,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 185
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 8000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        }
+      ],
+      "extruder_temp_range": [
+        270,
+        310
+      ],
+      "bed_temp_range": [
+        100,
+        130
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256547?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256548?download=true",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "BioFil - Wood {color_name}",
+      "material": "PCL",
+      "density": 1.26,
+      "weights": [
+        {
+          "weight": 500,
+          "legacy_id_spool_type": "cardboard",
+          "is_refill": true
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black Washed",
+          "hex": "404040",
+          "codes": [
+            "BFWD-175BLKW-00500"
+          ],
+          "eans": [
+            "8720629065816"
+          ]
+        }
+      ],
+      "extruder_temp_range": [
+        180,
+        200
+      ],
+      "bed_temp_range": [
+        40,
+        50
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256491?download=true"
+    },
+    {
       "name": "BioFil - Wood {color_name}",
       "material": "PCL",
       "density": 1.26,
@@ -1967,7 +4081,45 @@
           "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 155
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Brown Washed",
+          "hex": "AE875B"
         },
+        {
+          "name": "Natural",
+          "hex": "FFE09E"
+        },
+        {
+          "name": "Ochre Washed",
+          "hex": "78582B"
+        },
+        {
+          "name": "White Washed",
+          "hex": "FFFFE5"
+        }
+      ],
+      "extruder_temp_range": [
+        180,
+        200
+      ],
+      "bed_temp_range": [
+        40,
+        50
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256491?download=true"
+    },
+    {
+      "name": "BioFil - Wood {color_name}",
+      "material": "PCL",
+      "density": 1.26,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "cardboard",
@@ -1984,13 +4136,7 @@
       "colors": [
         {
           "name": "Black Washed",
-          "hex": "404040",
-          "codes": [
-            "BFWD-175BLKW-00500"
-          ],
-          "eans": [
-            "8720629065816"
-          ]
+          "hex": "404040"
         },
         {
           "name": "Brown Washed",
@@ -2113,7 +4259,48 @@
           "weight": 1000,
           "spool_type": "cardboard",
           "spool_weight": 185
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Traffic Black",
+          "hex": "000000",
+          "codes": [
+            "ATAX-175TBLK-01000"
+          ],
+          "eans": [
+            "8720629067742"
+          ]
         },
+        {
+          "name": "Clear",
+          "hex": "E4E7E5"
+        },
+        {
+          "name": "Traffic White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        250,
+        290
+      ],
+      "bed_temp_range": [
+        85,
+        100
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256479?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256480?download=true"
+    },
+    {
+      "name": "AthenaX {color_name}",
+      "material": "PCTG",
+      "density": 1.23,
+      "weights": [
         {
           "weight": 2000,
           "spool_type": "cardboard"
@@ -2137,13 +4324,7 @@
       "colors": [
         {
           "name": "Traffic Black",
-          "hex": "000000",
-          "codes": [
-            "ATAX-175TBLK-01000"
-          ],
-          "eans": [
-            "8720629067742"
-          ]
+          "hex": "000000"
         },
         {
           "name": "Clear",
@@ -2397,11 +4578,6 @@
           "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 155
-        },
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 185
         }
       ],
       "diameters": [
@@ -2434,6 +4610,40 @@
       "country_of_origin": "NL"
     },
     {
+      "name": "PEI ULTEM 1010 {color_name}",
+      "material": "PEI",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 185
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "EA9E3F"
+        },
+        {
+          "name": "9085 Natural",
+          "hex": "EADAC2"
+        }
+      ],
+      "extruder_temp_range": [
+        360,
+        400
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ],
+      "country_of_origin": "NL"
+    },
+    {
       "name": "LUVOCOM 3F PEKK 50082 {color_name}",
       "material": "PEKK",
       "density": 1.27,
@@ -2442,11 +4652,6 @@
           "weight": 200,
           "spool_type": "cardboard",
           "spool_weight": 100
-        },
-        {
-          "weight": 500,
-          "spool_type": "cardboard",
-          "spool_weight": 155
         }
       ],
       "diameters": [
@@ -2462,6 +4667,37 @@
           "eans": [
             "8719956556586"
           ]
+        }
+      ],
+      "extruder_temp_range": [
+        320,
+        360
+      ],
+      "bed_temp_range": [
+        120,
+        160
+      ],
+      "country_of_origin": "NL",
+      "sds_url": "https://www.formfutura.com/web/content/256583?download=true"
+    },
+    {
+      "name": "LUVOCOM 3F PEKK 50082 {color_name}",
+      "material": "PEKK",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "5D4A2D"
         }
       ],
       "extruder_temp_range": [
@@ -2666,18 +4902,6 @@
           "weight": 1000,
           "spool_type": "cardboard",
           "spool_weight": 185
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 4500,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 8000,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
@@ -2743,15 +4967,117 @@
       "country_of_origin": "NL"
     },
     {
+      "name": "Bulk PETG {color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 8000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Blue",
+          "hex": "4400FF"
+        },
+        {
+          "name": "Clear",
+          "hex": "C2C2C2",
+          "translucent": true
+        },
+        {
+          "name": "Cola",
+          "hex": "453F3A"
+        },
+        {
+          "name": "Dark Grey",
+          "hex": "5F5F5F"
+        },
+        {
+          "name": "Light Green",
+          "hex": "35D037"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        },
+        {
+          "name": "Silver",
+          "hex": "AAA7A7"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Yellow",
+          "hex": "FFF700"
+        }
+      ],
+      "extruder_temp_range": [
+        230,
+        255
+      ],
+      "bed_temp_range": [
+        80,
+        90
+      ],
+      "country_of_origin": "NL"
+    },
+    {
       "name": "CarbonFil CF03 {color_name}",
       "material": "PETG",
       "density": 1.29,
       "weights": [
         {
           "weight": 500,
-          "spool_type": "cardboard",
-          "spool_weight": 155
-        },
+          "legacy_id_spool_type": "cardboard",
+          "is_refill": true
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "2B2B2B",
+          "codes": [
+            "CFC3-175BLCK-00500"
+          ],
+          "eans": [
+            "8720847060747"
+          ]
+        }
+      ],
+      "country_of_origin": "NL",
+      "extruder_temp": 240,
+      "bed_temp": 75,
+      "tds_url": "https://www.formfutura.com/web/content/256494?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256495?download=true",
+      "fill": "carbon fiber"
+    },
+    {
+      "name": "CarbonFil CF03 {color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
         {
           "weight": 1000,
           "spool_type": "cardboard",
@@ -2768,13 +5094,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "2B2B2B",
-          "codes": [
-            "CFC3-175BLCK-00500"
-          ],
-          "eans": [
-            "8720847060747"
-          ]
+          "hex": "2B2B2B"
         }
       ],
       "country_of_origin": "NL",
@@ -2814,13 +5134,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "CRBF-175BLCK-00250"
-          ],
-          "eans": [
-            "8720574298017"
-          ]
+          "hex": "000000"
         },
         {
           "name": "Green",
@@ -2852,23 +5166,10 @@
           "weight": 1000,
           "spool_type": "cardboard",
           "spool_weight": 185
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 4500,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 8000,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "colors": [
         {
@@ -2971,14 +5272,129 @@
       "sds_url": "https://www.formfutura.com/web/content/256516?download=true"
     },
     {
-      "name": "PETG Hdglass {color_name}",
+      "name": "EasyFil ePETG {color_name}",
       "material": "PETG",
-      "density": 1.27,
+      "density": 1.29,
       "weights": [
         {
-          "weight": 750,
+          "weight": 2300,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 8000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Traffic Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Blue Lilac",
+          "hex": "71577E"
+        },
+        {
+          "name": "Bottle Green",
+          "hex": "364429"
+        },
+        {
+          "name": "Grey Aluminium",
+          "hex": "949A9E"
+        },
+        {
+          "name": "Iron Grey",
+          "hex": "4C5051"
+        },
+        {
+          "name": "Light Ivory",
+          "hex": "FFF5B5"
+        },
+        {
+          "name": "Pure Orange",
+          "hex": "FF5F2E"
+        },
+        {
+          "name": "Signal Yellow",
+          "hex": "FBE200"
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "0378D0"
+        },
+        {
+          "name": "Squirrel Grey",
+          "hex": "6F727E"
+        },
+        {
+          "name": "Traffic Green",
+          "hex": "358B49"
+        },
+        {
+          "name": "Traffic Red",
+          "hex": "E60000"
+        },
+        {
+          "name": "Transparent",
+          "hex": "D9D8DE"
+        },
+        {
+          "name": "Transparent Blue",
+          "hex": "09048E",
+          "translucent": true
+        },
+        {
+          "name": "Transparent Orange",
+          "hex": "E03F26",
+          "translucent": true
+        },
+        {
+          "name": "Transparent Red",
+          "hex": "98282F",
+          "translucent": true
+        },
+        {
+          "name": "Transparent Yellow",
+          "hex": "EA9E3F",
+          "translucent": true
+        },
+        {
+          "name": "Ultramarine Blue",
+          "hex": "1E2F5A"
+        },
+        {
+          "name": "Traffic White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/281456?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256516?download=true"
+    },
+    {
+      "name": "EasyFil ePETG {color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 1000,
           "spool_type": "cardboard",
-          "spool_weight": 160
+          "spool_weight": 185
         },
         {
           "weight": 2300,
@@ -2994,8 +5410,115 @@
         }
       ],
       "diameters": [
-        1.75,
         2.85
+      ],
+      "colors": [
+        {
+          "name": "Traffic Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Blue Lilac",
+          "hex": "71577E"
+        },
+        {
+          "name": "Bottle Green",
+          "hex": "364429"
+        },
+        {
+          "name": "Grey Aluminium",
+          "hex": "949A9E"
+        },
+        {
+          "name": "Iron Grey",
+          "hex": "4C5051"
+        },
+        {
+          "name": "Light Ivory",
+          "hex": "FFF5B5"
+        },
+        {
+          "name": "Pure Orange",
+          "hex": "FF5F2E"
+        },
+        {
+          "name": "Signal Yellow",
+          "hex": "FBE200"
+        },
+        {
+          "name": "Sky Blue",
+          "hex": "0378D0"
+        },
+        {
+          "name": "Squirrel Grey",
+          "hex": "6F727E"
+        },
+        {
+          "name": "Traffic Green",
+          "hex": "358B49"
+        },
+        {
+          "name": "Traffic Red",
+          "hex": "E60000"
+        },
+        {
+          "name": "Transparent",
+          "hex": "D9D8DE"
+        },
+        {
+          "name": "Transparent Blue",
+          "hex": "09048E",
+          "translucent": true
+        },
+        {
+          "name": "Transparent Orange",
+          "hex": "E03F26",
+          "translucent": true
+        },
+        {
+          "name": "Transparent Red",
+          "hex": "98282F",
+          "translucent": true
+        },
+        {
+          "name": "Transparent Yellow",
+          "hex": "EA9E3F",
+          "translucent": true
+        },
+        {
+          "name": "Ultramarine Blue",
+          "hex": "1E2F5A"
+        },
+        {
+          "name": "Traffic White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        70,
+        90
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/281456?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256516?download=true"
+    },
+    {
+      "name": "PETG Hdglass {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard",
+          "spool_weight": 160
+        }
+      ],
+      "diameters": [
+        1.75
       ],
       "colors": [
         {
@@ -3129,19 +5652,311 @@
       "sds_url": "https://www.formfutura.com/web/content/256562?download=true"
     },
     {
+      "name": "PETG Hdglass {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 8000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Blinded Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Blinded Bronze",
+          "hex": "C2B56A"
+        },
+        {
+          "name": "Blinded Dark Blue",
+          "hex": "0353BA"
+        },
+        {
+          "name": "Blinded Light Blue",
+          "hex": "39B9DB"
+        },
+        {
+          "name": "Blinded Light Green",
+          "hex": "9AED51"
+        },
+        {
+          "name": "Blinded Light Grey",
+          "hex": "C3CCD5"
+        },
+        {
+          "name": "Blinded Orange",
+          "hex": "F67405"
+        },
+        {
+          "name": "Blinded Pearl Blue",
+          "hex": "599499"
+        },
+        {
+          "name": "Blinded Pearl Green",
+          "hex": "5F7967"
+        },
+        {
+          "name": "Blinded Red",
+          "hex": "DF3303"
+        },
+        {
+          "name": "Blinded Sapphire Grey",
+          "hex": "9DB6D4"
+        },
+        {
+          "name": "Blinded Silver",
+          "hex": "949597"
+        },
+        {
+          "name": "Blinded White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Clear",
+          "hex": "E4E7E5",
+          "translucent": true
+        },
+        {
+          "name": "Fluor Clear Stained",
+          "hex": "E4E7E5",
+          "translucent": true
+        },
+        {
+          "name": "Fluor Orange Stained",
+          "hex": "F17231",
+          "translucent": true
+        },
+        {
+          "name": "Fluor Yellow Stained",
+          "hex": "C6F666",
+          "translucent": true
+        },
+        {
+          "name": "Pastel Green Stained",
+          "hex": "98AA7A",
+          "translucent": true
+        },
+        {
+          "name": "Pastel Purple Stained",
+          "hex": "7D3C55",
+          "translucent": true
+        },
+        {
+          "name": "Pink Stained",
+          "hex": "FF72B6"
+        },
+        {
+          "name": "See Through Black",
+          "hex": "000000",
+          "translucent": true
+        },
+        {
+          "name": "See Through Blue",
+          "hex": "0E21AE",
+          "translucent": true
+        },
+        {
+          "name": "See Through Green",
+          "hex": "26A648",
+          "translucent": true
+        },
+        {
+          "name": "See Through Red",
+          "hex": "AA0101",
+          "translucent": true
+        },
+        {
+          "name": "See Through Yellow",
+          "hex": "F3B400",
+          "translucent": true
+        }
+      ],
+      "extruder_temp_range": [
+        235,
+        260
+      ],
+      "bed_temp_range": [
+        80,
+        90
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256561?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256562?download=true"
+    },
+    {
+      "name": "PETG Hdglass {color_name}",
+      "material": "PETG",
+      "density": 1.27,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard",
+          "spool_weight": 160
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 8000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Blinded Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Blinded Bronze",
+          "hex": "C2B56A"
+        },
+        {
+          "name": "Blinded Dark Blue",
+          "hex": "0353BA"
+        },
+        {
+          "name": "Blinded Light Blue",
+          "hex": "39B9DB"
+        },
+        {
+          "name": "Blinded Light Green",
+          "hex": "9AED51"
+        },
+        {
+          "name": "Blinded Light Grey",
+          "hex": "C3CCD5"
+        },
+        {
+          "name": "Blinded Orange",
+          "hex": "F67405"
+        },
+        {
+          "name": "Blinded Pearl Blue",
+          "hex": "599499"
+        },
+        {
+          "name": "Blinded Pearl Green",
+          "hex": "5F7967"
+        },
+        {
+          "name": "Blinded Red",
+          "hex": "DF3303"
+        },
+        {
+          "name": "Blinded Sapphire Grey",
+          "hex": "9DB6D4"
+        },
+        {
+          "name": "Blinded Silver",
+          "hex": "949597"
+        },
+        {
+          "name": "Blinded White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Clear",
+          "hex": "E4E7E5",
+          "translucent": true
+        },
+        {
+          "name": "Fluor Clear Stained",
+          "hex": "E4E7E5",
+          "translucent": true
+        },
+        {
+          "name": "Fluor Orange Stained",
+          "hex": "F17231",
+          "translucent": true
+        },
+        {
+          "name": "Fluor Yellow Stained",
+          "hex": "C6F666",
+          "translucent": true
+        },
+        {
+          "name": "Pastel Green Stained",
+          "hex": "98AA7A",
+          "translucent": true
+        },
+        {
+          "name": "Pastel Purple Stained",
+          "hex": "7D3C55",
+          "translucent": true
+        },
+        {
+          "name": "Pink Stained",
+          "hex": "FF72B6"
+        },
+        {
+          "name": "See Through Black",
+          "hex": "000000",
+          "translucent": true
+        },
+        {
+          "name": "See Through Blue",
+          "hex": "0E21AE",
+          "translucent": true
+        },
+        {
+          "name": "See Through Green",
+          "hex": "26A648",
+          "translucent": true
+        },
+        {
+          "name": "See Through Red",
+          "hex": "AA0101",
+          "translucent": true
+        },
+        {
+          "name": "See Through Yellow",
+          "hex": "F3B400",
+          "translucent": true
+        }
+      ],
+      "extruder_temp_range": [
+        235,
+        260
+      ],
+      "bed_temp_range": [
+        80,
+        90
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256561?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256562?download=true"
+    },
+    {
       "name": "Premium PETG Flame Retardant {color_name}",
       "material": "PETG",
       "density": 1.26,
       "weights": [
         {
           "weight": 500,
-          "spool_type": "cardboard",
-          "spool_weight": 155
-        },
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 185
+          "legacy_id_spool_type": "cardboard",
+          "is_refill": true
         }
       ],
       "diameters": [
@@ -3157,6 +5972,70 @@
           "eans": [
             "8720629068299"
           ]
+        }
+      ],
+      "extruder_temp_range": [
+        225,
+        270
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/263077?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/263073?download=true"
+    },
+    {
+      "name": "Premium PETG Flame Retardant {color_name}",
+      "material": "PETG",
+      "density": 1.26,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Traffic White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        225,
+        270
+      ],
+      "bed_temp_range": [
+        60,
+        80
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/263077?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/263073?download=true"
+    },
+    {
+      "name": "Premium PETG Flame Retardant {color_name}",
+      "material": "PETG",
+      "density": 1.26,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 185
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Traffic Black",
+          "hex": "000000"
         },
         {
           "name": "Traffic White",
@@ -3182,11 +6061,6 @@
       "weights": [
         {
           "weight": 750,
-          "spool_type": "cardboard",
-          "spool_weight": 160
-        },
-        {
-          "weight": 2000,
           "legacy_id_spool_type": "cardboard",
           "is_refill": true
         }
@@ -3259,6 +6133,78 @@
       "sds_url": "https://www.formfutura.com/web/content/256623?download=true"
     },
     {
+      "name": "ReFill PETG {color_name}",
+      "material": "PETG",
+      "density": 1.29,
+      "weights": [
+        {
+          "weight": 2000,
+          "legacy_id_spool_type": "cardboard",
+          "is_refill": true
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Clear",
+          "hex": "D5D3D3"
+        },
+        {
+          "name": "Iron Grey",
+          "hex": "616161"
+        },
+        {
+          "name": "Light Blue",
+          "hex": "009DFF"
+        },
+        {
+          "name": "Light Grey",
+          "hex": "A1A1A1"
+        },
+        {
+          "name": "Signal Blue",
+          "hex": "0049A8"
+        },
+        {
+          "name": "Signal White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Traffic Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Traffic Green",
+          "hex": "70E177"
+        },
+        {
+          "name": "Traffic Red",
+          "hex": "FF0000"
+        },
+        {
+          "name": "Yellow Green",
+          "hex": "A6FF00"
+        },
+        {
+          "name": "Zinc Yellow",
+          "hex": "FFF700"
+        }
+      ],
+      "extruder_temp_range": [
+        220,
+        250
+      ],
+      "bed_temp_range": [
+        75,
+        80
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256624?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256623?download=true"
+    },
+    {
       "name": "Bulk PLA {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -3267,7 +6213,74 @@
           "weight": 1000,
           "spool_type": "cardboard",
           "spool_weight": 185
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "000000",
+          "codes": [
+            "BPLA-175BLCK-01000"
+          ],
+          "eans": [
+            "8720847069351"
+          ]
         },
+        {
+          "name": "Dark Blue",
+          "hex": "2500DB"
+        },
+        {
+          "name": "Forest Green",
+          "hex": "167E1D"
+        },
+        {
+          "name": "Matt Autumn Red",
+          "hex": "AD1A1A"
+        },
+        {
+          "name": "Matt Black",
+          "hex": "000000"
+        },
+        {
+          "name": "Matt Mustard Yellow",
+          "hex": "A9AB3B"
+        },
+        {
+          "name": "Matt White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Medium Grey",
+          "hex": "7A7A7A"
+        },
+        {
+          "name": "Silver",
+          "hex": "BFBFBF"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        240
+      ],
+      "bed_temp_range": [
+        50,
+        70
+      ],
+      "country_of_origin": "NL"
+    },
+    {
+      "name": "Bulk PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
         {
           "weight": 2300,
           "spool_type": "cardboard"
@@ -3287,13 +6300,7 @@
       "colors": [
         {
           "name": "Black",
-          "hex": "000000",
-          "codes": [
-            "BPLA-175BLCK-01000"
-          ],
-          "eans": [
-            "8720847069351"
-          ]
+          "hex": "000000"
         },
         {
           "name": "Dark Blue",
@@ -3449,23 +6456,10 @@
           "weight": 500,
           "spool_type": "cardboard",
           "spool_weight": 155
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 4500,
-          "spool_type": "cardboard"
-        },
-        {
-          "weight": 8000,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "colors": [
         {
@@ -3516,6 +6510,137 @@
       "sds_url": "https://www.formfutura.com/web/content/256522?download=true"
     },
     {
+      "name": "EasyWood {color_name}",
+      "material": "PLA",
+      "density": 1.15,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 8000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Birch",
+          "hex": "C9C6A7"
+        },
+        {
+          "name": "Cedar",
+          "hex": "C37C4F"
+        },
+        {
+          "name": "Coconut",
+          "hex": "503529"
+        },
+        {
+          "name": "Ebony",
+          "hex": "50483D"
+        },
+        {
+          "name": "Olive",
+          "hex": "8C7547"
+        },
+        {
+          "name": "Pine",
+          "hex": "C6AD74"
+        },
+        {
+          "name": "Willow",
+          "hex": "AB9925"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        240
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256523?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256522?download=true"
+    },
+    {
+      "name": "EasyWood {color_name}",
+      "material": "PLA",
+      "density": 1.15,
+      "weights": [
+        {
+          "weight": 500,
+          "spool_type": "cardboard",
+          "spool_weight": 155
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 4500,
+          "spool_type": "cardboard"
+        },
+        {
+          "weight": 8000,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Birch",
+          "hex": "C9C6A7"
+        },
+        {
+          "name": "Cedar",
+          "hex": "C37C4F"
+        },
+        {
+          "name": "Coconut",
+          "hex": "503529"
+        },
+        {
+          "name": "Ebony",
+          "hex": "50483D"
+        },
+        {
+          "name": "Olive",
+          "hex": "8C7547"
+        },
+        {
+          "name": "Pine",
+          "hex": "C6AD74"
+        },
+        {
+          "name": "Willow",
+          "hex": "AB9925"
+        }
+      ],
+      "extruder_temp_range": [
+        190,
+        240
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256523?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256522?download=true"
+    },
+    {
       "name": "Galaxy PLA {color_name}",
       "material": "PLA",
       "density": 1.24,
@@ -3524,15 +6649,10 @@
           "weight": 750,
           "spool_type": "cardboard",
           "spool_weight": 160
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "colors": [
         {
@@ -3603,7 +6723,82 @@
       "sds_url": "https://www.formfutura.com/web/content/256559?download=true"
     },
     {
-      "name": "EasyFil PLA - Glow in the Dark {color_name}",
+      "name": "Galaxy PLA {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Andromeda Purple",
+          "hex": "9F6979"
+        },
+        {
+          "name": "Callisto Yellow",
+          "hex": "C4C67D"
+        },
+        {
+          "name": "Champagne Gold",
+          "hex": "ACA078"
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "3D9441"
+        },
+        {
+          "name": "Gemini Blue",
+          "hex": "5A6A92"
+        },
+        {
+          "name": "Jupiter Brown",
+          "hex": "C38C7B"
+        },
+        {
+          "name": "Mercury Brown",
+          "hex": "8E5850"
+        },
+        {
+          "name": "Opal Green",
+          "hex": "488D94"
+        },
+        {
+          "name": "Orion Blue",
+          "hex": "626D9B"
+        },
+        {
+          "name": "Ruby Red",
+          "hex": "AD4E38"
+        },
+        {
+          "name": "Space Grey",
+          "hex": "76797D"
+        },
+        {
+          "name": "Titanium Silver",
+          "hex": "ABACB0"
+        }
+      ],
+      "extruder_temp_range": [
+        185,
+        215
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256560?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256559?download=true"
+    },
+    {
+      "name": "Galaxy PLA {color_name}",
       "material": "PLA",
       "density": 1.24,
       "weights": [
@@ -3615,6 +6810,82 @@
         {
           "weight": 2300,
           "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Andromeda Purple",
+          "hex": "9F6979"
+        },
+        {
+          "name": "Callisto Yellow",
+          "hex": "C4C67D"
+        },
+        {
+          "name": "Champagne Gold",
+          "hex": "ACA078"
+        },
+        {
+          "name": "Emerald Green",
+          "hex": "3D9441"
+        },
+        {
+          "name": "Gemini Blue",
+          "hex": "5A6A92"
+        },
+        {
+          "name": "Jupiter Brown",
+          "hex": "C38C7B"
+        },
+        {
+          "name": "Mercury Brown",
+          "hex": "8E5850"
+        },
+        {
+          "name": "Opal Green",
+          "hex": "488D94"
+        },
+        {
+          "name": "Orion Blue",
+          "hex": "626D9B"
+        },
+        {
+          "name": "Ruby Red",
+          "hex": "AD4E38"
+        },
+        {
+          "name": "Space Grey",
+          "hex": "76797D"
+        },
+        {
+          "name": "Titanium Silver",
+          "hex": "ABACB0"
+        }
+      ],
+      "extruder_temp_range": [
+        185,
+        215
+      ],
+      "bed_temp_range": [
+        50,
+        60
+      ],
+      "country_of_origin": "NL",
+      "tds_url": "https://www.formfutura.com/web/content/256560?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256559?download=true"
+    },
+    {
+      "name": "EasyFil PLA - Glow in the Dark {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard",
+          "spool_weight": 160
         }
       ],
       "diameters": [
@@ -3644,6 +6915,36 @@
       "country_of_origin": "NL"
     },
     {
+      "name": "EasyFil PLA - Glow in the Dark {color_name}",
+      "material": "PLA",
+      "density": 1.24,
+      "weights": [
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "EasyFil PLA – Glow in the Dark",
+          "hex": "00C26B",
+          "glow": true
+        }
+      ],
+      "extruder_temp_range": [
+        195,
+        220
+      ],
+      "bed_temp_range": [
+        0,
+        60
+      ],
+      "country_of_origin": "NL"
+    },
+    {
       "name": "High Gloss PLA {color_name}",
       "material": "PLA",
       "density": 1.22,
@@ -3652,20 +6953,10 @@
           "weight": 750,
           "spool_type": "cardboard",
           "spool_weight": 160
-        },
-        {
-          "weight": 1000,
-          "spool_type": "cardboard",
-          "spool_weight": 185
-        },
-        {
-          "weight": 2300,
-          "spool_type": "cardboard"
         }
       ],
       "diameters": [
-        1.75,
-        2.85
+        1.75
       ],
       "colors": [
         {
@@ -3759,6 +7050,245 @@
           "eans": [
             "8720574292701"
           ]
+        },
+        {
+          "name": "Yellow",
+          "hex": "E4FF33"
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "NL",
+      "finish": "glossy",
+      "tds_url": "https://www.formfutura.com/web/content/256566?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256565?download=true"
+    },
+    {
+      "name": "High Gloss PLA {color_name}",
+      "material": "PLA",
+      "density": 1.22,
+      "weights": [
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 185
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        1.75
+      ],
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "0353BA"
+        },
+        {
+          "name": "Brass",
+          "hex": "998D58"
+        },
+        {
+          "name": "Bronze",
+          "hex": "8C7547"
+        },
+        {
+          "name": "ColorMorph Blue & Green",
+          "hex": "0000FF"
+        },
+        {
+          "name": "ColorMorph Gold & Silver",
+          "hex": "D4AF37"
+        },
+        {
+          "name": "ColorMorph Green & Magenta",
+          "hex": "008059"
+        },
+        {
+          "name": "ColorMorph Magenta & Silver",
+          "hex": "C80181"
+        },
+        {
+          "name": "ColorMorph Pink & Purple",
+          "hex": "B645A9"
+        },
+        {
+          "name": "ColorMorph Silver & Purple",
+          "hex": "ABACB0"
+        },
+        {
+          "name": "ColorMorph White & Green",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "ColorMorph Yellow & Pink",
+          "hex": "FCE575"
+        },
+        {
+          "name": "Copper",
+          "hex": "8D5D4F"
+        },
+        {
+          "name": "Gold",
+          "hex": "CE8D00"
+        },
+        {
+          "name": "Green",
+          "hex": "11784F"
+        },
+        {
+          "name": "Magenta",
+          "hex": "C80181"
+        },
+        {
+          "name": "Pink",
+          "hex": "FF67F5"
+        },
+        {
+          "name": "Purple",
+          "hex": "492972"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        },
+        {
+          "name": "Silver",
+          "hex": "ABACB0"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "Yellow",
+          "hex": "E4FF33"
+        }
+      ],
+      "extruder_temp_range": [
+        210,
+        240
+      ],
+      "bed_temp_range": [
+        40,
+        60
+      ],
+      "country_of_origin": "NL",
+      "finish": "glossy",
+      "tds_url": "https://www.formfutura.com/web/content/256566?download=true",
+      "sds_url": "https://www.formfutura.com/web/content/256565?download=true"
+    },
+    {
+      "name": "High Gloss PLA {color_name}",
+      "material": "PLA",
+      "density": 1.22,
+      "weights": [
+        {
+          "weight": 750,
+          "spool_type": "cardboard",
+          "spool_weight": 160
+        },
+        {
+          "weight": 1000,
+          "spool_type": "cardboard",
+          "spool_weight": 185
+        },
+        {
+          "weight": 2300,
+          "spool_type": "cardboard"
+        }
+      ],
+      "diameters": [
+        2.85
+      ],
+      "colors": [
+        {
+          "name": "Blue",
+          "hex": "0353BA"
+        },
+        {
+          "name": "Brass",
+          "hex": "998D58"
+        },
+        {
+          "name": "Bronze",
+          "hex": "8C7547"
+        },
+        {
+          "name": "ColorMorph Blue & Green",
+          "hex": "0000FF"
+        },
+        {
+          "name": "ColorMorph Gold & Silver",
+          "hex": "D4AF37"
+        },
+        {
+          "name": "ColorMorph Green & Magenta",
+          "hex": "008059"
+        },
+        {
+          "name": "ColorMorph Magenta & Silver",
+          "hex": "C80181"
+        },
+        {
+          "name": "ColorMorph Pink & Purple",
+          "hex": "B645A9"
+        },
+        {
+          "name": "ColorMorph Silver & Purple",
+          "hex": "ABACB0"
+        },
+        {
+          "name": "ColorMorph White & Green",
+          "hex": "FFFFFF"
+        },
+        {
+          "name": "ColorMorph Yellow & Pink",
+          "hex": "FCE575"
+        },
+        {
+          "name": "Copper",
+          "hex": "8D5D4F"
+        },
+        {
+          "name": "Gold",
+          "hex": "CE8D00"
+        },
+        {
+          "name": "Green",
+          "hex": "11784F"
+        },
+        {
+          "name": "Magenta",
+          "hex": "C80181"
+        },
+        {
+          "name": "Pink",
+          "hex": "FF67F5"
+        },
+        {
+          "name": "Purple",
+          "hex": "492972"
+        },
+        {
+          "name": "Red",
+          "hex": "FF0000"
+        },
+        {
+          "name": "Silver",
+          "hex": "ABACB0"
+        },
+        {
+          "name": "White",
+          "hex": "FFFFFF"
         },
         {
           "name": "Yellow",
