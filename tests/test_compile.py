@@ -372,6 +372,11 @@ def test_compiled_schema_refill_exceptions_are_limited_to_audited_ids():
         approved = {r["public_id"] for r in csv.DictReader(source) if r["decision"] == "confirmed refill"}
     rule = schema["items"]["allOf"][0]
     assert len(approved) == 83
+    with (root / "docs/audits/refill-2026-12-30.csv").open(encoding="utf-8") as source:
+        newly_verified = {r["public_id"] for r in csv.DictReader(source) if r["decision"] == "confirmed refill"}
+    assert len(newly_verified) == 193
+    assert not approved.intersection(newly_verified)
+    approved.update(newly_verified)
     assert set(rule["then"]["properties"]["id"]["anyOf"][1]["enum"]) == approved
     validate = jsonschema.Draft7Validator(rule).is_valid
     row = dict(is_refill=True, spool_type=None)

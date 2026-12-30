@@ -285,6 +285,36 @@ def assert_reviewed_gtin_warnings(root, warnings):
             for value in record.get(field) or []:
                 memberships.setdefault(value, []).append(record["id"])
     approved_values = set()
+    # Verify the package review on the current catalog first. Replay its prior
+    # bindings only for comparison with the immutable earlier owner decisions.
+    package_review = root / "docs/audits/package-eans-2026-12-30.csv"
+    if package_review.exists():
+        import csv
+        with package_review.open(encoding="utf-8") as source:
+            changes = list(csv.DictReader(source))
+        assert len(changes) == len({r["ean"] for r in changes}) == 1259
+        for entry in changes:
+            value = entry["ean"]
+            previous = entry["previous_ids"].split("|") if entry["previous_ids"] else []
+            current = entry["current_ids"].split("|") if entry["current_ids"] else []
+            assert sorted(global_bindings["eans"].get(value, [])) == current
+            if entry["action"] == "hold":
+                assert previous == current and len(current) > 1
+                approved_values.add(value)
+            else:
+                assert entry["source"].startswith("https://")
+                if entry["action"] == "scope":
+                    assert len(current) == 1 and set(current) < set(previous)
+                elif entry["action"] == "unlink":
+                    assert previous and not current
+                elif entry["action"] == "add":
+                    assert not previous and len(current) == 1
+                else:
+                    assert entry["action"] == "correct material"
+                    assert len(previous) == len(current) == 1
+                    assert previous[0].startswith("printwithsmile_pla_refillpla")
+                    assert current[0].startswith("printwithsmile_asa_refillasa")
+                global_bindings["eans"][value] = previous
     audited_brands = set()
     for path in sorted((root / "docs/audits").glob("2026-10-04-*-owner-closure.json")):
         review = json.loads(path.read_text(encoding="utf-8"))
