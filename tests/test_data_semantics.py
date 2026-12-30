@@ -293,6 +293,31 @@ def assert_reviewed_gtin_warnings(root, warnings):
         with package_review.open(encoding="utf-8") as source:
             changes = list(csv.DictReader(source))
         assert len(changes) == len({r["ean"] for r in changes}) == 1259
+        # Replay the follow-up before checking the original review. The latter
+        # already includes all 86 codes, with their pre-follow-up memberships.
+        held = {r["ean"]: r["current_ids"] for r in changes if r["action"] == "hold"}
+        with (root / "docs/audits/followup-2026-12-30-eans.csv").open(encoding="utf-8") as source:
+            followup = list(csv.DictReader(source))
+        assert len(followup) == len(held) == 86
+        assert {r["ean"]: r["previous_ids"] for r in followup} == held
+        for entry in followup:
+            value = entry["ean"]
+            previous = entry["previous_ids"].split("|")
+            current = entry["current_ids"].split("|")
+            assert sorted(global_bindings["eans"].get(value, [])) == current
+            assert entry["reason"] and entry["source"].startswith("https://")
+            if entry["action"] == "hold":
+                assert current == previous
+            elif entry["action"] == "size only":
+                assert len(current) == 2 and set(current) < set(previous)
+                assert {k.rsplit("_", 1)[-1] for k in current} == {"p", "c"}
+                assert current[0][:-1] == current[1][:-1]
+            elif entry["action"] == "scope":
+                assert len(current) == 1 and set(current) < set(previous)
+            else:
+                assert entry["action"] == "correct shade" and value == "6938936713715"
+                assert current == ["polymaker_asa_polylitedarkgreengrey_1000_175_c"]
+            global_bindings["eans"][value] = previous
         for entry in changes:
             value = entry["ean"]
             previous = entry["previous_ids"].split("|") if entry["previous_ids"] else []
