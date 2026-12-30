@@ -14,6 +14,7 @@ We welcome contributions of all types. Depending on your experience with Git and
 - Keep manufacturer names, color names, weights, diameters, and temperatures aligned with manufacturer-published data when possible.
 - Include source links in your pull request description for any new brand, new material, or data correction.
 - For a new carbon-fiber filament, name the manufacturer-confirmed base polymer (e.g. `PETG-CF`). A fiber percentage is optional. If the only information is “CF” or “Carbon Fiber”, leave the entry out until the polymer is known.
+- Scope a barcode or SKU to the verified net weight and filament diameter. Split product groups when a color has different identifiers for different packages. Validation expands the source colors first. With a trusted Git `--base-ref`, CI rejects newly shared sizes and increased use of existing cross-size identifiers. GTINs are global across both barcode fields and product codes are manufacturer-specific. A check without a base reports the current total.
 - Keep changes focused. Prefer one manufacturer or one related correction set per pull request.
 - When adding an ASEAN manufacturer, register its source filename in `scripts/asean_manufacturers.json`. Use the brand's location; never infer it from `country_of_origin`.
 - If setting `country_of_origin`, use ISO 3166-1 alpha-2 only (`CN`, `US`, `DE`, …), and only when product/SKU manufacturing origin is source-backed. Prefer omitting the field over HQ, store, or distributor region.
