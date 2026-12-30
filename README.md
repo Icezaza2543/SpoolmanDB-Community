@@ -40,7 +40,7 @@ Data completeness describes which fields are present. It does **not** certify a 
 
 The [30 December package review](docs/audits/package-review-2026-12-30.md) covers barcode corrections, verified refills and the three Donkie decisions. Print With Smile codes 431–433 identify **ASA** refills. The historical PLA IDs remain available without these codes.
 
-Review the [empty spool weights and evidence](docs/audits/spool-weights-2026-12-28.md) and [refill decisions](docs/audits/refill-2026-12-28.md) by public ID. Check the reel design and package size before using a reference weight.
+The [30 December spool weight review](docs/audits/spool-weights-2026-12-30.md) lists 153 additional weights by public ID and the outstanding packages for each brand. See also the [28 December evidence](docs/audits/spool-weights-2026-12-28.md) and [refill decisions](docs/audits/refill-2026-12-28.md). Check the reel design and package size before using a reference weight.
 
 We prefer manufacturer product pages, technical documents and recorded measurements. Unknown density, colors, identifiers and spool tare must not be invented. A catalog entry is reference data; check the exact package and manufacturer's current guidance.
 
@@ -80,7 +80,7 @@ Last Donkie import on 2026-12-26 ([`cda62b99`](https://github.com/Donkie/Spoolma
 
 ### Empty spool weights
 
-33,354 of 51,175 non-refill variants have a recorded weight above zero. [Browse all brands](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=brands) or [view 17,821 missing weights](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?tare=missing) across 427 brands.
+33,507 of 51,175 non-refill variants have a recorded weight above zero. [Browse all brands](https://icezaza2543.github.io/SpoolmanDB-Community/#home?view=brands) or [view 17,668 missing weights](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?tare=missing) across 427 brands.
 
 | Brands with the most missing weights | Recorded | Missing |
 | --- | ---: | ---: |
@@ -88,7 +88,7 @@ Last Donkie import on 2026-12-26 ([`cda62b99`](https://github.com/Donkie/Spoolma
 | [Print With Smile](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Print%20With%20Smile&tare=missing) | 247 | 444 |
 | [FiloAlfa](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=FiloAlfa&tare=missing) | 483 | 323 |
 | [Arianeplast](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Arianeplast&tare=missing) | 0 | 314 |
-| [Amolen](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Amolen&tare=missing) | 27 | 278 |
+| [Amolen](https://icezaza2543.github.io/SpoolmanDB-Community/#explorer?manufacturer=Amolen&tare=missing) | 31 | 274 |
 
 ### Catalog totals
 
@@ -96,11 +96,11 @@ Last Donkie import on 2026-12-26 ([`cda62b99`](https://github.com/Donkie/Spoolma
 | --- | ---: |
 | Manufacturer source files | 494 |
 | Material definitions | 157 |
-| Source filament objects | 12,680 |
+| Source filament objects | 12,687 |
 | Color entries | 38,550 |
 | Compiled filament variants | 52,428 |
-| Source filaments with country of origin | 9,974 |
-| Source filaments with TDS/product links | 5,833 |
+| Source filaments with country of origin | 9,977 |
+| Source filaments with TDS/product links | 5,834 |
 | Source filaments with SDS links | 1,909 |
 | Manufacturer product code/ID entries | 13,019 |
 | EAN/GTIN entries | 2,611 |
@@ -112,13 +112,13 @@ Counts in this block are generated from the current repository state. Run `pytho
 
 | Source weight metadata | Entries |
 | --- | ---: |
-| `spool_type: plastic` | 9,810 |
+| `spool_type: plastic` | 9,813 |
 | `spool_type: cardboard` | 3,261 |
 | `spool_type: metal` | 0 |
 | `spool_type: refill` (legacy) | 258 |
 | `spool_type: unknow` (legacy) | 26 |
 | `spool_type: null` | 0 |
-| `spool_type` omitted | 365 |
+| `spool_type` omitted | 369 |
 | Effective refill (`is_refill: true` or legacy `spool_type: refill`) | 320 |
 <!-- readme-snapshot:end -->
 
